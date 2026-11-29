@@ -1,0 +1,71 @@
+{
+  "title": "Homerische Frage",
+  "revid": 270890293,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-09-29T20:26:40Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Homer",
+    "Kategorie:Literatur (Altgriechisch)"
+  ],
+  "intro_wikitext": "[[Datei:Homer_by_Philippe-Laurent_Roland_(Louvre_2004_134_cor).jpg|mini|[[Philippe-Laurent Roland]] (1746–1816): Homer trägt seine Werke vor]]\nAls '''homerische Frage''' bezeichnet man in der [[Klassische Philologie|klassischen Philologie]] im engeren Sinn die Frage, ob die [[Ilias]] und die [[Odyssee]] das Werk eines einzelnen Dichters oder mehrerer Dichter sind. Im weiteren Sinn geht es um die Frage nach der Entstehung dieser beiden [[Epos|Epen]] und damit genau genommen um mehrere Fragen:\n* War [[Homer]] eine geschichtliche oder eine fingierte Person?\n* Stammen die Epen von einem einzigen Autor oder von verschiedenen?\n* Sind die Werke jeweils vom Autor ersonnen worden, oder gehen sie auf mündliche Überlieferung zurück und sind später niedergeschrieben worden?\n* Entstanden die schriftlichen Werke jeweils „aus einem Guss“, oder haben sie erst nach und nach ihre endgültige Gestalt angenommen?",
+  "segments": [
+    {
+      "id": "270890293-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Als '''homerische Frage''' bezeichnet man in der [[Klassische Philologie|klassischen Philologie]] im engeren Sinn die Frage, ob die [[Ilias]] und die [[Odyssee]] das Werk eines einzelnen Dichters oder mehrerer Dichter sind.",
+      "plain": null
+    },
+    {
+      "id": "270890293-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im weiteren Sinn geht es um die Frage nach der Entstehung dieser beiden [[Epos|Epen]] und damit genau genommen um mehrere Fragen:",
+      "plain": null
+    },
+    {
+      "id": "270890293-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "War [[Homer]] eine geschichtliche oder eine fingierte Person?",
+      "plain": null
+    },
+    {
+      "id": "270890293-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Stammen die Epen von einem einzigen Autor oder von verschiedenen?",
+      "plain": null
+    },
+    {
+      "id": "270890293-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sind die Werke jeweils vom Autor ersonnen worden, oder gehen sie auf mündliche Überlieferung zurück und sind später niedergeschrieben worden?",
+      "plain": null
+    },
+    {
+      "id": "270890293-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Entstanden die schriftlichen Werke jeweils „aus einem Guss“, oder haben sie erst nach und nach ihre endgültige Gestalt angenommen?",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 270890293,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "270890293-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Als homerische Frage bezeichnet man in der klassischen Philologie im engeren Sinn die Frage, ob die Ilias und die Odyssee das Werk eines einzelnen Dichters oder mehrerer Dichter sind.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

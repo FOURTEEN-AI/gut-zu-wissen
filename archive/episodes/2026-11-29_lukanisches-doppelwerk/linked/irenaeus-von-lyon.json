@@ -1,0 +1,124 @@
+{
+  "title": "Irenäus von Lyon",
+  "revid": 270712272,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-09-22T21:11:10Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Autor",
+    "Kategorie:Bischof (2. Jahrhundert)",
+    "Kategorie:Bischof von Lyon",
+    "Kategorie:Christlicher Theologe (2. Jahrhundert)",
+    "Kategorie:Gallische Kirche",
+    "Kategorie:Geboren im 2. Jahrhundert",
+    "Kategorie:Gestorben im 2. oder 3. Jahrhundert",
+    "Kategorie:Heiliger (2. Jahrhundert)",
+    "Kategorie:Kirchenvater",
+    "Kategorie:Literatur (Altgriechisch)",
+    "Kategorie:Literatur der Antike",
+    "Kategorie:Mann",
+    "Kategorie:Person des evangelischen Namenkalenders"
+  ],
+  "intro_wikitext": "[[Datei:Saint irenee saint irenee.jpg|mini|Buntglasfenster in der Kirche [[St-Irénée (Lyon)|St-Irénée]] (von Lucien Bégule, 1901)]]\n'''Irenäus von Lyon''' ({{grcS|Εἰρηναῖος ὁ Σμυρναῖος|Eirēnaĩos ho Smyrnaĩos}}‚ Irenäus aus Smyrna&nbsp;/ ‚der Smyrner‘; * vermutlich zwischen 130 und 140;<ref>So {{RE|V,2|2124|2126|Eirenaios 8|[[Adolf Jülicher]]|RE:Eirenaios 8||Fundstelle=hier Sp. 2124}}</ref> † um [[200]]), ein [[Kirchenvater]], war zweiter überlieferter [[Bischof von Lyon|Bischof in Lugdunum]] in [[Gallien]], in der [[Römische Provinz|römischen Provinz]] [[Gallia Lugdunensis]] (heute [[Lyon]]/[[Frankreich]]). Er gilt als einer der bedeutendsten Theologen des 2. Jahrhunderts und als einer der ersten [[Systematische Theologie|systematischen Theologen]] des Christentums. Seine Schriften waren in der frühen Entwicklung der christlichen Theologie wegweisend, vor allem seine fünf Bücher „gegen die Häresien“ ''(adversus haereses)''. Er prägte den Begriff der ''[[Regula fidei]]'', der „Regel des Glaubens“.\n\nEr wird als [[Heiliger]] verehrt. In evangelischen, anglikanischen und römisch-katholischen Kirchen wird seiner am [[28. Juni]] gedacht, in orthodoxen Kirchen und der armenischen Kirche am [[23. August]].",
+  "segments": [
+    {
+      "id": "270712272-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Irenäus von Lyon''' ({{grcS|Εἰρηναῖος ὁ Σμυρναῖος|Eirēnaĩos ho Smyrnaĩos}}‚ Irenäus aus Smyrna&nbsp;/ ‚der Smyrner‘; * vermutlich zwischen 130 und 140;<ref>So {{RE|V,2|2124|2126|Eirenaios 8|[[Adolf Jülicher]]|RE:Eirenaios 8||Fundstelle=hier Sp. 2124}}</ref> † um [[200]]), ein [[Kirchenvater]], war zweiter überlieferter [[Bischof von Lyon|Bischof in Lugdunum]] in [[Gallien]], in der [[Römische Provinz|römischen Provinz]] [[Gallia Lugdunensis]] (heute [[Lyon]]/[[Frankreich]]).",
+      "plain": null
+    },
+    {
+      "id": "270712272-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er gilt als einer der bedeutendsten Theologen des 2. Jahrhunderts und als einer der ersten [[Systematische Theologie|systematischen Theologen]] des Christentums.",
+      "plain": null
+    },
+    {
+      "id": "270712272-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Seine Schriften waren in der frühen Entwicklung der christlichen Theologie wegweisend, vor allem seine fünf Bücher „gegen die Häresien“ ''(adversus haereses)''.",
+      "plain": null
+    },
+    {
+      "id": "270712272-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er prägte den Begriff der ''[[Regula fidei]]'', der „Regel des Glaubens“.",
+      "plain": null
+    },
+    {
+      "id": "270712272-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er wird als [[Heiliger]] verehrt.",
+      "plain": null
+    },
+    {
+      "id": "270712272-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "In evangelischen, anglikanischen und römisch-katholischen Kirchen wird seiner am [[28. Juni]] gedacht, in orthodoxen Kirchen und der armenischen Kirche am [[23. August]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 270712272,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "270712272-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Irenäus von Lyon (altgriechisch Εἰρηναῖος ὁ Σμυρναῖος Eirēnaĩos ho Smyrnaĩos‚ Irenäus aus Smyrna / ‚der Smyrner‘; * vermutlich zwischen 130 und 140; † um 200), ein Kirchenvater, war zweiter überlieferter Bischof in Lugdunum in Gallien, in der römischen Provinz Gallia Lugdunensis (heute Lyon/Frankreich).",
+        "context_plain": []
+      },
+      {
+        "segment_id": "270712272-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "270712272-0000"
+        ],
+        "plain": "Er gilt als einer der bedeutendsten Theologen des 2. Jahrhunderts und als einer der ersten systematischen Theologen des Christentums.",
+        "context_plain": [
+          "Irenäus von Lyon (altgriechisch Εἰρηναῖος ὁ Σμυρναῖος Eirēnaĩos ho Smyrnaĩos‚ Irenäus aus Smyrna / ‚der Smyrner‘; * vermutlich zwischen 130 und 140; † um 200), ein Kirchenvater, war zweiter überlieferter Bischof in Lugdunum in Gallien, in der römischen Provinz Gallia Lugdunensis (heute Lyon/Frankreich)."
+        ]
+      },
+      {
+        "segment_id": "270712272-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "270712272-0000",
+          "270712272-0001"
+        ],
+        "plain": "Seine Schriften waren in der frühen Entwicklung der christlichen Theologie wegweisend, vor allem seine fünf Bücher „gegen die Häresien“ (adversus haereses).",
+        "context_plain": [
+          "Irenäus von Lyon (altgriechisch Εἰρηναῖος ὁ Σμυρναῖος Eirēnaĩos ho Smyrnaĩos‚ Irenäus aus Smyrna / ‚der Smyrner‘; * vermutlich zwischen 130 und 140; † um 200), ein Kirchenvater, war zweiter überlieferter Bischof in Lugdunum in Gallien, in der römischen Provinz Gallia Lugdunensis (heute Lyon/Frankreich).",
+          "Er gilt als einer der bedeutendsten Theologen des 2. Jahrhunderts und als einer der ersten systematischen Theologen des Christentums."
+        ]
+      },
+      {
+        "segment_id": "270712272-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "270712272-0000",
+          "270712272-0001",
+          "270712272-0002"
+        ],
+        "plain": "Er prägte den Begriff der Regula fidei, der „Regel des Glaubens“.",
+        "context_plain": [
+          "Irenäus von Lyon (altgriechisch Εἰρηναῖος ὁ Σμυρναῖος Eirēnaĩos ho Smyrnaĩos‚ Irenäus aus Smyrna / ‚der Smyrner‘; * vermutlich zwischen 130 und 140; † um 200), ein Kirchenvater, war zweiter überlieferter Bischof in Lugdunum in Gallien, in der römischen Provinz Gallia Lugdunensis (heute Lyon/Frankreich).",
+          "Er gilt als einer der bedeutendsten Theologen des 2. Jahrhunderts und als einer der ersten systematischen Theologen des Christentums.",
+          "Seine Schriften waren in der frühen Entwicklung der christlichen Theologie wegweisend, vor allem seine fünf Bücher „gegen die Häresien“ (adversus haereses)."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

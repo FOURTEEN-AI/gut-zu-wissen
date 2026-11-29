@@ -1,0 +1,101 @@
+{
+  "title": "Judäa",
+  "revid": 267627028,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-06-02T16:27:36Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Geographie (Westjordanland)",
+    "Kategorie:Historisches Territorium (Asien)",
+    "Kategorie:Iudaea",
+    "Kategorie:Jüdische Geschichte (Antike)",
+    "Kategorie:Römische Provinz (Vorderasien)",
+    "Kategorie:Wikipedia:Seite mit Audioeinbettung"
+  ],
+  "intro_wikitext": "{{Begriffsklärungshinweis|Zur Idee der Neugründung siehe [[Judäa (Staatsidee)]].}}\n'''Judäa''' ({{laS|'''Iudaea'''}}, von {{grcS|Ἰουδαία|Judaía}}, dies aus {{arcS-Hebr|אַרְעָא דִּיהוּדָיֵא,&lrm;|de=Land der Juden}}, {{heS|יְהוּדָה&lrm;|Jehuda|Audio=LL-Q9288 (heb)-Uziel302-יהודה.wav}}) ist die [[Geographie|geografische]] Bezeichnung eines Gebietes in der [[Levante]]. Im Hebräischen wird nicht zwischen Judäa und [[Juda (Reich)|Juda]] unterschieden. Im Deutschen werden die Bewohner dieses historischen Territoriums als ''Judäer'' und zuweilen auch als ''[[Juden]]'' bezeichnet.\n\nJüdische Schriftsteller unterscheiden zwischen einem ''Judäa diesseits des Jordans'' mit [[Jerusalem]] als Zentrumsstadt und einem ''Judäa jenseits des Jordan''. Dabei ist das Judäa jenseits des [[Jordan]] nicht mit der [[Peräa]] gleichzusetzen.",
+  "segments": [
+    {
+      "id": "267627028-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Judäa''' ({{laS|'''Iudaea'''}}, von {{grcS|Ἰουδαία|Judaía}}, dies aus {{arcS-Hebr|אַרְעָא דִּיהוּדָיֵא,&lrm;|de=Land der Juden}}, {{heS|יְהוּדָה&lrm;|Jehuda|Audio=LL-Q9288 (heb)-Uziel302-יהודה.wav}}) ist die [[Geographie|geografische]] Bezeichnung eines Gebietes in der [[Levante]].",
+      "plain": null
+    },
+    {
+      "id": "267627028-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im Hebräischen wird nicht zwischen Judäa und [[Juda (Reich)|Juda]] unterschieden.",
+      "plain": null
+    },
+    {
+      "id": "267627028-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im Deutschen werden die Bewohner dieses historischen Territoriums als ''Judäer'' und zuweilen auch als ''[[Juden]]'' bezeichnet.",
+      "plain": null
+    },
+    {
+      "id": "267627028-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Jüdische Schriftsteller unterscheiden zwischen einem ''Judäa diesseits des Jordans'' mit [[Jerusalem]] als Zentrumsstadt und einem ''Judäa jenseits des Jordan''.",
+      "plain": null
+    },
+    {
+      "id": "267627028-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Dabei ist das Judäa jenseits des [[Jordan]] nicht mit der [[Peräa]] gleichzusetzen.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 267627028,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "267627028-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Judäa (lateinisch Iudaea, von altgriechisch Ἰουδαία Judaía, dies aus reichsaramäisch אַרְעָא דִּיהוּדָיֵא, ‚Land der Juden‘, hebräisch יְהוּדָהⓘ Jehuda) ist die geografische Bezeichnung eines Gebietes in der Levante.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "267627028-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Im Hebräischen wird nicht zwischen Judäa und Juda unterschieden.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "267627028-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Jüdische Schriftsteller unterscheiden zwischen einem Judäa diesseits des Jordans mit Jerusalem als Zentrumsstadt und einem Judäa jenseits des Jordan.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "267627028-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "267627028-0003"
+        ],
+        "plain": "Dabei ist das Judäa jenseits des Jordan nicht mit der Peräa gleichzusetzen.",
+        "context_plain": [
+          "Jüdische Schriftsteller unterscheiden zwischen einem Judäa diesseits des Jordans mit Jerusalem als Zentrumsstadt und einem Judäa jenseits des Jordan."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "267627028-0002",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Gustav Volkmar",
+  "revid": 267731412,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-06-06T14:10:47Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Altphilologe (19. Jahrhundert)",
+    "Kategorie:Deutscher",
+    "Kategorie:Evangelischer Theologe (19. Jahrhundert)",
+    "Kategorie:Geboren 1809",
+    "Kategorie:Gestorben 1893",
+    "Kategorie:Hochschullehrer (Universität Zürich)",
+    "Kategorie:Mann",
+    "Kategorie:Neutestamentler",
+    "Kategorie:Patristiker"
+  ],
+  "intro_wikitext": "[[Datei:(UAZ) AB.1.1057 Volkmar.tif|mini|Gustav Volkmar]]\n'''Gustav Hermann Joseph Philipp Volkmar''' (auch ''Volckmar''; * [[11. Januar]] [[1809]] in [[Bad Hersfeld|Hersfeld]]; † [[9. Januar]] [[1893]] in [[Zürich]]) war ein deutscher Altphilologe und protestantischer Theologe. Ab 1862 war er [[Lehrstuhl]]inhaber für [[Neues Testament]] an der [[Universität Zürich]].",
+  "segments": [
+    {
+      "id": "267731412-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Gustav Hermann Joseph Philipp Volkmar''' (auch ''Volckmar''; * [[11. Januar]] [[1809]] in [[Bad Hersfeld|Hersfeld]]; † [[9. Januar]] [[1893]] in [[Zürich]]) war ein deutscher Altphilologe und protestantischer Theologe.",
+      "plain": null
+    },
+    {
+      "id": "267731412-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Ab 1862 war er [[Lehrstuhl]]inhaber für [[Neues Testament]] an der [[Universität Zürich]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 267731412,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "267731412-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Gustav Hermann Joseph Philipp Volkmar (auch Volckmar; * 11. Januar 1809 in Hersfeld; † 9. Januar 1893 in Zürich) war ein deutscher Altphilologe und protestantischer Theologe.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "267731412-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "267731412-0000"
+        ],
+        "plain": "Ab 1862 war er Lehrstuhlinhaber für Neues Testament an der Universität Zürich.",
+        "context_plain": [
+          "Gustav Hermann Joseph Philipp Volkmar (auch Volckmar; * 11. Januar 1809 in Hersfeld; † 9. Januar 1893 in Zürich) war ein deutscher Altphilologe und protestantischer Theologe."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

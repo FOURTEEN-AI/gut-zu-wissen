@@ -1,0 +1,62 @@
+{
+  "title": "Marcion",
+  "revid": 271890463,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-04T17:44:26Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Geboren im 1. Jahrhundert",
+    "Kategorie:Gestorben im 2. Jahrhundert",
+    "Kategorie:Häresiegeschichte (Alte Kirche)",
+    "Kategorie:Mann",
+    "Kategorie:Person (Sinop)",
+    "Kategorie:Reeder",
+    "Kategorie:Römer",
+    "Kategorie:Theologe (2. Jahrhundert)",
+    "Kategorie:Wikipedia:Defekte Weblinks/Ungeprüfte Archivlinks 2026-05"
+  ],
+  "intro_wikitext": "'''Marcion''' oder '''Markion''' (zu {{grcS|Μαρκίων|Markíōn}}; * zwischen etwa [[85]] und [[100]] n.&nbsp;Chr., vielleicht in [[Sinop]]e in der [[Römische Provinz|römischen Provinz]] [[Bithynia et Pontus]]<ref>vormals [[Königreich Pontos]], ([[Paphlagonien]])</ref><ref>[[Gabriele Wesch-Klein]]: ''Die Provinzen des Imperium Romanum.'' WBG, Darmstadt 2016, ISBN 978-3-534-26438-4, S.&nbsp;141–142.</ref>; † um [[160]] n.&nbsp;Chr.) war der Begründer des '''Marcionismus''' oder '''Markionismus''', einer einflussreichen [[Christentum|christlichen]] Richtung des 2.&nbsp;Jahrhunderts mit [[Gnostizismus|gnostischen]] Anklängen. Seine religiösen Bestrebungen und Lehren wurden im Prozess der Selbstdefinition der [[Alte Kirche|Alten Kirche]] als irreführend ([[Häresie|häretisch]]) bekämpft.",
+  "segments": [
+    {
+      "id": "271890463-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Marcion''' oder '''Markion''' (zu {{grcS|Μαρκίων|Markíōn}}; * zwischen etwa [[85]] und [[100]] n.&nbsp;Chr., vielleicht in [[Sinop]]e in der [[Römische Provinz|römischen Provinz]] [[Bithynia et Pontus]]<ref>vormals [[Königreich Pontos]], ([[Paphlagonien]])</ref><ref>[[Gabriele Wesch-Klein]]: ''Die Provinzen des Imperium Romanum.'' WBG, Darmstadt 2016, ISBN 978-3-534-26438-4, S.&nbsp;141–142.</ref>; † um [[160]] n.&nbsp;Chr.) war der Begründer des '''Marcionismus''' oder '''Markionismus''', einer einflussreichen [[Christentum|christlichen]] Richtung des 2.&nbsp;Jahrhunderts mit [[Gnostizismus|gnostischen]] Anklängen.",
+      "plain": null
+    },
+    {
+      "id": "271890463-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Seine religiösen Bestrebungen und Lehren wurden im Prozess der Selbstdefinition der [[Alte Kirche|Alten Kirche]] als irreführend ([[Häresie|häretisch]]) bekämpft.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271890463,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271890463-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Marcion oder Markion (zu altgriechisch Μαρκίων Markíōn; * zwischen etwa 85 und 100 n. Chr., vielleicht in Sinope in der römischen Provinz Bithynia et Pontus; † um 160 n. Chr.) war der Begründer des Marcionismus oder Markionismus, einer einflussreichen christlichen Richtung des 2. Jahrhunderts mit gnostischen Anklängen.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271890463-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271890463-0000"
+        ],
+        "plain": "Seine religiösen Bestrebungen und Lehren wurden im Prozess der Selbstdefinition der Alten Kirche als irreführend (häretisch) bekämpft.",
+        "context_plain": [
+          "Marcion oder Markion (zu altgriechisch Μαρκίων Markíōn; * zwischen etwa 85 und 100 n. Chr., vielleicht in Sinope in der römischen Provinz Bithynia et Pontus; † um 160 n. Chr.) war der Begründer des Marcionismus oder Markionismus, einer einflussreichen christlichen Richtung des 2. Jahrhunderts mit gnostischen Anklängen."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

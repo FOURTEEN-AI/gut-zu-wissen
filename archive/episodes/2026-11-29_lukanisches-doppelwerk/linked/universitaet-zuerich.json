@@ -1,0 +1,186 @@
+{
+  "title": "Universität Zürich",
+  "revid": 272384714,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-22T17:55:01Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Bildungseinrichtung in Zürich",
+    "Kategorie:Bildungseinrichtungsgründung 1833",
+    "Kategorie:Kulturgut von nationaler Bedeutung im Kanton Zürich",
+    "Kategorie:Universität Zürich",
+    "Kategorie:Universität in der Schweiz"
+  ],
+  "intro_wikitext": "<!-- schweizbezogen -->\n{{Infobox Hochschule\n| Logo = Universität Zürich logo.svg\n| Motto = \n| Gründungsdatum = 1833 (Rechtsvorgänger: 1525)\n| Ort = [[Zürich]]\n| Staat = {{CHE2}}\n| Leitung = [[Michael Schaepman]]<ref>{{Internetquelle |url=https://www.uzh.ch/cmsssl/de/about/management/unileitung.html |titel=Universitätsleitung |werk=Universität Zürich |abruf=2020-08-03}}</ref>\n| Leitungstitel = Rektor\n| Studentenzahl = 28'476 <small>(2024)</small><ref name=\"Jahresbericht24\" />\n| Mitarbeiterzahl = 10'300 <small>(2024)</small><ref name=\"Jahresbericht24Personal\" />\n| davon Professoren = 742 <small>(2024)</small><ref name=\"Jahresbericht24Personal\">{{Internetquelle |url=https://www.jahresbericht.uzh.ch/de/2024/fakten/statistik-personal |titel=Jahresbericht 2024, Statistik Personal |werk=Universität Zürich |abruf=2025-05-29}}</ref>\n| Trägerschaft = [[Kanton Zürich]]\n| Jahresetat = 1'699 Mio. [[Schweizer Franken|CHF]] <small>(2024)</small><ref name=\"Jahresbericht24Finanzen\">{{Internetquelle |url=https://www.jahresbericht.uzh.ch/de/2024/fakten/finanzen |titel=Jahresbericht 2024, Finanzen |werk=Universität Zürich |abruf=2025-05-29}}</ref>\n| Netzwerke = [[League of European Research Universities|LERU]], [[Internationale Bodensee-Hochschule|IBH]], [[Swissuniversities]]<ref name=\"swiss\" />\n| Website = [https://www.uzh.ch/ www.uzh.ch]\n}}\n[[Datei:Uni Zuerich Siegel.svg|mini|Siegel der Universität Zürich]]\n\nDie '''Universität Zürich''' (kurz '''UZH''') ist eine [[Universität]] in [[Zürich]], in der [[Schweiz]]. Mit rund 28'000 Studierenden (Stand: Herbst 2022) ist sie die grösste der zwölf [[Liste der Hochschulen in der Schweiz#Universitäre Hochschulen gemäss Hochschulförderungs- und Koordinationsgesetz (HFKG)|Schweizer Universitäten]].\n\nSie war im Jahr 1833 die erste von einem demokratischen Staatswesen gegründete Universität Europas und ist bis dato mit insgesamt dreizehn [[Liste der Nobelpreisträger|Nobelpreisträgern]] assoziiert.<ref>{{HLS|10977|Autor=Sebastian Brändli|Datum=2013-01-28|Abruf=2020-03-01}}</ref>\n\nAls [[Volluniversität]] vereint sie unter ihrem Dach alle klassischen Fakultäten: [[Theologie]] (TRF), [[Rechtswissenschaften]] (RWF), [[Wirtschaftswissenschaften]] (WWF), [[Medizin]] (MeF), [[Veterinärmedizin]] (VSF), [[Philosophie]] (PhF; Philosophische Fakultät, mit etwa 34 Prozent aller Studierenden die grösste Fakultät<ref name=Jahresbericht24>{{Internetquelle |url=https://www.jahresbericht.uzh.ch/de/2024/fakten/statistik-studierende |titel=Jahresbericht 2024, Statistik Studierende |werk=Universität Zürich |abruf=2025-05-29}}</ref>) und [[Mathematik]]-[[Naturwissenschaft]]en (MNF).\n\nDas im Jahr 1914 fertiggestellte Hauptgebäude der Universität befindet sich am Fuss des [[Zürichberg]]s, unmittelbar neben dem Sitz der [[ETH Zürich|Eidgenössischen Technischen Hochschule Zürich]] (ETH).",
+  "segments": [
+    {
+      "id": "272384714-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Gründungsdatum = 1833 (Rechtsvorgänger: 1525)",
+      "plain": "Infobox Hochschule – Gründung: 1833 (Rechtsvorgänger: 1525)"
+    },
+    {
+      "id": "272384714-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Trägerschaft = [[Kanton Zürich]]",
+      "plain": "Infobox Hochschule – Trägerschaft: Kanton Zürich"
+    },
+    {
+      "id": "272384714-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Ort = [[Zürich]]",
+      "plain": "Infobox Hochschule – Ort: Zürich"
+    },
+    {
+      "id": "272384714-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Staat = {{CHE2}}",
+      "plain": "Infobox Hochschule – Land: Schweiz"
+    },
+    {
+      "id": "272384714-0004",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Leitung = [[Michael Schaepman]]<ref>{{Internetquelle |url=https://www.uzh.ch/cmsssl/de/about/management/unileitung.html |titel=Universitätsleitung |werk=Universität Zürich |abruf=2020-08-03}}</ref> | Leitungstitel = Rektor",
+      "plain": "Infobox Hochschule – Rektor: Michael Schaepman"
+    },
+    {
+      "id": "272384714-0005",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Studentenzahl = 28'476 <small>(2024)</small><ref name=\"Jahresbericht24\" />",
+      "plain": "Infobox Hochschule – Studierende: 28'476 (2024)"
+    },
+    {
+      "id": "272384714-0006",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Mitarbeiterzahl = 10'300 <small>(2024)</small><ref name=\"Jahresbericht24Personal\" />",
+      "plain": "Infobox Hochschule – Mitarbeiter: 10'300 (2024)"
+    },
+    {
+      "id": "272384714-0007",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | davon Professoren = 742 <small>(2024)</small><ref name=\"Jahresbericht24Personal\">{{Internetquelle |url=https://www.jahresbericht.uzh.ch/de/2024/fakten/statistik-personal |titel=Jahresbericht 2024, Statistik Personal |werk=Universität Zürich |abruf=2025-05-29}}</ref>",
+      "plain": "Infobox Hochschule – davon Professoren: 742 (2024)"
+    },
+    {
+      "id": "272384714-0008",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Jahresetat = 1'699 Mio. [[Schweizer Franken|CHF]] <small>(2024)</small><ref name=\"Jahresbericht24Finanzen\">{{Internetquelle |url=https://www.jahresbericht.uzh.ch/de/2024/fakten/finanzen |titel=Jahresbericht 2024, Finanzen |werk=Universität Zürich |abruf=2025-05-29}}</ref>",
+      "plain": "Infobox Hochschule – Jahresetat: 1'699 Mio. CHF (2024)"
+    },
+    {
+      "id": "272384714-0009",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Netzwerke = [[League of European Research Universities|LERU]], [[Internationale Bodensee-Hochschule|IBH]], [[Swissuniversities]]<ref name=\"swiss\" />",
+      "plain": "Infobox Hochschule – Netzwerke: LERU, IBH, Swissuniversities"
+    },
+    {
+      "id": "272384714-0010",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Hochschule | Website = [https://www.uzh.ch/ www.uzh.ch]",
+      "plain": "Infobox Hochschule – Website: www.uzh.ch"
+    },
+    {
+      "id": "272384714-0011",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Universität Zürich''' (kurz '''UZH''') ist eine [[Universität]] in [[Zürich]], in der [[Schweiz]].",
+      "plain": null
+    },
+    {
+      "id": "272384714-0012",
+      "type": "sentence",
+      "section": "",
+      "raw": "Mit rund 28'000 Studierenden (Stand: Herbst 2022) ist sie die grösste der zwölf [[Liste der Hochschulen in der Schweiz#Universitäre Hochschulen gemäss Hochschulförderungs- und Koordinationsgesetz (HFKG)|Schweizer Universitäten]].",
+      "plain": null
+    },
+    {
+      "id": "272384714-0013",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie war im Jahr 1833 die erste von einem demokratischen Staatswesen gegründete Universität Europas und ist bis dato mit insgesamt dreizehn [[Liste der Nobelpreisträger|Nobelpreisträgern]] assoziiert.<ref>{{HLS|10977|Autor=Sebastian Brändli|Datum=2013-01-28|Abruf=2020-03-01}}</ref>",
+      "plain": null
+    },
+    {
+      "id": "272384714-0014",
+      "type": "sentence",
+      "section": "",
+      "raw": "Als [[Volluniversität]] vereint sie unter ihrem Dach alle klassischen Fakultäten: [[Theologie]] (TRF), [[Rechtswissenschaften]] (RWF), [[Wirtschaftswissenschaften]] (WWF), [[Medizin]] (MeF), [[Veterinärmedizin]] (VSF), [[Philosophie]] (PhF; Philosophische Fakultät, mit etwa 34 Prozent aller Studierenden die grösste Fakultät<ref name=Jahresbericht24>{{Internetquelle |url=https://www.jahresbericht.uzh.ch/de/2024/fakten/statistik-studierende |titel=Jahresbericht 2024, Statistik Studierende |werk=Universität Zürich |abruf=2025-05-29}}</ref>) und [[Mathematik]]-[[Naturwissenschaft]]en (MNF).",
+      "plain": null
+    },
+    {
+      "id": "272384714-0015",
+      "type": "sentence",
+      "section": "",
+      "raw": "Das im Jahr 1914 fertiggestellte Hauptgebäude der Universität befindet sich am Fuss des [[Zürichberg]]s, unmittelbar neben dem Sitz der [[ETH Zürich|Eidgenössischen Technischen Hochschule Zürich]] (ETH).",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272384714,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272384714-0012",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272384714-0011"
+        ],
+        "plain": "Mit rund 28'000 Studierenden (Stand: Herbst 2022) ist sie die grösste der zwölf Schweizer Universitäten.",
+        "context_plain": [
+          "Die Universität Zürich (kurz UZH) ist eine Universität in Zürich, in der Schweiz."
+        ]
+      },
+      {
+        "segment_id": "272384714-0013",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272384714-0011",
+          "272384714-0012"
+        ],
+        "plain": "Sie war im Jahr 1833 die erste von einem demokratischen Staatswesen gegründete Universität Europas und ist bis dato mit insgesamt dreizehn Nobelpreisträgern assoziiert.",
+        "context_plain": [
+          "Die Universität Zürich (kurz UZH) ist eine Universität in Zürich, in der Schweiz.",
+          "Mit rund 28'000 Studierenden (Stand: Herbst 2022) ist sie die grösste der zwölf Schweizer Universitäten."
+        ]
+      },
+      {
+        "segment_id": "272384714-0014",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272384714-0011",
+          "272384714-0012",
+          "272384714-0013"
+        ],
+        "plain": "Als Volluniversität vereint sie unter ihrem Dach alle klassischen Fakultäten: Theologie (TRF), Rechtswissenschaften (RWF), Wirtschaftswissenschaften (WWF), Medizin (MeF), Veterinärmedizin (VSF), Philosophie (PhF; Philosophische Fakultät, mit etwa 34 Prozent aller Studierenden die grösste Fakultät) und Mathematik-Naturwissenschaften (MNF).",
+        "context_plain": [
+          "Die Universität Zürich (kurz UZH) ist eine Universität in Zürich, in der Schweiz.",
+          "Mit rund 28'000 Studierenden (Stand: Herbst 2022) ist sie die grösste der zwölf Schweizer Universitäten.",
+          "Sie war im Jahr 1833 die erste von einem demokratischen Staatswesen gegründete Universität Europas und ist bis dato mit insgesamt dreizehn Nobelpreisträgern assoziiert."
+        ]
+      },
+      {
+        "segment_id": "272384714-0015",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Das im Jahr 1914 fertiggestellte Hauptgebäude der Universität befindet sich am Fuss des Zürichbergs, unmittelbar neben dem Sitz der Eidgenössischen Technischen Hochschule Zürich (ETH).",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

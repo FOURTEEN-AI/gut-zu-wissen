@@ -1,0 +1,114 @@
+{
+  "title": "Päpstliche Bibelkommission",
+  "revid": 272010643,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-09T10:09:01Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Bibelwissenschaftliche Institution",
+    "Kategorie:Forschungseinrichtungsgründung 1902",
+    "Kategorie:Liste (Theologen)",
+    "Kategorie:Päpstliche Kommission"
+  ],
+  "intro_wikitext": "Die '''Päpstliche Bibelkommission''' ({{LaS|Pontificia Commisio Biblica}}) ist eine von [[Papst]] [[Leo XIII.]] 1902 ins Leben gerufene [[Päpstliche Kommission]]. Die Kommission besteht aus führenden [[Römisch-katholische Kirche|katholischen]] [[Exegese|Exegeten]], sie berät den Papst in Bibelfragen und führt in seinem Auftrag wissenschaftliche Untersuchungen durch. Die Päpstliche Bibelkommission erstellt auch [[Gutachten]] bei [[Lehrbeanstandungsverfahren]]. Sie ist dem [[Dikasterium für die Glaubenslehre]] zugeordnet, dessen [[Präfekt (Römische Kurie)|Präfekt]] von Amts wegen auch Präsident der Päpstlichen Bibelkommission ist. Der Vorstand besteht aus dem Präsidenten [[Víctor Manuel Fernández (Kardinal)|Víctor Manuel Kardinal Fernández]], der Sekretärin [[Núria Calduch-Benages]]<ref name=\"VA\">[https://www.vaticannews.va/de/papst/news/2021-03/vatikan-papst-franziskus-bibelkommission-frau-calduch-benages.html „Papst bringt weitere Frau in Leitungsposition“] auf ''vaticannews.va'' vom 9. März 2021</ref> und zwanzig Mitgliedern, die [[Bibelwissenschaftler]] sein müssen. Die Mitglieder der nach Bedarf aktivierten Unterkommission brauchen keine Bibelwissenschaftler zu sein, es können auch nicht katholische Fachleute in die Unterkommission berufen werden.",
+  "segments": [
+    {
+      "id": "272010643-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Päpstliche Bibelkommission''' ({{LaS|Pontificia Commisio Biblica}}) ist eine von [[Papst]] [[Leo XIII.]] 1902 ins Leben gerufene [[Päpstliche Kommission]].",
+      "plain": null
+    },
+    {
+      "id": "272010643-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Kommission besteht aus führenden [[Römisch-katholische Kirche|katholischen]] [[Exegese|Exegeten]], sie berät den Papst in Bibelfragen und führt in seinem Auftrag wissenschaftliche Untersuchungen durch.",
+      "plain": null
+    },
+    {
+      "id": "272010643-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Päpstliche Bibelkommission erstellt auch [[Gutachten]] bei [[Lehrbeanstandungsverfahren]].",
+      "plain": null
+    },
+    {
+      "id": "272010643-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie ist dem [[Dikasterium für die Glaubenslehre]] zugeordnet, dessen [[Präfekt (Römische Kurie)|Präfekt]] von Amts wegen auch Präsident der Päpstlichen Bibelkommission ist.",
+      "plain": null
+    },
+    {
+      "id": "272010643-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der Vorstand besteht aus dem Präsidenten [[Víctor Manuel Fernández (Kardinal)|Víctor Manuel Kardinal Fernández]], der Sekretärin [[Núria Calduch-Benages]]<ref name=\"VA\">[https://www.vaticannews.va/de/papst/news/2021-03/vatikan-papst-franziskus-bibelkommission-frau-calduch-benages.html „Papst bringt weitere Frau in Leitungsposition“] auf ''vaticannews.va'' vom 9. März 2021</ref> und zwanzig Mitgliedern, die [[Bibelwissenschaftler]] sein müssen.",
+      "plain": null
+    },
+    {
+      "id": "272010643-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Mitglieder der nach Bedarf aktivierten Unterkommission brauchen keine Bibelwissenschaftler zu sein, es können auch nicht katholische Fachleute in die Unterkommission berufen werden.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272010643,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272010643-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Päpstliche Bibelkommission (lateinisch Pontificia Commisio Biblica) ist eine von Papst Leo XIII. 1902 ins Leben gerufene Päpstliche Kommission.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272010643-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Kommission besteht aus führenden katholischen Exegeten, sie berät den Papst in Bibelfragen und führt in seinem Auftrag wissenschaftliche Untersuchungen durch.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272010643-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Päpstliche Bibelkommission erstellt auch Gutachten bei Lehrbeanstandungsverfahren.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272010643-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272010643-0003"
+        ],
+        "plain": "Der Vorstand besteht aus dem Präsidenten Víctor Manuel Kardinal Fernández, der Sekretärin Núria Calduch-Benages und zwanzig Mitgliedern, die Bibelwissenschaftler sein müssen.",
+        "context_plain": [
+          "Sie ist dem Dikasterium für die Glaubenslehre zugeordnet, dessen Präfekt von Amts wegen auch Präsident der Päpstlichen Bibelkommission ist."
+        ]
+      },
+      {
+        "segment_id": "272010643-0005",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Mitglieder der nach Bedarf aktivierten Unterkommission brauchen keine Bibelwissenschaftler zu sein, es können auch nicht katholische Fachleute in die Unterkommission berufen werden.",
+        "context_plain": []
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "272010643-0003",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

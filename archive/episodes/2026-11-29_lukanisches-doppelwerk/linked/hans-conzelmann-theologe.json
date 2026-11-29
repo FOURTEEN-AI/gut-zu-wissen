@@ -1,0 +1,48 @@
+{
+  "title": "Hans Conzelmann (Theologe)",
+  "revid": 263444558,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-01-18T16:17:09Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Christliche Literatur",
+    "Kategorie:Deutscher",
+    "Kategorie:Evangelischer Theologe (20. Jahrhundert)",
+    "Kategorie:Geboren 1915",
+    "Kategorie:Gestorben 1989",
+    "Kategorie:Hochschullehrer (Georg-August-Universität Göttingen)",
+    "Kategorie:Korporierter im Wingolf",
+    "Kategorie:Mann",
+    "Kategorie:Mitglied der Niedersächsischen Akademie der Wissenschaften zu Göttingen",
+    "Kategorie:Neutestamentler",
+    "Kategorie:Person (Albstadt)",
+    "Kategorie:Person (Evangelische Landeskirche in Württemberg)",
+    "Kategorie:Sachbuchautor (Theologie)",
+    "Kategorie:Sachliteratur (Theologie)"
+  ],
+  "intro_wikitext": "'''Hans Conzelmann''' (* [[27. Oktober]] [[1915]] in [[Tailfingen]] (Württemberg); † [[20. Juni]] [[1989]] in [[Göttingen]]) war ein deutscher [[Protestantismus|evangelischer]] [[Theologe]] und [[Neues Testament|neutestamentlicher]] Wissenschaftler.",
+  "segments": [
+    {
+      "id": "263444558-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Hans Conzelmann''' (* [[27. Oktober]] [[1915]] in [[Tailfingen]] (Württemberg); † [[20. Juni]] [[1989]] in [[Göttingen]]) war ein deutscher [[Protestantismus|evangelischer]] [[Theologe]] und [[Neues Testament|neutestamentlicher]] Wissenschaftler.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 263444558,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "263444558-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Hans Conzelmann (* 27. Oktober 1915 in Tailfingen (Württemberg); † 20. Juni 1989 in Göttingen) war ein deutscher evangelischer Theologe und neutestamentlicher Wissenschaftler.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

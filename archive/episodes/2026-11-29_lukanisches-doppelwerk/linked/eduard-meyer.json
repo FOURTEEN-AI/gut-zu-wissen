@@ -1,0 +1,133 @@
+{
+  "title": "Eduard Meyer",
+  "revid": 263678040,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-01-25T19:47:03Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Althistoriker",
+    "Kategorie:Altorientalist",
+    "Kategorie:DNVP-Mitglied",
+    "Kategorie:Deutscher",
+    "Kategorie:Ehrendoktor einer Universität",
+    "Kategorie:Geboren 1855",
+    "Kategorie:Gestorben 1930",
+    "Kategorie:Hochschullehrer (Martin-Luther-Universität Halle-Wittenberg)",
+    "Kategorie:Hochschullehrer (Universität Breslau)",
+    "Kategorie:Hochschullehrer (Universität Leipzig)",
+    "Kategorie:Korrespondierendes Mitglied der Russischen Akademie der Wissenschaften",
+    "Kategorie:Mann",
+    "Kategorie:Mitglied der Accademia delle Scienze di Torino",
+    "Kategorie:Mitglied der Deutschen Vaterlandspartei",
+    "Kategorie:Mitglied der Königlich Niederländischen Akademie der Wissenschaften",
+    "Kategorie:Mitglied der Niedersächsischen Akademie der Wissenschaften zu Göttingen",
+    "Kategorie:Mitglied der Preußischen Akademie der Wissenschaften",
+    "Kategorie:Mitglied der Ungarischen Akademie der Wissenschaften",
+    "Kategorie:Mitglied des Deutschen Archäologischen Instituts",
+    "Kategorie:Person (Hamburg)",
+    "Kategorie:Rektor (Humboldt-Universität zu Berlin)",
+    "Kategorie:Träger des Pour le Mérite (Friedensklasse)",
+    "Kategorie:Ägyptologe"
+  ],
+  "intro_wikitext": "{{Begriffsklärungshinweis}}\n[[Datei:Eduard Meyer (1925).tif|mini|hochkant|Eduard Meyer (1925)]]\n[[Datei:Eduard Meyer.jpg|mini|hochkant|Eduard Meyer, Gemälde 1910/11 von [[Lovis Corinth]], ([[Kunsthalle Hamburg]])]]\n\n'''Eduard Meyer''' (* [[25. Januar]] [[1855]] in [[Hamburg]]; † [[31. August]] [[1930]] in [[Berlin]]) war ein deutscher [[Althistoriker]], [[Ägyptologe]] und [[Altorientalist]]. Er war einer der letzten Historiker, die eine wissenschaftliche Gesamtdarstellung des [[Altertum]]s (und nicht nur der griechisch-römischen [[Antike]]) verfassten. Sein Bruder war der [[Keltologie|Keltologe]] [[Kuno Meyer (Keltologe)|Kuno Meyer]].\n\nMeyers Hauptwerk ist die ''Geschichte des Alterthums'' (5 Bände, 1884–1902). Indem er die historische Entwicklung in Vorderasien, [[Altes Ägypten|Ägypten]] und [[Antikes Griechenland|Griechenland]] bis um 355&nbsp;v.&nbsp;Chr. in einen umfassenden politik-, wirtschafts- und kulturgeschichtlichen Rahmen stellte, befreite er die griechische Geschichte aus der bislang üblichen isolierten Betrachtungsweise. Das Werk gilt als erstrangiger Beitrag zur Altertumswissenschaft.",
+  "segments": [
+    {
+      "id": "263678040-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Eduard Meyer''' (* [[25. Januar]] [[1855]] in [[Hamburg]]; † [[31. August]] [[1930]] in [[Berlin]]) war ein deutscher [[Althistoriker]], [[Ägyptologe]] und [[Altorientalist]].",
+      "plain": null
+    },
+    {
+      "id": "263678040-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er war einer der letzten Historiker, die eine wissenschaftliche Gesamtdarstellung des [[Altertum]]s (und nicht nur der griechisch-römischen [[Antike]]) verfassten.",
+      "plain": null
+    },
+    {
+      "id": "263678040-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sein Bruder war der [[Keltologie|Keltologe]] [[Kuno Meyer (Keltologe)|Kuno Meyer]].",
+      "plain": null
+    },
+    {
+      "id": "263678040-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Meyers Hauptwerk ist die ''Geschichte des Alterthums'' (5 Bände, 1884–1902).",
+      "plain": null
+    },
+    {
+      "id": "263678040-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Indem er die historische Entwicklung in Vorderasien, [[Altes Ägypten|Ägypten]] und [[Antikes Griechenland|Griechenland]] bis um 355&nbsp;v.&nbsp;Chr. in einen umfassenden politik-, wirtschafts- und kulturgeschichtlichen Rahmen stellte, befreite er die griechische Geschichte aus der bislang üblichen isolierten Betrachtungsweise.",
+      "plain": null
+    },
+    {
+      "id": "263678040-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Das Werk gilt als erstrangiger Beitrag zur Altertumswissenschaft.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 263678040,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "263678040-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "263678040-0000"
+        ],
+        "plain": "Er war einer der letzten Historiker, die eine wissenschaftliche Gesamtdarstellung des Altertums (und nicht nur der griechisch-römischen Antike) verfassten.",
+        "context_plain": [
+          "Eduard Meyer (* 25. Januar 1855 in Hamburg; † 31. August 1930 in Berlin) war ein deutscher Althistoriker, Ägyptologe und Altorientalist."
+        ]
+      },
+      {
+        "segment_id": "263678040-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "263678040-0000",
+          "263678040-0001",
+          "263678040-0002"
+        ],
+        "plain": "Meyers Hauptwerk ist die Geschichte des Alterthums (5 Bände, 1884–1902).",
+        "context_plain": [
+          "Eduard Meyer (* 25. Januar 1855 in Hamburg; † 31. August 1930 in Berlin) war ein deutscher Althistoriker, Ägyptologe und Altorientalist.",
+          "Er war einer der letzten Historiker, die eine wissenschaftliche Gesamtdarstellung des Altertums (und nicht nur der griechisch-römischen Antike) verfassten.",
+          "Sein Bruder war der Keltologe Kuno Meyer."
+        ]
+      },
+      {
+        "segment_id": "263678040-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "263678040-0003"
+        ],
+        "plain": "Indem er die historische Entwicklung in Vorderasien, Ägypten und Griechenland bis um 355 v. Chr. in einen umfassenden politik-, wirtschafts- und kulturgeschichtlichen Rahmen stellte, befreite er die griechische Geschichte aus der bislang üblichen isolierten Betrachtungsweise.",
+        "context_plain": [
+          "Meyers Hauptwerk ist die Geschichte des Alterthums (5 Bände, 1884–1902)."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "263678040-0002",
+        "reason": "context_invalid"
+      },
+      {
+        "segment_id": "263678040-0005",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

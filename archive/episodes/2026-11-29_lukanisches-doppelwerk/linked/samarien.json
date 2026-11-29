@@ -1,0 +1,68 @@
+{
+  "title": "Samarien",
+  "revid": 270471444,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-09-14T08:39:39Z",
+  "fetched_at": "2026-11-29T11:59:10Z",
+  "categories": [
+    "Kategorie:Geographie (Israel)",
+    "Kategorie:Geographie (Westjordanland)",
+    "Kategorie:Ort in der Bibel"
+  ],
+  "intro_wikitext": "[[Datei:Samaria, George Adam Smith.jpg|mini|Karte von 1894]]\n[[Datei:Gaza WestBank panorama.jpg|mini|Landschaft in Samarien]]\n'''Samarien''' ([[Lateinische Sprache|lat.]]/[[Englische Sprache|engl.]] ''Samaria'') bezeichnet geografisch im Wesentlichen den nördlichen Teil des heutigen [[Westjordanland]]s (Gebiet von [[Nablus]]). Der deutsche Name Samarien leitet sich ab von der griechischen Bezeichnung von ''Schomron'' ([[Plene-Schreibung|Plene]]: {{heS|שומרון&lrm;|modern=1}}, [[Vokalisierung (Schrift)#Hebräische Schrift|vokalisiert]] {{heS|שֹׁמְרוֹן&lrm;|Šomrōn|el=Σαμαρεία}}; davon abgeleitet {{arS|ألسامرة&lrm;|w=as-Sāmara}}). Auf Arabisch heißt die Region auch {{arF|جبال نابلس&lrm;|w=Dschibal Nablus|d=Ǧibāl Nābulus}}, „Nablus-Gebirge“.",
+  "segments": [
+    {
+      "id": "270471444-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Samarien''' ([[Lateinische Sprache|lat.]]/[[Englische Sprache|engl.]] ''Samaria'') bezeichnet geografisch im Wesentlichen den nördlichen Teil des heutigen [[Westjordanland]]s (Gebiet von [[Nablus]]).",
+      "plain": null
+    },
+    {
+      "id": "270471444-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der deutsche Name Samarien leitet sich ab von der griechischen Bezeichnung von ''Schomron'' ([[Plene-Schreibung|Plene]]: {{heS|שומרון&lrm;|modern=1}}, [[Vokalisierung (Schrift)#Hebräische Schrift|vokalisiert]] {{heS|שֹׁמְרוֹן&lrm;|Šomrōn|el=Σαμαρεία}}; davon abgeleitet {{arS|ألسامرة&lrm;|w=as-Sāmara}}).",
+      "plain": null
+    },
+    {
+      "id": "270471444-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Auf Arabisch heißt die Region auch {{arF|جبال نابلس&lrm;|w=Dschibal Nablus|d=Ǧibāl Nābulus}}, „Nablus-Gebirge“.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 270471444,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "270471444-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Samarien (lat./engl. Samaria) bezeichnet geografisch im Wesentlichen den nördlichen Teil des heutigen Westjordanlands (Gebiet von Nablus).",
+        "context_plain": []
+      },
+      {
+        "segment_id": "270471444-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "270471444-0000"
+        ],
+        "plain": "Der deutsche Name Samarien leitet sich ab von der griechischen Bezeichnung von Schomron (Plene: hebräisch שומרון, vokalisiert hebräisch שֹׁמְרוֹן Šomrōn, griechisch Σαμαρεία; davon abgeleitet arabisch ألسامرة as-Sāmara).",
+        "context_plain": [
+          "Samarien (lat./engl. Samaria) bezeichnet geografisch im Wesentlichen den nördlichen Teil des heutigen Westjordanlands (Gebiet von Nablus)."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "270471444-0002",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}
