@@ -1,5 +1,9 @@
-"""Article of the day and the daily run (phase 3; design: "Betrieb", "Fehlerbehandlung";
+"""Article of the week and the weekly run (phase 3; design: "Betrieb", "Fehlerbehandlung";
 spike S8, docs/spikes/s8-artikel-des-tages.md).
+
+The weekly run chooses among the articles of the day of the last seven full days (the day of the
+run excluded): the one with the most page views on its day, after the gates. The others follow
+in the same order as substitutes, then the random featured articles.
 
 Source: the German Wikipedia lists every day's featured article ("Artikel des Tages") on
 `Wikipedia:Hauptseite/Artikel des Tages/Chronologie <year>`, one line per day,
@@ -13,7 +17,7 @@ costs nothing and does not count towards the limit. After a gate failure, an exh
 unknown article the day moves on to the next substitute, at most `substitute_articles_max` times;
 then the episode is dropped. A Jev abort drops the episode at once (no substitute, error table).
 
-The daily decisions are pure functions or take their collaborators as arguments; tests use fakes.
+The weekly decisions are pure functions or take their collaborators as arguments; tests use fakes.
 """
 
 from __future__ import annotations
@@ -21,11 +25,15 @@ from __future__ import annotations
 import logging
 import random
 import re
-from collections.abc import Callable, Iterator, Sequence
+from collections.abc import Callable, Iterator, Mapping, Sequence
 from dataclasses import dataclass, field
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
+from typing import Protocol
+from urllib.parse import quote
 
-from gut_zu_wissen.fetch import ArticleNotFoundError, WikipediaApi
+import httpx
+
+from gut_zu_wissen.fetch import USER_AGENT, ArticleNotFoundError, WikipediaApi
 from gut_zu_wissen.gates import is_living_person, repeat_gate_allows
 from gut_zu_wissen.orchestrator import GateFailure, JevAbortFailure
 
@@ -35,6 +43,10 @@ log = logging.getLogger("gut_zu_wissen.daily")
 CHRONOLOGY_PAGE = "Wikipedia:Hauptseite/Artikel des Tages/Chronologie {year}"
 WEEKDAY_PAGE = "Wikipedia:Hauptseite/Artikel des Tages/{weekday}"
 WEEKDAYS = ("Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag")
+PAGEVIEWS_URL = (
+    "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
+    "de.wikipedia/all-access/user/{title}/daily/{day}/{day}"
+)
 FEATURED_CATEGORIES = ("Kategorie:Wikipedia:Exzellent", "Kategorie:Wikipedia:Lesenswert")
 
 _LINK = re.compile(r"\[\[([^\]|#]+)(?:\|[^\]]*)?\]\]")
@@ -42,6 +54,30 @@ _LINK = re.compile(r"\[\[([^\]|#]+)(?:\|[^\]]*)?\]\]")
 
 class ArticleOfTheDayError(Exception):
     """No article of the day could be found for the date."""
+
+
+class PageviewsApi(Protocol):
+    def views(self, title: str, day: date) -> int | None:
+        """Page views of the article on `day` (all access, users); None if there is no data."""
+        ...
+
+
+class HttpPageviews:
+    """Wikimedia REST pageviews API (descriptive User-Agent, one request at a time)."""
+
+    def __init__(self, client: httpx.Client | None = None) -> None:
+        self._client = client or httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=30)
+
+    def views(self, title: str, day: date) -> int | None:
+        url = PAGEVIEWS_URL.format(
+            title=quote(title.replace(" ", "_"), safe=""), day=day.strftime("%Y%m%d")
+        )
+        response = self._client.get(url)
+        if response.status_code == 404:
+            return None
+        response.raise_for_status()
+        items = response.json().get("items", [])
+        return int(items[0]["views"]) if items else None
 
 
 # ---------------------------------------------------------------- pure parsing
@@ -65,6 +101,16 @@ def parse_weekday_page(wikitext: str, day: date) -> str | None:
     if not datum or not lemma or datum.group(1) != f"{day.day:02d}.{day.month:02d}.{day.year}":
         return None
     return lemma.group(1).strip() or None
+
+
+def week_days(run_day_: date, length: int) -> list[date]:
+    """The `length` full days before `run_day_`, oldest first."""
+    return [run_day_ - timedelta(days=n) for n in range(length, 0, -1)]
+
+
+def rank_by_views(views: Mapping[str, int | None]) -> list[str]:
+    """Titles with the most views first; no data counts as 0; ties by title."""
+    return sorted(views, key=lambda title: (-(views[title] or 0), title))
 
 
 def candidate_order(titles: Sequence[str], excluded: set[str], seed: str) -> list[str]:
@@ -104,6 +150,20 @@ def article_of_the_day(api: WikipediaApi, day: date) -> str:
     if title:
         return title
     raise ArticleOfTheDayError(f"No article of the day found for {day.isoformat()}.")
+
+
+def week_titles(api: WikipediaApi, pageviews: PageviewsApi, days: Sequence[date]) -> list[str]:
+    """The articles of the day of `days` (each once), most page views on their day first."""
+    views: dict[str, int | None] = {}
+    for day in days:
+        try:
+            title = article_of_the_day(api, day)
+        except ArticleOfTheDayError as exc:
+            log.warning("%s", exc)
+            continue
+        if title not in views:
+            views[title] = pageviews.views(title, day)
+    return rank_by_views(views)
 
 
 def featured_titles(api: WikipediaApi) -> list[str]:
@@ -226,13 +286,19 @@ def _next_allowed(
 # ---------------------------------------------------------------- entry point
 
 
-def _substitutes(api: WikipediaApi, excluded: set[str], seed: str) -> Iterator[str]:
-    """The substitute candidates; the category lists are fetched when the first one is needed."""
-    yield from candidate_order(featured_titles(api), excluded, seed)
+def _substitutes(
+    api: WikipediaApi, week: Sequence[str], excluded: set[str], seed: str
+) -> Iterator[str]:
+    """The substitute candidates: the rest of the week, then the random featured articles.
+
+    The category lists are fetched when the first featured candidate is needed.
+    """
+    yield from week
+    yield from candidate_order(featured_titles(api), excluded | set(week), seed)
 
 
 def main() -> int:
-    """`python -m gut_zu_wissen.daily`: today's episode; exit 1 if the episode is dropped."""
+    """`python -m gut_zu_wissen.daily`: the episode of the week; exit 1 if it is dropped."""
     from datetime import UTC
 
     from gut_zu_wissen.archive import last_published
@@ -254,12 +320,7 @@ def main() -> int:
     day = now.date()
     api = HttpWikipediaApi()
     quotas = config["quotas"]
-    notes: list[str] = []
-    try:
-        title = article_of_the_day(api, day)
-    except ArticleOfTheDayError as exc:
-        notes.append(str(exc))
-        title = ""
+    week = week_titles(api, HttpPageviews(), week_days(day, quotas["week_days"]))
     seed = day.isoformat()
 
     def check(candidate: str) -> str | None:
@@ -271,28 +332,34 @@ def main() -> int:
         )
 
     def run_episode(name: str) -> str:
-        log.info("Daily run: '%s'", name)
+        log.info("Weekly run: '%s'", name)
         return run_title(config, name)
 
-    substitutes = _substitutes(api, {title}, seed)
-    first = title
-    if not first:  # no article of the day: the first allowed substitute takes its place
-        first = next((c for c in substitutes if check(c) is None), "")
+    notes: list[str] = []
+    if not week:
+        notes.append(
+            f"No article of the day found for the {quotas['week_days']} days before {day}."
+        )
+    substitutes = _substitutes(api, week, set(), seed)
+    # The first allowed candidate takes the place of the article of the week.
+    first = next((c for c in substitutes if check(c) is None), "")
     try:
         if not first:
-            result = DayResult(dropped_reason="No article of the day and no allowed substitute.")
+            result = DayResult(dropped_reason="No article of the week and no allowed substitute.")
         else:
             result = run_day(
                 first, substitutes, quotas["substitute_articles_max"], run_episode, check
             )
     except (MissingKeyError, FixedAudioError) as exc:
         print(f"::error::Aborted: {exc}")
-        write_job_summary(f"## Daily run aborted\n\n{exc}")
+        write_job_summary(f"## Weekly run aborted\n\n{exc}")
         return 1
     result.notes[:0] = notes
     summary = "\n".join(f"- {n}" for n in result.notes)
     if result.episode_id:
-        write_job_summary(f"## Daily run\n\nArticles tried: {', '.join(result.tried)}\n\n{summary}")
+        write_job_summary(
+            f"## Weekly run\n\nArticles tried: {', '.join(result.tried)}\n\n{summary}"
+        )
         report_success(result.episode_id)
         return 0
     print(f"::error::Episode dropped: {result.dropped_reason}")

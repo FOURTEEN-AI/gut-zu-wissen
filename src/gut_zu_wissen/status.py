@@ -162,11 +162,13 @@ def running_from(
     return Running(live.title, STEPS.index(live.step), parse_timestamp(live.started_at), changed)
 
 
-def next_slot(moment: datetime, daily_time_utc: str) -> datetime:
-    """The first daily publication time (`HH:MM` UTC) at or after `moment`."""
-    hour, minute = (int(part) for part in daily_time_utc.split(":"))
+def next_slot(moment: datetime, publish_time_utc: str, publish_weekday: int) -> datetime:
+    """The first weekly publication time (`HH:MM` UTC on `publish_weekday`, Monday = 0) at or
+    after `moment`."""
+    hour, minute = (int(part) for part in publish_time_utc.split(":"))
     slot = moment.replace(hour=hour, minute=minute, second=0, microsecond=0)
-    return slot if slot >= moment else slot + timedelta(days=1)
+    slot += timedelta(days=(publish_weekday - slot.weekday()) % 7)
+    return slot if slot >= moment else slot + timedelta(days=7)
 
 
 def waiting_list(
@@ -174,11 +176,12 @@ def waiting_list(
     now: datetime,
     min_age_hours: float,
     hold_label: str,
-    daily_time_utc: str,
+    publish_time_utc: str,
+    publish_weekday: int,
 ) -> list[Waiting]:
     """Completed episodes, oldest first, with the expected automatic publication.
 
-    Mirrors `autopublish.find_due`: one episode per daily run, the oldest due one first; an
+    Mirrors `autopublish.find_due`: one episode per weekly run, the oldest due one first; an
     episode that is held, has a review error or no audio run is skipped and gets no time.
     """
     completed = sorted(
@@ -186,14 +189,14 @@ def waiting_list(
         key=lambda e: e.record.finished_at or "",
     )
     result = []
-    free = next_slot(now, daily_time_utc)
+    free = next_slot(now, publish_time_utc, publish_weekday)
     for e in completed:
         finished = parse_timestamp(e.record.finished_at or "")
         ready = finished + timedelta(hours=min_age_hours)
         check = verdict(e.record, e.review, list(e.labels), ready, min_age_hours, hold_label)
         publish_at = None
         if check.due:
-            publish_at = next_slot(max(ready, free), daily_time_utc)
+            publish_at = next_slot(max(ready, free), publish_time_utc, publish_weekday)
             free = publish_at + timedelta(minutes=1)
             note = "review" if e.review and e.review.get("status") != "answered" else ""
         elif hold_label in e.labels:
@@ -253,7 +256,8 @@ def overview(
             now,
             publishing_config["min_age_hours"],
             publishing_config["hold_label"],
-            publishing_config["daily_time_utc"],
+            publishing_config["publish_time_utc"],
+            publishing_config["publish_weekday"],
         ),
         published=published,
         failed=failed,

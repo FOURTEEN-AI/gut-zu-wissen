@@ -2,7 +2,7 @@ name: Pages
 
 # Builds the static site (`gut_zu_wissen.site`) and deploys it to GitHub Pages. Needs the
 # repository setting Pages > Source: "GitHub Actions". A push made with the workflow token does
-# not start other workflows, so the archive commits of the publish, episode, daily, resume and
+# not start other workflows, so the archive commits of the publish, episode, weekly, resume and
 # review workflows are picked up through `workflow_run`; manual changes to the site or its config
 # start it through `push`. The status page ("Was gerade entsteht", status.py) also needs: the live
 # file of a running pipeline (branch `status`; the run starts this workflow by dispatch at every
@@ -19,7 +19,7 @@ on:
       - "src/gut_zu_wissen/shownotes.py"
       - "src/gut_zu_wissen/status.py"
   workflow_run:
-    workflows: ["Publish", "Episode", "Daily", "Resume audio", "Review"]
+    workflows: ["Publish", "Episode", "Weekly", "Resume audio", "Review"]
     types: [completed]
   issues:
     types: [labeled, unlabeled]
