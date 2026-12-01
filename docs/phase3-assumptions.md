@@ -10,7 +10,7 @@ Stand: 2026-11-20. Gebaut nach deiner Vorgabe „Baue Phase 3; Veröffentlichung
 4. **Veröffentlichung auch bei `explicit: true`.** Das Feed-Flag wird gesetzt, so wie es D7 vorsieht.
 5. **Benachrichtigung = fehlgeschlagener Workflow-Lauf.** Ein verworfener Tageslauf (Ersatzartikel erschöpft, Jev-Abbruch) oder ein Absturz beendet den Lauf mit Fehler; GitHub schickt die Standard-Mail. Es gibt keine eigene Benachrichtigung.
 6. **Ohne Artikel des Tages (Chronologie und Wochentagsseite ohne Eintrag)** nimmt der Lauf den ersten erlaubten Ersatzartikel statt abzubrechen.
-7. **Ein Lauf pro Tag**, höchstens eine Folge pro Lauf. Bei Rückstau folgt die nächste am nächsten Tag oder per manuellem Start des Workflows.
+7. **Ein Lauf pro Woche** (seit 2026-12-01: Samstag 03:17 UTC, Veröffentlichung Sonntag 10:00 UTC), höchstens eine Folge pro Lauf. Bei Rückstau folgt die nächste am nächsten Sonntag oder per manuellem Start des Workflows. Artikel der Woche: meiste Seitenaufrufe am Tag der Hauptseiten-Präsenz unter den 7 Artikeln des Tages der letzten 7 vollen Tage.
 8. **Ein Absturz** (nicht `GateFailure`) im Tageslauf sucht keinen Ersatzartikel, sondern eskaliert mit Traceback, so wie im manuellen Lauf.
 
 ## Offen für dich

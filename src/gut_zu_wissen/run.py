@@ -585,7 +585,7 @@ def run_title(config: dict, title: str) -> str:
     """One complete run for `title` with the live clients; returns the episode ID.
 
     Every call builds fresh clients and usage counters, so each episode's cost log counts only its
-    own run (the daily run may try substitute articles). Raises what `run` raises.
+    own run (the weekly run may try substitute articles). Raises what `run` raises.
     """
     max_tokens = config["quotas"]["llm_max_tokens"]
     models = config["models"]

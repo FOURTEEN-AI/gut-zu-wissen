@@ -1,8 +1,8 @@
 """Delayed automatic publication (phase 3, user decision 2026-11-20).
 
-A completed episode is published at a fixed time of the day (the schedule of `auto-publish.yml`,
-10:00 UTC) if its run ended at least `min_age_hours` before; the owner can intervene until then. It
-is published without further action, unless something stops it:
+A completed episode is published at a fixed time of the week (the schedule of `auto-publish.yml`,
+Sunday 10:00 UTC) if its run ended at least `min_age_hours` before; the owner can intervene until
+then. It is published without further action, unless something stops it:
 
 - the review issue carries the label `hold_label` (the owner's brake; remove the label to release),
 - the review found an error (`outcome == "error"`): a person decides then, with `publish.yml`,
@@ -11,7 +11,7 @@ is published without further action, unless something stops it:
 `python -m gut_zu_wissen.autopublish` prints the verdict per completed episode and writes the first
 due one (oldest first) as the step outputs `episode_id` and `run_id` for the workflow, which then
 runs the same steps as `publish.yml`. One episode per run; with a backlog the next one follows on
-the next day (or by a manual run).
+the next Sunday (or by a manual run).
 """
 
 from __future__ import annotations

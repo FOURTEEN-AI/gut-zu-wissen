@@ -94,11 +94,11 @@ These retire the open risks before the build starts.
 All items ✅ done in code (2026-11-20; `gut_zu_wissen.daily`, `gut_zu_wissen.autopublish`, workflows `daily.yml` and `auto-publish.yml`). The first live runs are still to be watched (see `docs/phase3-assumptions.md`).
 
 - Resolve the article of the day. ✅ Spike S8 (`docs/spikes/s8-artikel-des-tages.md`): chronology page `Wikipedia:Hauptseite/Artikel des Tages/Chronologie <year>` (written by a bot at 23:00 UTC), the weekday page as fallback.
-- Cron `17 3 * * *` (`daily.yml`). ✅
+- Cron `17 3 * * *` (`daily.yml`). ✅ Umgestellt auf wöchentlich (decided 2026-12-01): cron `17 3 * * 6` (Saturday); article of the week = the article of the day of the last 7 full days with the most page views on its day (`week_titles`, `[quotas] week_days`), gates first, the rest of the week as first substitutes. ✅
 - Gate failures (living person, recent episode, too few facts) and used-up budgets → substitute article. ✅
 - Substitute article: random from Exzellent/Lesenswert (`Kategorie:Wikipedia:Exzellent`, `Kategorie:Wikipedia:Lesenswert`), seeded with the date, living-person and recent-episode gates checked before selection, max 2 (`substitute_articles_max`), otherwise the episode is dropped. ✅
 - Jev abort: escalation and the episode is dropped, no substitute. ✅ A dropped episode or a crash fails the workflow run; GitHub mails the owner.
-- Delayed automatic publication (decided 2026-11-20): `auto-publish.yml` publishes the episode once a day at a fixed time (10:00 UTC) if its run ended at least `min_age_hours` (config `[publishing]`, 2) before. The owner holds it with the label `hold` on the review issue; an episode whose review found an error is never published automatically. ✅
+- Delayed automatic publication (decided 2026-11-20): `auto-publish.yml` publishes the episode once a week (Sunday 10:00 UTC; weekly since 2026-12-01) if its run ended at least `min_age_hours` (config `[publishing]`, 2) before. The owner holds it with the label `hold` on the review issue; an episode whose review found an error is never published automatically. ✅
 - Status page "Was gerade entsteht" (decided 2026-11-22, D9): ✅ Done in code (`gut_zu_wissen.status`, `gut_zu_wissen.progress`, `werkstatt.html`); the first live run is still to be watched.
 
 ## Decisions

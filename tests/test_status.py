@@ -78,35 +78,36 @@ def test_audio_resume_after_a_failed_run_is_shown():
 # ---------------------------------------------------------------- waiting
 
 
+SUNDAY = 6
+
+
 def test_next_slot():
-    assert next_slot(datetime(2026, 11, 22, 9, 0, tzinfo=UTC), "10:00") == datetime(
-        2026, 11, 22, 10, 0, tzinfo=UTC
+    sunday = datetime(2026, 11, 22, 10, 0, tzinfo=UTC)
+    assert next_slot(datetime(2026, 11, 22, 9, 0, tzinfo=UTC), "10:00", SUNDAY) == sunday
+    assert next_slot(sunday, "10:00", SUNDAY) == sunday
+    assert next_slot(datetime(2026, 11, 22, 10, 1, tzinfo=UTC), "10:00", SUNDAY) == datetime(
+        2026, 11, 29, 10, 0, tzinfo=UTC
     )
-    assert next_slot(datetime(2026, 11, 22, 10, 0, tzinfo=UTC), "10:00") == datetime(
-        2026, 11, 22, 10, 0, tzinfo=UTC
-    )
-    assert next_slot(datetime(2026, 11, 22, 10, 1, tzinfo=UTC), "10:00") == datetime(
-        2026, 11, 23, 10, 0, tzinfo=UTC
-    )
+    assert next_slot(datetime(2026, 11, 21, 3, 0, tzinfo=UTC), "10:00", SUNDAY) == sunday
 
 
-def test_backlog_is_published_one_per_day_oldest_first():
+def test_backlog_is_published_one_per_week_oldest_first():
     episodes = [
         Episode(record("b", finished="2026-11-21T23:00:00Z")),
         Episode(record("a", finished="2026-11-21T05:00:00Z")),
         Episode(record("c", finished="2026-11-22T11:00:00Z")),
     ]
-    result = waiting_list(episodes, NOW, 2, HOLD, "10:00")
+    result = waiting_list(episodes, NOW, 2, HOLD, "10:00", SUNDAY)
     assert [w.title for w in result] == ["a", "b", "c"]
-    days = [w.publish_at.day for w in result]
-    assert days == [23, 24, 25]
+    days = [(w.publish_at.month, w.publish_at.day) for w in result]
+    assert days == [(11, 29), (12, 6), (12, 13)]
 
 
 def test_a_recent_episode_waits_for_its_minimum_age():
     morning = datetime(2026, 11, 22, 9, 0, tzinfo=UTC)
     episodes = [Episode(record(finished="2026-11-22T08:30:00Z"))]
-    (w,) = waiting_list(episodes, morning, 2, HOLD, "10:00")
-    assert w.publish_at == datetime(2026, 11, 23, 10, 0, tzinfo=UTC)
+    (w,) = waiting_list(episodes, morning, 2, HOLD, "10:00", SUNDAY)
+    assert w.publish_at == datetime(2026, 11, 29, 10, 0, tzinfo=UTC)
 
 
 def test_held_error_and_manual_episodes_get_no_time_and_take_no_slot():
@@ -122,7 +123,7 @@ def test_held_error_and_manual_episodes_get_no_time_and_take_no_slot():
             review={"status": "pending", "outcome": None},
         ),
     ]
-    result = {w.title: w for w in waiting_list(episodes, NOW, 2, HOLD, "10:00")}
+    result = {w.title: w for w in waiting_list(episodes, NOW, 2, HOLD, "10:00", SUNDAY)}
     assert [result[k].note for k in ("held", "error", "manual", "ok")] == [
         "hold",
         "error",
@@ -130,12 +131,12 @@ def test_held_error_and_manual_episodes_get_no_time_and_take_no_slot():
         "review",
     ]
     assert result["held"].publish_at is None and result["manual"].publish_at is None
-    assert result["ok"].publish_at == datetime(2026, 11, 23, 10, 0, tzinfo=UTC)
+    assert result["ok"].publish_at == datetime(2026, 11, 29, 10, 0, tzinfo=UTC)
 
 
 def test_only_completed_episodes_wait():
     episodes = [Episode(record(status="published")), Episode(record(status="failed"))]
-    assert waiting_list(episodes, NOW, 2, HOLD, "10:00") == []
+    assert waiting_list(episodes, NOW, 2, HOLD, "10:00", SUNDAY) == []
 
 
 # ---------------------------------------------------------------- failures and overview
@@ -180,7 +181,7 @@ def test_rendered_body_marks_done_current_and_coming_steps():
     assert body.count('class="now"') == 1
     assert body.count('class="todo"') == len(STEPS) - STEPS.index("dialog") - 1
     assert "Folge über „Tenochtitlan“" in body
-    assert "Erscheint am Montag, 23. November, 11:00 Uhr." in body
+    assert "Erscheint am Sonntag, 29. November, 11:00 Uhr." in body
     assert "In den letzten 7 Tagen ist nichts schiefgegangen." in body
 
 
@@ -192,5 +193,6 @@ def test_titles_are_escaped():
 
 def test_daily_time_matches_the_auto_publish_schedule():
     text = (REPO_ROOT / ".github" / "workflows" / "auto-publish.yml").read_text("utf-8")
-    minute, hour = re.search(r'cron: "(\d+) (\d+) \* \* \*"', text).groups()
-    assert PUBLISHING["daily_time_utc"] == f"{int(hour):02d}:{int(minute):02d}"
+    minute, hour, weekday = re.search(r'cron: "(\d+) (\d+) \* \* (\d)"', text).groups()
+    assert PUBLISHING["publish_time_utc"] == f"{int(hour):02d}:{int(minute):02d}"
+    assert PUBLISHING["publish_weekday"] == (int(weekday) - 1) % 7  # cron: Sunday = 0

@@ -1,14 +1,15 @@
-name: Daily
+name: Weekly
 
-# Phase 3: the episode of the day. The article of the day (substitutes after a failed run, at most
-# `substitute_articles_max`) is run like a manual episode; the episode is published later by the
-# `Auto-publish` workflow, unless the owner holds it. The German Wikipedia changes its article of
-# the day at midnight German time (a bot writes it at 23:00 UTC); 03:17 UTC leaves margin and the
-# run takes 30 to 60 minutes, so the episode is ready around 5 to 6 o'clock German time.
+# Phase 3: the episode of the week (user decision 2026-12-01). Saturday 03:17 UTC: of the articles
+# of the day of the last 7 full days the one with the most page views on its day (allowed by the
+# gates) is run like a manual episode; substitutes after a failed run, at most
+# `substitute_articles_max`. The episode is published on Sunday by the `Auto-publish` workflow,
+# unless the owner holds it. The run takes 30 to 60 minutes, so the episode is ready around
+# 5 to 6 o'clock German time.
 # A dropped episode or a crash fails the run, and GitHub mails the owner about failed runs.
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3 * * 6"
   workflow_dispatch:
 
 # Runs never overlap: a second run waits instead of being cancelled.

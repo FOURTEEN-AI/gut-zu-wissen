@@ -10,7 +10,10 @@ from gut_zu_wissen.daily import (
     featured_titles,
     parse_chronology,
     parse_weekday_page,
+    rank_by_views,
     run_day,
+    week_days,
+    week_titles,
 )
 from gut_zu_wissen.fetch import ArticleNotFoundError
 from gut_zu_wissen.orchestrator import GateFailure, JevAbortFailure
@@ -182,3 +185,37 @@ def test_no_allowed_substitute_drops_the_episode():
     run_episode, _ = make_run({"AdT": GateFailure("x")})
     result = run_day("AdT", iter(["S1"]), 2, run_episode, lambda t: "living person")
     assert result.episode_id is None and "No allowed substitute" in result.dropped_reason
+
+
+# ---------------------------------------------------------------- article of the week
+
+
+def test_week_days_are_the_full_days_before_the_run():
+    days = week_days(date(2026, 11, 28), 7)
+    assert days[0] == date(2026, 11, 21) and days[-1] == date(2026, 11, 27) and len(days) == 7
+
+
+def test_rank_by_views_puts_most_viewed_first_and_no_data_last():
+    views = {"B": 10, "A": 10, "C": 500, "D": None}
+    assert rank_by_views(views) == ["C", "A", "B", "D"]
+
+
+class FakeViews:
+    def __init__(self, views: dict[str, int | None]) -> None:
+        self.views_by_title = views
+
+    def views(self, title: str, day: date) -> int | None:
+        return self.views_by_title[title]
+
+
+def test_week_titles_rank_the_articles_of_the_days_and_skip_missing_days():
+    api = PagesApi(
+        {
+            "Wikipedia:Hauptseite/Artikel des Tages/Chronologie 2026": (
+                "* 20.11.2026 [[Alpha]]\n* 19.11.2026 [[Beta]]\n* 17.11.2026 [[Alpha]]\n"
+            )
+        }
+    )
+    pageviews = FakeViews({"Alpha": 100, "Beta": 900})
+    days = [date(2026, 11, d) for d in (17, 18, 19, 20)]  # the 18th has no entry
+    assert week_titles(api, pageviews, days) == ["Beta", "Alpha"]

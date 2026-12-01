@@ -119,7 +119,7 @@ class GateFailure(Exception):
 
 
 class JevAbortFailure(GateFailure):
-    """Jev aborted the run (design: error table). The daily run does not look for a substitute
+    """Jev aborted the run (design: error table). The weekly run does not look for a substitute
     article then: it escalates and the episode is dropped."""
 
 

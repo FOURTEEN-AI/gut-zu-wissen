@@ -116,6 +116,7 @@ gate_retries = 3                    # D1 (2026-11-20): gate rejections per trigg
 conversation_retries = 2
 audio_section_retries = 2
 substitute_articles_max = 2         # phase 3
+week_days = 7                       # phase 3: article of the week = best of the last 7 full days
 repeat_gate_months = 6              # D4
 tts_section_max_chars = 6000        # spike S4: about 6 min of audio; documented cap is 16,384 output tokens
 target_loudness_lufs = -16          # decided, with a true-peak limiter (spike S4)
@@ -174,16 +175,17 @@ gemini_tts_input = 0.50                #  USD per million text tokens; 1.00 from
 gemini_tts_output = 9.00               #  USD per million audio tokens; 18.00 from 2027-01-01
 
 [publishing]
-# Automatic publication of the daily episode (phase 3, user decision 2026-11-20): the
-# `Auto-publish` workflow runs once a day at a fixed time (10:00 UTC, 11:00 German winter time) and
+# Automatic publication of the weekly episode (phase 3, user decisions 2026-11-20 and 2026-12-01):
+# the `Auto-publish` workflow runs every Sunday at 10:00 UTC (11:00 German winter time) and
 # publishes the episode if its run ended at least `min_age_hours` before; so the owner can
-# intervene until then. An episode that ends later waits for the next day. The owner holds an episode by putting the label
+# intervene until then. An episode that ends later waits for the next Sunday. The owner holds an episode by putting the label
 # `hold_label` on its review issue (remove it to release). An episode whose review found an error
-# is never published automatically. ASSUMPTION: 2 hours (the daily run ends around 5 to 6 o'clock
+# is never published automatically. ASSUMPTION: 2 hours (the weekly run ends around 5 to 6 o'clock
 # German time); see docs/phase3-assumptions.md.
 min_age_hours = 2
 hold_label = "hold"
-daily_time_utc = "10:00"   # the schedule of auto-publish.yml (a test checks both agree)
+publish_time_utc = "10:00"   # the schedule of auto-publish.yml (a test checks both agree)
+publish_weekday = 6          # Sunday, Monday = 0 (same test)
 
 [status]
 # Status page of the site, "Was gerade entsteht" (user decision 2026-11-22): the running episode
