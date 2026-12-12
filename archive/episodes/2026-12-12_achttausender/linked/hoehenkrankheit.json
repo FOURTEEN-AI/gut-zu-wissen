@@ -1,0 +1,117 @@
+{
+  "title": "Höhenkrankheit",
+  "revid": 259624529,
+  "revision_status": "sighted",
+  "revision_timestamp": "2025-09-10T14:56:45Z",
+  "fetched_at": "2026-12-12T18:13:55Z",
+  "categories": [
+    "Kategorie:Bergsteigen",
+    "Kategorie:Krankheit",
+    "Kategorie:Krankheitsbild in der Neurologie",
+    "Kategorie:Krankheitsbild in der Notfallmedizin",
+    "Kategorie:Krankheitsbild in der Sportmedizin",
+    "Kategorie:Sportmedizin"
+  ],
+  "intro_wikitext": "{{Infobox ICD\n| 01-CODE = T70.-\n| 01-BEZEICHNUNG = Schäden durch Luft- und Wasserdruck\n| 02-CODE = T70.2\n| 02-BEZEICHNUNG = Sonstige und nicht näher bezeichnete Schäden durch große Höhe, einschließlich Höhenkrankheit\n}}\n{{Infobox International Classification of Diseases 11\n| Code-01 = NF04.Y\n| Data-01 = Sonstige näher bezeichnete Auswirkungen von Luft- oder Wasserdruck\n}}\n\nAls '''Höhenkrankheit''' (auch ''Bergkrankheit'') bezeichnet man ein [[Syndrom]] bei Menschen, die sich in große Höhen ohne physiologische Anpassung an die verminderte Sauerstoffkonzentration der Atemluft begeben. Eine andere Bezeichnung ist ''D’Acosta-Krankheit'' (nach [[José de Acosta]]). Die Höhe beim Auftreten erster Symptome ist individuell verschieden und stark konstitutionsabhängig, sehr selten kann eine Höhenkrankheit bereits zwischen 2000 und 2500&nbsp;m auftreten.\n\n[[Leitsymptom]] sind [[Kopfschmerz]]en, dazu kommen häufig [[Appetitverlust]], [[Übelkeit]], [[Erbrechen]], [[Müdigkeit]], Schwäche, [[Dyspnoe|Atemnot]], [[Vertigo|Schwindel]], [[Tachykardie]], [[Benommenheit]] bis zur [[Apathie]],<ref>Fritz Lange: ''Lehrbuch der Krankheiten des Herzens und der Blutstrombahn.'' Ferdinand Enke, Stuttgart 1953, {{DNB|452704901}}, S.&nbsp;451.</ref> [[Tinnitus]] und [[Schlafstörung]]en.\n\nDie Höhenkrankheit kann in ein akutes und lebensbedrohliches [[Höhenhirnödem]] (HACE) übergehen, auch kann sich ein ebenfalls lebensgefährliches [[Höhenlungenödem]] (HAPE) bilden.",
+  "segments": [
+    {
+      "id": "259624529-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox ICD | 01-CODE = T70.- | 01-BEZEICHNUNG = Schäden durch Luft- und Wasserdruck",
+      "plain": "Infobox ICD – Klassifikation nach ICD-10: T70.- / Schäden durch Luft- und Wasserdruck"
+    },
+    {
+      "id": "259624529-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox ICD | 02-CODE = T70.2 | 02-BEZEICHNUNG = Sonstige und nicht näher bezeichnete Schäden durch große Höhe, einschließlich Höhenkrankheit",
+      "plain": "Infobox ICD – T70.2: Sonstige und nicht näher bezeichnete Schäden durch große Höhe, einschließlich Höhenkrankheit"
+    },
+    {
+      "id": "259624529-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox International Classification of Diseases 11 | Code-01 = NF04.Y | Data-01 = Sonstige näher bezeichnete Auswirkungen von Luft- oder Wasserdruck",
+      "plain": "Infobox International Classification of Diseases 11 – Klassifikation nach ICD-11: NF04.Y / Sonstige näher bezeichnete Auswirkungen von Luft- oder Wasserdruck"
+    },
+    {
+      "id": "259624529-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Als '''Höhenkrankheit''' (auch ''Bergkrankheit'') bezeichnet man ein [[Syndrom]] bei Menschen, die sich in große Höhen ohne physiologische Anpassung an die verminderte Sauerstoffkonzentration der Atemluft begeben.",
+      "plain": null
+    },
+    {
+      "id": "259624529-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Eine andere Bezeichnung ist ''D’Acosta-Krankheit'' (nach [[José de Acosta]]).",
+      "plain": null
+    },
+    {
+      "id": "259624529-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Höhe beim Auftreten erster Symptome ist individuell verschieden und stark konstitutionsabhängig, sehr selten kann eine Höhenkrankheit bereits zwischen 2000 und 2500&nbsp;m auftreten.",
+      "plain": null
+    },
+    {
+      "id": "259624529-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "[[Leitsymptom]] sind [[Kopfschmerz]]en, dazu kommen häufig [[Appetitverlust]], [[Übelkeit]], [[Erbrechen]], [[Müdigkeit]], Schwäche, [[Dyspnoe|Atemnot]], [[Vertigo|Schwindel]], [[Tachykardie]], [[Benommenheit]] bis zur [[Apathie]],<ref>Fritz Lange: ''Lehrbuch der Krankheiten des Herzens und der Blutstrombahn.'' Ferdinand Enke, Stuttgart 1953, {{DNB|452704901}}, S.&nbsp;451.</ref> [[Tinnitus]] und [[Schlafstörung]]en.",
+      "plain": null
+    },
+    {
+      "id": "259624529-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Höhenkrankheit kann in ein akutes und lebensbedrohliches [[Höhenhirnödem]] (HACE) übergehen, auch kann sich ein ebenfalls lebensgefährliches [[Höhenlungenödem]] (HAPE) bilden.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 259624529,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "259624529-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Als Höhenkrankheit (auch Bergkrankheit) bezeichnet man ein Syndrom bei Menschen, die sich in große Höhen ohne physiologische Anpassung an die verminderte Sauerstoffkonzentration der Atemluft begeben.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "259624529-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "259624529-0003"
+        ],
+        "plain": "Eine andere Bezeichnung ist D’Acosta-Krankheit (nach José de Acosta).",
+        "context_plain": [
+          "Als Höhenkrankheit (auch Bergkrankheit) bezeichnet man ein Syndrom bei Menschen, die sich in große Höhen ohne physiologische Anpassung an die verminderte Sauerstoffkonzentration der Atemluft begeben."
+        ]
+      },
+      {
+        "segment_id": "259624529-0005",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Höhe beim Auftreten erster Symptome ist individuell verschieden und stark konstitutionsabhängig, sehr selten kann eine Höhenkrankheit bereits zwischen 2000 und 2500 m auftreten.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "259624529-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Höhenkrankheit kann in ein akutes und lebensbedrohliches Höhenhirnödem (HACE) übergehen, auch kann sich ein ebenfalls lebensgefährliches Höhenlungenödem (HAPE) bilden.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

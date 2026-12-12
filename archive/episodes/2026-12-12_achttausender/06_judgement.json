@@ -1,0 +1,726 @@
+{
+  "judgements": [
+    {
+      "turn_index": 0,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.53
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Die Definition der Achttausender (über 8000 m über dem Meeresspiegel) steht in 0000, die Zahl vierzehn und die vollständige Liste der Berge samt dem Namen Hidden Peak für Gasherbrum I stehen in 0001. Die Einleitung „Heute sprechen wir über die Achttausender“ ist eine Überleitung ohne neue Information. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben; die Aufzählung ist vollständig und stimmt mit dem Fakt überein."
+    },
+    {
+      "turn_index": 1,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.47
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht nur aus Reaktionen: Felix kommentiert die Fülle an Namen, äußert sein eigenes Interesse (Aussage über sich selbst) und stellt eine Nachfrage, wann zum ersten Mal ein Mensch auf einem Achttausender stand. Diese Frage setzt nur voraus, dass es eine Erstbesteigung gab, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Sie gilt daher als belegfreie Nachfrage. Behauptungen, die einen Beleg bräuchten, enthält der Beitrag nicht."
+    },
+    {
+      "turn_index": 2,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.98,
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: 1950 als Jahr, Annapurna als erster bestiegener Achttausender, die Franzosen Louis Lachenal und Maurice Herzog, der 3. Juni 1950 und dass sie die ersten Menschen auf einem Achttausender-Gipfel waren. Das Bezugswort „Er“ im zweiten Fakt ist durch den Artikel „Louis Lachenal“ eindeutig, und im Redebeitrag stehen die Namen ausdrücklich. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben, und er beantwortet die Frage nach dem ersten Mal auf einem Achttausender passend."
+    },
+    {
+      "turn_index": 3,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.9
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Reaktion („Wow, das ist wirklich der Anfang der Geschichte“) und einer offenen Nachfrage zum weiteren Schicksal von Louis Lachenal. Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern setzt nur voraus, dass es etwas zu erzählen gibt. Sie ist daher belegfrei. Der Gegenstand ist durch den vorherigen Redebeitrag eindeutig, und es werden keine unbelegten Behauptungen aufgestellt."
+    },
+    {
+      "turn_index": 4,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 5,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur Reaktionen: \"Oh nein, das klingt schmerzhaft\" ist ein Gefühl im Moment, und \"Und wie ging es danach weiter?\" ist eine Nachfrage bzw. Überleitung ohne vorweggenommene Einzelheit. Es werden keine Behauptungen oder Prämissen aufgestellt, die Fakt-Sätze bräuchten."
+    },
+    {
+      "turn_index": 6,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.93,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.65
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Der Everest als höchster Berg der Welt, drei Jahre nach der Annapurna-Erstbesteigung (1950) erstiegen (0012 mit 0011); begehrtester Berg bei Bergsteigern mit 4.109 Besteigungen (0028). \"Heute\" und \"liegt vorn\" sind eine zulässige Umformulierung von \"ist der begehrteste Berg\". Der Bezug \"drei Jahre später\" ist durch die Nennung der Annapurna-Erstbesteigung eindeutig aufgelöst. Es gibt keine Zusatzangaben und keine Fragen mit Prämissen."
+    },
+    {
+      "turn_index": 7,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.57
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Behauptung. Der erste Satz greift die genannte Zahl der Besteigungen als Staunen wieder auf, ohne neue Information. Die beiden Fragen sind Nachfragen bzw. Überleitungen und nehmen keine Einzelheit, Wertung oder Tatsache vorweg, die erst die Antwort liefern müsste. Dass es am anderen Ende Gipfel gibt, die selten erreicht wurden, ist eine bloße Voraussetzung der Nachfrage. Fakt-IDs sind daher nicht nötig."
+    },
+    {
+      "turn_index": 8,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt Annapurna mit 154 und Kangchendzönga mit 219 Gipfelerreichungen als die am wenigsten oft erreichten Gipfel. Der Redebeitrag gibt das mit denselben Zahlen und Namen wieder (\"beziehungsweise\" entspricht der Zuordnung in der Reihenfolge). Er fügt nichts hinzu und enthält keine Frage mit unbelegter Prämisse. Der Gegenstand passt zu Felix' Frage nach den am seltensten erreichten Gipfeln."
+    },
+    {
+      "turn_index": 9,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion („Interessant.“) und eine Nachfrage nach dem zuletzt bestiegenen Achttausender. Die Frage setzt lediglich voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit oder Wertung vorweg. Eine Behauptung ohne Fakt-IDs kommt nicht vor."
+    },
+    {
+      "turn_index": 10,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 11,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.95,
+        "vollstaendig": 0.85
+      },
+      "jev_error": null,
+      "reason": "Felix stellt eine Nachfrage mit der Bitte um Erklärung. Seine Prämisse, der Shishapangma sei spät erstbestiegen worden, folgt aus dem Fakt-Satz, dass er 1964 als letzter Berg dieser Höhe erstbestiegen wurde. Der Gegenstand ist eindeutig, und die Frage nimmt keine zusätzliche Einzelheit vorweg."
+    },
+    {
+      "turn_index": 12,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 13,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.67
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Reaktion („Das ist eine ganz eigene Geschichte“, eine Überleitung) und einer Nachfrage, ob jemand alle vierzehn Achttausender bestiegen hat. Die Zahl vierzehn deckt der Fakt-Satz ab, der 14 Achttausender nennt. Die Frage nimmt keine Einzelheit vorweg, die erst die Antwort liefert, sondern fragt nach etwas Neuem und ist damit belegfrei. Es entsteht keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 14,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 15,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht nur aus einer Reaktion („Beeindruckend.“) und einer offenen Nachfrage. Die Frage „Wurde dazu später noch etwas herausgefunden?“ nimmt keine bestimmte Einzelheit, Wertung oder Tatsache vorweg und ist daher belegfrei. Es gibt keine Behauptung, die einen Beleg bräuchte."
+    },
+    {
+      "turn_index": 16,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.9
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Jahr 2022, Eberhard Jurgalski, Team weiterer Chronisten, Auswertung von Berichten, Fotos und Satellitenscans, viele als erfolgreich angesehene Bergsteiger verfehlten den Gipfel mehr oder weniger deutlich, in der Regel ungewollt. Der einleitende Teil „Ja.“ ist eine belegfreie Reaktion. Der Gegenstand (Achttausender) ist eindeutig, da Thema des Artikels. Es gibt keine Fragen oder zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 17,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Der erste Satz greift das eben Gesagte ohne neue Information wieder auf und stimmt mit dem Fakt überein (Gipfel verfehlt, in der Regel ungewollt). Die Frage „Waren auch bekannte Namen davon betroffen?“ ist eine Nachfrage ohne vorweggenommene Einzelheit. Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt weder eine Wertung noch eine Tatsache vorweg. Damit ist der Redebeitrag belegt bzw. belegfrei."
+    },
+    {
+      "turn_index": 18,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.62
+      },
+      "jev_error": null,
+      "reason": "Die Aussage zu Messner und Kammerlander (Annapurna, vertikal 5 m, horizontal 65 m verfehlt) folgt direkt aus dem Fakt-Satz. „Nach diesen Auswertungen“ bezieht sich eindeutig auf die im Kontext genannten Auswertungen; das ist eine zulässige Auflösung. Das einleitende „Ja“ beantwortet Felix' Frage, ob bekannte Namen betroffen waren, und ist durch den Fakt gedeckt, da Messner und Kammerlander als betroffen genannt werden. Der Redebeitrag enthält keine Frage und keine zusätzliche Angabe."
+    },
+    {
+      "turn_index": 19,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.32
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion des Staunens („Wow, das überrascht mich!“) und eine Nachfrage („Und wie sieht es dabei bei den Frauen aus?“). Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern fragt nach einem neuen Aspekt desselben Themas. Es gibt keine Behauptung und keine Prämisse, die belegt werden müsste, daher sind keine Fakt-IDs nötig."
+    },
+    {
+      "turn_index": 20,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 21,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Behauptung. „Verstehe.“ ist eine Reaktion, und „Und wie sieht es mit Besteigungen im Winter aus?“ ist eine Nachfrage bzw. Überleitungsfrage ohne bestimmte Einzelheit, Wertung oder Tatsache als Prämisse. Ohne Fakt-IDs ist das zulässig."
+    },
+    {
+      "turn_index": 22,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.84
+      },
+      "jev_error": null,
+      "reason": "Beide Aussagen (Datum 16. Januar 2021, nepalesisches Team um Nirmal Purja, Winterbesteigung des K2, danach alle Achttausender auch im Winter bestiegen) folgen direkt aus dem Fakt-Satz. Der Redebeitrag enthält keine zusätzlichen Angaben und keine Fragen. Der Gegenstand ist eindeutig, da der Artikel Achttausender behandelt und der K2 genannt wird; das passt zur Frage nach Winterbesteigungen."
+    },
+    {
+      "turn_index": 23,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.56
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Fakt-IDs, aber auch keine eigene Behauptung. \"Das ist erstaunlich\" ist eine Reaktion (Staunen) und greift Lenas Aussage wieder auf. Die Frage nach Frauen im Winter auf einem Achttausender ist eine Nachfrage bzw. Überleitungsfrage, die nur voraussetzt, dass es etwas zu erzählen gibt, und keine Einzelheit, Wertung oder Vermutung vorwegnimmt."
+    },
+    {
+      "turn_index": 24,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen (erste Frau im Winter auf einem Achttausender, Schweizerin Marianne Chapuisat, 10. Februar 1993, Cho Oyu) stehen im Fakt-Satz. Das einleitende „Ja“ beantwortet Felix' Nachfrage und ist eine belegfreie Reaktion. Der Gegenstand passt zur vorherigen Frage nach Frauen im Winter auf einem Achttausender. Es kommt nichts Zusätzliches hinzu."
+    },
+    {
+      "turn_index": 25,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 26,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Carlos Soria, Spanier, bestieg am 26. September 2025 im Alter von 86 Jahren den Manaslu und ist bislang der älteste Mensch, der einen Achttausender bestieg. Das einleitende „Ja“ ist eine Reaktion auf Felix' Frage. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben, und der Gegenstand (Alter der Bergsteiger) passt zur vorherigen Frage."
+    },
+    {
+      "turn_index": 27,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Felix' Beitrag besteht aus einer Reaktion (\"Das ist beeindruckend!\") und einer offenen Nachfrage nach mehr Informationen zum Rekord von Carlos Soria. Die Frage nimmt keine bestimmte Einzelheit oder Wertung vorweg; dass es einen Rekord gibt, stützt der Fakt-Satz (ältester Mensch auf einem Achttausender). Es werden keine neuen Behauptungen aufgestellt."
+    },
+    {
+      "turn_index": 28,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 29,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion (\"Das ist wirklich erstaunlich.\") und eine Nachfrage nach Zahlen zu Todesfällen an den Achttausendern. Die Nachfrage setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Es gibt keine Tatsachenbehauptung, daher sind keine Fakt-IDs nötig."
+    },
+    {
+      "turn_index": 30,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 31,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag besteht aus einer Reaktion („Oh.“) und einer Nachfrage, wer auf dem Mount Everest folgt. Die Frage setzt nur voraus, dass es eine Rangfolge gibt. Das ergibt sich aus Lenas Aussage und dem Fakt, dass der Everest mit 211 Toten an der Spitze steht. Die Frage nimmt keine bestimmte Einzelheit oder Wertung vorweg, und der Redebeitrag enthält keine neue Behauptung."
+    },
+    {
+      "turn_index": 32,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.95,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 33,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.83
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht nur aus Nachfragen (\"Und am anderen Ende der Liste? Wo war es am wenigsten tödlich?\"). Er enthält keine Behauptung und nimmt keine bestimmte Einzelheit vorweg. Dass es eine Liste mit einem anderen Ende gibt, ergibt sich aus dem vorherigen Redebeitrag. Eine Überleitungsfrage ist belegfrei, daher sind keine Fakten nötig."
+    },
+    {
+      "turn_index": 34,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 35,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.74
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion („Verstehe.“) und eine Überleitungsfrage, die lediglich voraussetzt, dass es zu gesundheitlichen Gefahren etwas zu erzählen gibt. Eine bestimmte Einzelheit, Wertung oder Vermutung wird nicht vorweggenommen, daher braucht der Beitrag keine Fakt-IDs."
+    },
+    {
+      "turn_index": 36,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 1.0,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen direkt aus dem Fakt-Satz: Die Höhenkrankheit kann in ein akutes, lebensbedrohliches Höhenhirnödem (HACE) übergehen, und ein ebenfalls lebensgefährliches Höhenlungenödem (HAPE) kann sich bilden. Das einleitende „Ja“ ist eine Reaktion auf Felix' Frage. Der Gegenstand (Höhenkrankheit) ist eindeutig, da er im Artikel und im Redebeitrag genannt wird; keine zusätzlichen Angaben oder neuen Beziehungen."
+    },
+    {
+      "turn_index": 37,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.3
+      },
+      "jev_error": null,
+      "reason": "Die Aussagen stützen sich auf den Fakt-Satz: Die Winterbesteigung des K2 durch ein nepalesisches Team um Nirmal Purja ist dort genannt. \"Das klingt ernst\" ist eine Reaktion. \"Ich denke noch einmal an...\" ist eine Aussage über sich selbst bzw. ein Wiederaufgreifen. Die Schlussfrage \"Was ist über Nirmal Purja noch bekannt?\" ist eine offene Nachfrage ohne vorweggenommene Einzelheit und daher belegfrei. Der Bezug \"die Winterbesteigung des K2\" ist eindeutig, weil Purja im Fakt mit dieser Besteigung verbunden wird."
+    },
+    {
+      "turn_index": 38,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 39,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "„Wow, das ist eine Menge.“ ist eine Reaktion (Staunen) und braucht keinen Beleg. „Wie ging seine Geschichte weiter?“ ist eine Nachfrage bzw. Überleitungsfrage ohne bestimmte Einzelheit oder Wertung als Prämisse, also belegfrei. Der Redebeitrag enthält keine zusätzliche Behauptung. Der Bezug „seine“ ist durch den vorherigen Redebeitrag eindeutig, nämlich Nirmal Purja."
+    },
+    {
+      "turn_index": 40,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 41,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.81
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Behauptung. \"Das ist traurig.\" ist ein Gefühl im Moment, also eine Reaktion. Die Frage nach den Ländern der Achttausender ist eine offene Nachfrage und nimmt keine Einzelheit, Wertung oder Vermutung vorweg. Ihre einzige Voraussetzung ist, dass Achttausender zu Ländern gehören, und das ist keine Prämisse, die erst die Antwort liefert. Ohne Fakt-IDs ist das zulässig."
+    },
+    {
+      "turn_index": 42,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 43,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion („Interessant.“) und eine Nachfrage. Die Frage, ob es Achttausender gibt, die ganz in einem Land liegen, nimmt keine bestimmte Einzelheit, Wertung oder Tatsache vorweg, sondern ist eine offene Anschlussfrage. Es werden keine Behauptungen aufgestellt, daher sind keine Fakten nötig."
+    },
+    {
+      "turn_index": 44,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 45,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "aussage_3": 0.99,
+        "aussage_4": 0.99,
+        "aussage_5": 1.0,
+        "vollstaendig": 0.87
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Lachenal und Herzog am 3. Juni 1950 als erste auf einem Achttausender (0002), Messner als erster ohne Flaschensauerstoff auf allen 14 (0017), Everest mit 4.109 Besteigungen am begehrtesten (0028) und mit 211 Toten an der Spitze (0033), Carlos Soria mit 86 Jahren der bislang älteste (0025), fünf Achttausender ganz in einem Land (0007). Der Einleitungssatz ist eine Überleitung ohne neue Information. Der Bezug „hier“ in 0033 ist durch den Artikel zu Achttausendern eindeutig und wird im Redebeitrag als Todesfälle aufgelöst."
+    }
+  ],
+  "used_fact_ids": [
+    "272979621-0000",
+    "272979621-0001",
+    "272979621-0011",
+    "243501538-0002",
+    "243501538-0003",
+    "272979621-0012",
+    "272979621-0028",
+    "272979621-0031",
+    "272979621-0015",
+    "272979621-0016",
+    "272979621-0017",
+    "272979621-0019",
+    "272979621-0020",
+    "272979621-0022",
+    "272979621-0023",
+    "272979621-0024",
+    "272979621-0025",
+    "272979621-0026",
+    "272979621-0033",
+    "272979621-0034",
+    "272979621-0035",
+    "259624529-0007",
+    "271913885-0001",
+    "271913885-0002",
+    "272979621-0009",
+    "272979621-0007"
+  ],
+  "cascade_checks": [
+    {
+      "conversation": 1,
+      "turn_index": 5,
+      "p": 0.98,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "jev",
+      "reason": null
+    },
+    {
+      "conversation": 1,
+      "turn_index": 20,
+      "p": 0.68,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ergänzt eine Quelle, nämlich „Eberhard Jurgalskis Auswertung“, die in der vorherigen Fassung nicht steht. Dort war nur allgemein von „dieser Nachweise“ die Rede. Das ist ein neuer Name und eine konkretere Bezugsgröße, die sich aus der vorherigen Aussage nicht ableiten lässt. Der übrige Inhalt (keine Frau, alle 14 Achttausender) stimmt überein."
+    },
+    {
+      "conversation": 1,
+      "turn_index": 21,
+      "p": 0.98,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "jev",
+      "reason": null
+    },
+    {
+      "conversation": 1,
+      "turn_index": 24,
+      "p": 0.91,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung sagt nur „die erste Frau im Winter“ und lässt „auf einem Achttausender“ weg. Die Aussage, dass Chapuisat als erste Frau im Winter auf einem Achttausender stand, ist damit verkürzt und ungenauer. Name, Nationalität, Datum (10. Februar 1993) und Cho Oyu stimmen. Dass der Cho Oyu ein Achttausender ist, wird in der neuen Fassung nicht gesagt."
+    },
+    {
+      "conversation": 2,
+      "turn_index": 34,
+      "p": 0.87,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ist wortgleich zur vorherigen. Alle Aussagen sind enthalten: Gasherbrum II 19, Lhotse 20, Broad Peak 23 Todesfälle, Stand Februar 2009."
+    }
+  ],
+  "conversation": 2,
+  "superseded_judgements": [
+    {
+      "conversation": 1,
+      "turn_index": 4,
+      "version": 0,
+      "replaced_by": 0,
+      "judgement": {
+        "turn_index": 4,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.88
+        },
+        "jev_error": null,
+        "reason": "Der erste Satz „Er erlitt dabei schwere Erfrierungen“ ist nicht gedeckt. Der zitierte Fakt-Satz sagt nur, dass wegen der „dabei erlittenen schweren Erfrierungen“ alle Zehen und Teile des Vorfußes amputiert werden mussten. Dass die Erfrierungen bei der Besteigung des Gipfels entstanden, steht dort nicht ausdrücklich, denn „dabei“ ist ein Bezugswort ohne genannten Gegenstand. Dass es sich um den Gipfel handelte, folgt nur aus dem Kontext und gilt daher als nicht belegt. Der zweite Satz entspricht dem Fakt-Satz und ist belegt. Es kommen keine Fragen vor."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 5,
+      "version": 0,
+      "replaced_by": 1,
+      "judgement": {
+        "turn_index": 5,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "vollstaendig": 0.93
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag enthält keine Behauptung: „Oh nein, das klingt hart.“ ist eine Gefühlsreaktion. „Wie ging es danach mit den anderen Bergen weiter?“ ist eine Nachfrage bzw. Überleitungsfrage mit der allgemeinen Voraussetzung, dass es weitere Berge zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Deshalb sind keine Fakt-Sätze nötig."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 19,
+      "version": 0,
+      "replaced_by": 2,
+      "judgement": {
+        "turn_index": 19,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272979621-0019 wurde schon in Redebeitrag 16 und 17 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 20,
+      "version": 0,
+      "replaced_by": 3,
+      "judgement": {
+        "turn_index": 20,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272979621-0001 wurde schon in Redebeitrag 0 und 13 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 21,
+      "version": 0,
+      "replaced_by": 4,
+      "judgement": {
+        "turn_index": 21,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "vollstaendig": 0.95
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 23,
+      "version": 0,
+      "replaced_by": 5,
+      "judgement": {
+        "turn_index": 23,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.81
+        },
+        "jev_error": null,
+        "reason": "Die Wiederholung „Alle Achttausender auch im Winter“ ist durch den Fakt gedeckt. Die Wertung „das ist ja wirklich spät“ hat aber Faktengehalt, denn sie vergleicht mit einem Zeitpunkt, den kein Fakt-Satz nennt. Außerdem setzt „Wann gelang das einer Frau?“ als Tatsache voraus, dass einer Frau eine Winterbesteigung gelang. Davon steht im Fakt-Satz nichts, und die Prämisse folgt auch nicht aus ihm."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 24,
+      "version": 0,
+      "replaced_by": 6,
+      "judgement": {
+        "turn_index": 24,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 33,
+      "version": 0,
+      "replaced_by": 7,
+      "judgement": {
+        "turn_index": 33,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272979621-0033 wurde schon in Redebeitrag 30 und 31 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 34,
+      "version": 0,
+      "replaced_by": 8,
+      "judgement": {
+        "turn_index": 34,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Nirmal Purja",
+  "revid": 271913885,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-05T17:20:31Z",
+  "fetched_at": "2026-12-12T18:13:55Z",
+  "categories": [
+    "Kategorie:Bergsteiger (Nepal)",
+    "Kategorie:Brite",
+    "Kategorie:Geboren 1983",
+    "Kategorie:Gestorben 2026",
+    "Kategorie:Mann",
+    "Kategorie:Member des Order of the British Empire",
+    "Kategorie:Nepalese",
+    "Kategorie:Unfallopfer (Bergsteigen)"
+  ],
+  "intro_wikitext": "[[Datei:NIRMAL PURJA \"NIMS\".jpg|mini|hochkant=0.8|Nirmal Purja, 2021]]\n\n'''Nirmal Purja''' [[Member of the Order of the British Empire|MBE]] (war als ''Nims'' oder ''Nimsdai Purja'' bekannt; * [[25. Juli]] [[1983]] in [[Dana (Myagdi)|Dana]], [[Nepal]]; † [[30. Juli]] [[2026]] am [[Broad Peak]], [[Pakistan]]) war ein nepalesisch-[[Vereinigtes Königreich|britischer]] [[Bergsteiger]] und ehemaliger Soldat der [[Brigade of Gurkhas (British Army)|Brigade der Gurkhas]] sowie des [[Special Boat Service]], einer Eliteeinheit der britischen [[Royal Navy]]. Er hatte insgesamt 57 erfolgreiche Besteigungen an [[Achttausender]]n absolviert.<ref>{{Internetquelle |url=https://www.bbc.com/news/articles/cx2kp4ndny0o |titel=Who is Nirmal Purja, the famed mountaineer killed in Broad Peak avalanche? |werk=bbc.com |datum=2026-08-02 |sprache=en |abruf=2026-08-02}}</ref> Purja starb im Juli 2026 bei einem [[Lawine|Lawinenabgang]] am Broad Peak im [[Karakorum (Gebirge)|Karakorum]].<ref name=\"BBCBroadPeak2026\">{{Internetquelle |url=https://www.bbc.com/news/live/cjd42d4jvxkt |titel=Renowned climber Nirmal Purja among 10 feared missing after Pakistan avalanche |werk=BBC News |datum=2026-07-31 |sprache=en |abruf=2026-07-31}}</ref><ref name=\"stern\">{{Internetquelle |url=https://www.stern.de/sport/sportwelt/nirmal-purja--leichnam-von-bekanntem-bergsteiger-gefunden-38043292.html |titel=Leichnam von bekanntem Bergsteiger Nirmal Purja gefunden |werk=stern.de |abruf=2026-08-01}}</ref>",
+  "segments": [
+    {
+      "id": "271913885-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Nirmal Purja''' [[Member of the Order of the British Empire|MBE]] (war als ''Nims'' oder ''Nimsdai Purja'' bekannt; * [[25. Juli]] [[1983]] in [[Dana (Myagdi)|Dana]], [[Nepal]]; † [[30. Juli]] [[2026]] am [[Broad Peak]], [[Pakistan]]) war ein nepalesisch-[[Vereinigtes Königreich|britischer]] [[Bergsteiger]] und ehemaliger Soldat der [[Brigade of Gurkhas (British Army)|Brigade der Gurkhas]] sowie des [[Special Boat Service]], einer Eliteeinheit der britischen [[Royal Navy]].",
+      "plain": null
+    },
+    {
+      "id": "271913885-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er hatte insgesamt 57 erfolgreiche Besteigungen an [[Achttausender]]n absolviert.<ref>{{Internetquelle |url=https://www.bbc.com/news/articles/cx2kp4ndny0o |titel=Who is Nirmal Purja, the famed mountaineer killed in Broad Peak avalanche? |werk=bbc.com |datum=2026-08-02 |sprache=en |abruf=2026-08-02}}</ref>",
+      "plain": null
+    },
+    {
+      "id": "271913885-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Purja starb im Juli 2026 bei einem [[Lawine|Lawinenabgang]] am Broad Peak im [[Karakorum (Gebirge)|Karakorum]].<ref name=\"BBCBroadPeak2026\">{{Internetquelle |url=https://www.bbc.com/news/live/cjd42d4jvxkt |titel=Renowned climber Nirmal Purja among 10 feared missing after Pakistan avalanche |werk=BBC News |datum=2026-07-31 |sprache=en |abruf=2026-07-31}}</ref><ref name=\"stern\">{{Internetquelle |url=https://www.stern.de/sport/sportwelt/nirmal-purja--leichnam-von-bekanntem-bergsteiger-gefunden-38043292.html |titel=Leichnam von bekanntem Bergsteiger Nirmal Purja gefunden |werk=stern.de |abruf=2026-08-01}}</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271913885,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271913885-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Nirmal Purja MBE (war als Nims oder Nimsdai Purja bekannt; * 25. Juli 1983 in Dana, Nepal; † 30. Juli 2026 am Broad Peak, Pakistan) war ein nepalesisch-britischer Bergsteiger und ehemaliger Soldat der Brigade der Gurkhas sowie des Special Boat Service, einer Eliteeinheit der britischen Royal Navy.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271913885-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271913885-0000"
+        ],
+        "plain": "Er hatte insgesamt 57 erfolgreiche Besteigungen an Achttausendern absolviert.",
+        "context_plain": [
+          "Nirmal Purja MBE (war als Nims oder Nimsdai Purja bekannt; * 25. Juli 1983 in Dana, Nepal; † 30. Juli 2026 am Broad Peak, Pakistan) war ein nepalesisch-britischer Bergsteiger und ehemaliger Soldat der Brigade der Gurkhas sowie des Special Boat Service, einer Eliteeinheit der britischen Royal Navy."
+        ]
+      },
+      {
+        "segment_id": "271913885-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Purja starb im Juli 2026 bei einem Lawinenabgang am Broad Peak im Karakorum.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

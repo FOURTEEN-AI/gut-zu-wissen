@@ -1,0 +1,155 @@
+{
+  "title": "Louis Lachenal",
+  "revid": 243501538,
+  "revision_status": "sighted",
+  "revision_timestamp": "2024-03-27T21:15:47Z",
+  "fetched_at": "2026-12-12T18:13:55Z",
+  "categories": [
+    "Kategorie:Bergsteiger (Frankreich)",
+    "Kategorie:Franzose",
+    "Kategorie:Geboren 1921",
+    "Kategorie:Gestorben 1955",
+    "Kategorie:Mann",
+    "Kategorie:Unfallopfer (Bergsteigen)"
+  ],
+  "intro_wikitext": "'''Louis Lachenal''' (* [[17. Juli]] [[1921]] in [[Annecy]]; † [[25. November]] [[1955]] im [[Vallée Blanche]] bei [[Chamonix]]) war ein [[Frankreich|französischer]] [[Alpinist]].\n\nLouis Lachenal gehörte 1950 der erfolgreichen französischen [[Annapurna]]-Expedition an, an der auch [[Maurice Herzog]], [[Gaston Rébuffat]], [[Lionel Terray]], [[Marcel Ichac]], [[Jean Couzy]], [[Marcel Schatz]] und [[Jacques Oudot]] beteiligt waren. Er und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines [[Achttausender]]s standen. Wegen der dabei erlittenen schweren [[Erfrierung]]en mussten ihm alle Zehen und Teile des [[Vorfuß]]es amputiert werden. Seine 1956 posthum veröffentlichten Tagebuchaufzeichnungen zur Expedition, ''Les Carnets du Vertige'', wurden 1996 in vollständiger Form herausgegeben.\n\nIhm gelang 1947 gemeinsam mit Lionel Terray die zweite Begehung der [[Eiger-Nordwand]].\n\nEnde November 1955 zog sich [[Lachenal (Familienname)|Lachenal]] während der Abfahrt durch das [[Vallée Blanche]] bei [[Chamonix]] durch einen Sturz in eine 25 Meter tiefe [[Gletscherspalte]] tödliche Verletzungen zu.\n\nZu Ehren seiner zahlreichen Erstbegehungen im [[Mont-Blanc-Massiv]] wurde ein 3613&nbsp;m hoher Gratausläufer des [[Mont Blanc du Tacul]] nach Louis Lachenal benannt. Auf den ''[[Pointe Lachenal]]'' führen heute über zehn Kletterrouten.<ref>Hartmut Eberlein: ''Mont-Blanc-Gruppe''. [[Bergverlag Rother]], Seite 158.</ref>",
+  "segments": [
+    {
+      "id": "243501538-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Louis Lachenal''' (* [[17. Juli]] [[1921]] in [[Annecy]]; † [[25. November]] [[1955]] im [[Vallée Blanche]] bei [[Chamonix]]) war ein [[Frankreich|französischer]] [[Alpinist]].",
+      "plain": null
+    },
+    {
+      "id": "243501538-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Louis Lachenal gehörte 1950 der erfolgreichen französischen [[Annapurna]]-Expedition an, an der auch [[Maurice Herzog]], [[Gaston Rébuffat]], [[Lionel Terray]], [[Marcel Ichac]], [[Jean Couzy]], [[Marcel Schatz]] und [[Jacques Oudot]] beteiligt waren.",
+      "plain": null
+    },
+    {
+      "id": "243501538-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines [[Achttausender]]s standen.",
+      "plain": null
+    },
+    {
+      "id": "243501538-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Wegen der dabei erlittenen schweren [[Erfrierung]]en mussten ihm alle Zehen und Teile des [[Vorfuß]]es amputiert werden.",
+      "plain": null
+    },
+    {
+      "id": "243501538-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Seine 1956 posthum veröffentlichten Tagebuchaufzeichnungen zur Expedition, ''Les Carnets du Vertige'', wurden 1996 in vollständiger Form herausgegeben.",
+      "plain": null
+    },
+    {
+      "id": "243501538-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Ihm gelang 1947 gemeinsam mit Lionel Terray die zweite Begehung der [[Eiger-Nordwand]].",
+      "plain": null
+    },
+    {
+      "id": "243501538-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "Ende November 1955 zog sich [[Lachenal (Familienname)|Lachenal]] während der Abfahrt durch das [[Vallée Blanche]] bei [[Chamonix]] durch einen Sturz in eine 25 Meter tiefe [[Gletscherspalte]] tödliche Verletzungen zu.",
+      "plain": null
+    },
+    {
+      "id": "243501538-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Zu Ehren seiner zahlreichen Erstbegehungen im [[Mont-Blanc-Massiv]] wurde ein 3613&nbsp;m hoher Gratausläufer des [[Mont Blanc du Tacul]] nach Louis Lachenal benannt.",
+      "plain": null
+    },
+    {
+      "id": "243501538-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "Auf den ''[[Pointe Lachenal]]'' führen heute über zehn Kletterrouten.<ref>Hartmut Eberlein: ''Mont-Blanc-Gruppe''. [[Bergverlag Rother]], Seite 158.</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 243501538,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "243501538-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "243501538-0000",
+          "243501538-0001"
+        ],
+        "plain": "Er und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines Achttausenders standen.",
+        "context_plain": [
+          "Louis Lachenal (* 17. Juli 1921 in Annecy; † 25. November 1955 im Vallée Blanche bei Chamonix) war ein französischer Alpinist.",
+          "Louis Lachenal gehörte 1950 der erfolgreichen französischen Annapurna-Expedition an, an der auch Maurice Herzog, Gaston Rébuffat, Lionel Terray, Marcel Ichac, Jean Couzy, Marcel Schatz und Jacques Oudot beteiligt waren."
+        ]
+      },
+      {
+        "segment_id": "243501538-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "243501538-0002"
+        ],
+        "plain": "Wegen der dabei erlittenen schweren Erfrierungen mussten ihm alle Zehen und Teile des Vorfußes amputiert werden.",
+        "context_plain": [
+          "Er und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines Achttausenders standen."
+        ]
+      },
+      {
+        "segment_id": "243501538-0005",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Ihm gelang 1947 gemeinsam mit Lionel Terray die zweite Begehung der Eiger-Nordwand.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "243501538-0006",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Ende November 1955 zog sich Lachenal während der Abfahrt durch das Vallée Blanche bei Chamonix durch einen Sturz in eine 25 Meter tiefe Gletscherspalte tödliche Verletzungen zu.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "243501538-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Zu Ehren seiner zahlreichen Erstbegehungen im Mont-Blanc-Massiv wurde ein 3613 m hoher Gratausläufer des Mont Blanc du Tacul nach Louis Lachenal benannt.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "243501538-0008",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "243501538-0007"
+        ],
+        "plain": "Auf den Pointe Lachenal führen heute über zehn Kletterrouten.",
+        "context_plain": [
+          "Zu Ehren seiner zahlreichen Erstbegehungen im Mont-Blanc-Massiv wurde ein 3613 m hoher Gratausläufer des Mont Blanc du Tacul nach Louis Lachenal benannt."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "243501538-0004",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

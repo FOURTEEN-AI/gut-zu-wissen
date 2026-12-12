@@ -1,0 +1,1658 @@
+{
+  "episode_id": "2026-12-12_achttausender",
+  "title": "Achttausender",
+  "rate": 1.0,
+  "seed": "2026-12-12_achttausender",
+  "population": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    20,
+    22,
+    24,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    44,
+    45
+  ],
+  "draws": [
+    {
+      "turn_index": 0,
+      "u": 0.912662449633326,
+      "sampled": true
+    },
+    {
+      "turn_index": 1,
+      "u": 0.30468315167978655,
+      "sampled": true
+    },
+    {
+      "turn_index": 2,
+      "u": 0.3999595877936658,
+      "sampled": true
+    },
+    {
+      "turn_index": 3,
+      "u": 0.6766401147006339,
+      "sampled": true
+    },
+    {
+      "turn_index": 4,
+      "u": 0.9777311831742399,
+      "sampled": true
+    },
+    {
+      "turn_index": 6,
+      "u": 0.010616780360461875,
+      "sampled": true
+    },
+    {
+      "turn_index": 8,
+      "u": 0.1744018817514582,
+      "sampled": true
+    },
+    {
+      "turn_index": 10,
+      "u": 0.14539261118995117,
+      "sampled": true
+    },
+    {
+      "turn_index": 11,
+      "u": 0.09842083519405087,
+      "sampled": true
+    },
+    {
+      "turn_index": 12,
+      "u": 0.10781904434273393,
+      "sampled": true
+    },
+    {
+      "turn_index": 13,
+      "u": 0.38649896269184736,
+      "sampled": true
+    },
+    {
+      "turn_index": 14,
+      "u": 0.5423825094075221,
+      "sampled": true
+    },
+    {
+      "turn_index": 16,
+      "u": 0.6406953997574252,
+      "sampled": true
+    },
+    {
+      "turn_index": 17,
+      "u": 0.3538048142775422,
+      "sampled": true
+    },
+    {
+      "turn_index": 18,
+      "u": 0.4094387267997742,
+      "sampled": true
+    },
+    {
+      "turn_index": 20,
+      "u": 0.31216745268789814,
+      "sampled": true
+    },
+    {
+      "turn_index": 22,
+      "u": 0.7810293096433832,
+      "sampled": true
+    },
+    {
+      "turn_index": 24,
+      "u": 0.697181886164253,
+      "sampled": true
+    },
+    {
+      "turn_index": 26,
+      "u": 0.25902836928544515,
+      "sampled": true
+    },
+    {
+      "turn_index": 27,
+      "u": 0.6447630094007598,
+      "sampled": true
+    },
+    {
+      "turn_index": 28,
+      "u": 0.4960477763244464,
+      "sampled": true
+    },
+    {
+      "turn_index": 30,
+      "u": 0.45336766537461715,
+      "sampled": true
+    },
+    {
+      "turn_index": 31,
+      "u": 0.24539496338252176,
+      "sampled": true
+    },
+    {
+      "turn_index": 32,
+      "u": 0.24165848270493684,
+      "sampled": true
+    },
+    {
+      "turn_index": 34,
+      "u": 0.10494733129912504,
+      "sampled": true
+    },
+    {
+      "turn_index": 36,
+      "u": 0.14570026932594105,
+      "sampled": true
+    },
+    {
+      "turn_index": 37,
+      "u": 0.9426690606219378,
+      "sampled": true
+    },
+    {
+      "turn_index": 38,
+      "u": 0.8744815441901047,
+      "sampled": true
+    },
+    {
+      "turn_index": 39,
+      "u": 0.6016786525539348,
+      "sampled": true
+    },
+    {
+      "turn_index": 40,
+      "u": 0.9753024679105995,
+      "sampled": true
+    },
+    {
+      "turn_index": 42,
+      "u": 0.028311365672076483,
+      "sampled": true
+    },
+    {
+      "turn_index": 44,
+      "u": 0.7709041256274923,
+      "sampled": true
+    },
+    {
+      "turn_index": 45,
+      "u": 0.3388281029794631,
+      "sampled": true
+    }
+  ],
+  "status": "pending",
+  "outcome": null,
+  "rate_applied": [],
+  "issue": 42,
+  "issue_url": "https://github.com/FOURTEEN-AI/gut-zu-wissen/issues/42",
+  "explicit": {
+    "model": "claude-sonnet-5-5",
+    "predicted": false,
+    "verdict": "clean",
+    "findings": [],
+    "reason": "Das Gespräch behandelt sachlich Bergsteigen an den Achttausendern. Erfrierungen mit Amputation, Todeszahlen, Höhenkrankheit und ein Lawinentod werden nur knapp und nüchtern erwähnt, ohne anschauliche oder reißerische Schilderung. Sexualität, Drogen und derbe Ausdrücke kommen nicht vor.",
+    "label": null,
+    "reviewer_flag": null,
+    "note": null,
+    "comment_id": null
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Lena",
+      "text": "Heute sprechen wir über die Achttausender. So bezeichnet man Berge, deren Gipfel über achttausend Meter über dem Meeresspiegel liegen. Es gibt vierzehn davon. Das sind der Mount Everest, der K2, der Kangchendzönga, der Lhotse, der Makalu und der Cho Oyu. Dazu kommen Dhaulagiri I, Manaslu, Nanga Parbat und Annapurna I. Und schließlich Gasherbrum I, auch Hidden Peak genannt, Broad Peak, Gasherbrum II und Shishapangma.",
+      "previous_text": null,
+      "fact_ids": [
+        "272979621-0000",
+        "272979621-0001"
+      ],
+      "statements": [
+        {
+          "text": "Als Achttausender bezeichnet man Berge, deren Gipfel über 8000 Meter über dem Meeresspiegel liegen.",
+          "fact_ids": [
+            "272979621-0000"
+          ]
+        },
+        {
+          "text": "Die 14 höchsten Berge der Erde sind Mount Everest, K2, Kangchendzönga, Lhotse, Makalu, Cho Oyu, Dhaulagiri I, Manaslu, Nanga Parbat, Annapurna I, Gasherbrum I (Hidden Peak), Broad Peak, Gasherbrum II und Shishapangma.",
+          "fact_ids": [
+            "272979621-0001"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0000",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als Achttausender bezeichnet man Berge, deren Gipfel über 8000 m über dem Meeresspiegel liegen.",
+          "context": []
+        },
+        {
+          "id": "272979621-0001",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Diese 14 höchsten Berge der Erde sind: Mount Everest, K2, Kangchendzönga, Lhotse, Makalu, Cho Oyu, Dhaulagiri I, Manaslu, Nanga Parbat, Annapurna I, Gasherbrum I (Hidden Peak), Broad Peak, Gasherbrum II und Shishapangma.",
+          "context": [
+            "Als Achttausender bezeichnet man Berge, deren Gipfel über 8000 m über dem Meeresspiegel liegen."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.53
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Die Definition der Achttausender (über 8000 m über dem Meeresspiegel) steht in 0000, die Zahl vierzehn und die vollständige Liste der Berge samt dem Namen Hidden Peak für Gasherbrum I stehen in 0001. Die Einleitung „Heute sprechen wir über die Achttausender“ ist eine Überleitung ohne neue Information. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben; die Aufzählung ist vollständig und stimmt mit dem Fakt überein."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Felix",
+      "text": "Das sind ja viele Namen auf einmal. Mich interessiert, wie alles anfing. Wann stand denn zum ersten Mal ein Mensch auf dem Gipfel eines Achttausenders?",
+      "previous_text": "Heute sprechen wir über die Achttausender. So bezeichnet man Berge, deren Gipfel über achttausend Meter über dem Meeresspiegel liegen. Es gibt vierzehn davon. Das sind der Mount Everest, der K2, der Kangchendzönga, der Lhotse, der Makalu und der Cho Oyu. Dazu kommen Dhaulagiri I, Manaslu, Nanga Parbat und Annapurna I. Und schließlich Gasherbrum I, auch Hidden Peak genannt, Broad Peak, Gasherbrum II und Shishapangma.",
+      "fact_ids": [
+        "272979621-0000"
+      ],
+      "statements": [
+        {
+          "text": "Es gibt Berge mit Gipfeln über achttausend Metern, die Achttausender genannt werden.",
+          "fact_ids": [
+            "272979621-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0000",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als Achttausender bezeichnet man Berge, deren Gipfel über 8000 m über dem Meeresspiegel liegen.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.47
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag besteht nur aus Reaktionen: Felix kommentiert die Fülle an Namen, äußert sein eigenes Interesse (Aussage über sich selbst) und stellt eine Nachfrage, wann zum ersten Mal ein Mensch auf einem Achttausender stand. Diese Frage setzt nur voraus, dass es eine Erstbesteigung gab, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Sie gilt daher als belegfreie Nachfrage. Behauptungen, die einen Beleg bräuchten, enthält der Beitrag nicht."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Lena",
+      "text": "Das war im Jahr neunzehnhundertfünfzig. Als erster Achttausender wurde damals die Annapurna bestiegen. Die beiden Franzosen Louis Lachenal und Maurice Herzog schafften es. Am dritten Juni neunzehnhundertfünfzig standen sie oben. Die beiden waren die ersten Menschen überhaupt, die auf dem Gipfel eines Achttausenders standen.",
+      "previous_text": "Das sind ja viele Namen auf einmal. Mich interessiert, wie alles anfing. Wann stand denn zum ersten Mal ein Mensch auf dem Gipfel eines Achttausenders?",
+      "fact_ids": [
+        "272979621-0011",
+        "243501538-0002"
+      ],
+      "statements": [
+        {
+          "text": "Als erster Achttausender wurde 1950 die Annapurna von den Franzosen Louis Lachenal und Maurice Herzog bestiegen.",
+          "fact_ids": [
+            "272979621-0011"
+          ]
+        },
+        {
+          "text": "Louis Lachenal und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines Achttausenders standen.",
+          "fact_ids": [
+            "243501538-0002"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0011",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als erster Achttausender wurde 1950 die Annapurna von den Franzosen Louis Lachenal und Maurice Herzog bestiegen.",
+          "context": []
+        },
+        {
+          "id": "243501538-0002",
+          "article": "Louis Lachenal",
+          "revid": 243501538,
+          "sentence": "Er und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines Achttausenders standen.",
+          "context": [
+            "Louis Lachenal (* 17. Juli 1921 in Annecy; † 25. November 1955 im Vallée Blanche bei Chamonix) war ein französischer Alpinist.",
+            "Louis Lachenal gehörte 1950 der erfolgreichen französischen Annapurna-Expedition an, an der auch Maurice Herzog, Gaston Rébuffat, Lionel Terray, Marcel Ichac, Jean Couzy, Marcel Schatz und Jacques Oudot beteiligt waren."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.98,
+          "vollstaendig": 0.89
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: 1950 als Jahr, Annapurna als erster bestiegener Achttausender, die Franzosen Louis Lachenal und Maurice Herzog, der 3. Juni 1950 und dass sie die ersten Menschen auf einem Achttausender-Gipfel waren. Das Bezugswort „Er“ im zweiten Fakt ist durch den Artikel „Louis Lachenal“ eindeutig, und im Redebeitrag stehen die Namen ausdrücklich. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben, und er beantwortet die Frage nach dem ersten Mal auf einem Achttausender passend."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Felix",
+      "text": "Wow, das ist wirklich der Anfang der Geschichte. Wie ist es denn Louis Lachenal nach diesem Gipfel ergangen?",
+      "previous_text": "Das war im Jahr neunzehnhundertfünfzig. Als erster Achttausender wurde damals die Annapurna bestiegen. Die beiden Franzosen Louis Lachenal und Maurice Herzog schafften es. Am dritten Juni neunzehnhundertfünfzig standen sie oben. Die beiden waren die ersten Menschen überhaupt, die auf dem Gipfel eines Achttausenders standen.",
+      "fact_ids": [
+        "243501538-0002"
+      ],
+      "statements": [
+        {
+          "text": "Louis Lachenal stand am 3. Juni 1950 auf dem Gipfel eines Achttausenders.",
+          "fact_ids": [
+            "243501538-0002"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "243501538-0002",
+          "article": "Louis Lachenal",
+          "revid": 243501538,
+          "sentence": "Er und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines Achttausenders standen.",
+          "context": [
+            "Louis Lachenal (* 17. Juli 1921 in Annecy; † 25. November 1955 im Vallée Blanche bei Chamonix) war ein französischer Alpinist.",
+            "Louis Lachenal gehörte 1950 der erfolgreichen französischen Annapurna-Expedition an, an der auch Maurice Herzog, Gaston Rébuffat, Lionel Terray, Marcel Ichac, Jean Couzy, Marcel Schatz und Jacques Oudot beteiligt waren."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.9
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag besteht aus einer Reaktion („Wow, das ist wirklich der Anfang der Geschichte“) und einer offenen Nachfrage zum weiteren Schicksal von Louis Lachenal. Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern setzt nur voraus, dass es etwas zu erzählen gibt. Sie ist daher belegfrei. Der Gegenstand ist durch den vorherigen Redebeitrag eindeutig, und es werden keine unbelegten Behauptungen aufgestellt."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Lena",
+      "text": "Bei Louis Lachenal waren schwere Erfrierungen entstanden. Deshalb mussten ihm alle Zehen und Teile des Vorfußes amputiert werden.",
+      "previous_text": "Wow, das ist wirklich der Anfang der Geschichte. Wie ist es denn Louis Lachenal nach diesem Gipfel ergangen?",
+      "fact_ids": [
+        "243501538-0003"
+      ],
+      "statements": [
+        {
+          "text": "Wegen der schweren Erfrierungen, die Louis Lachenal erlitten hatte, mussten ihm alle Zehen und Teile des Vorfußes amputiert werden.",
+          "fact_ids": [
+            "243501538-0003"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "243501538-0003",
+          "article": "Louis Lachenal",
+          "revid": 243501538,
+          "sentence": "Wegen der dabei erlittenen schweren Erfrierungen mussten ihm alle Zehen und Teile des Vorfußes amputiert werden.",
+          "context": [
+            "Er und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines Achttausenders standen."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.97
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Lena",
+      "text": "Der Mount Everest, der höchste Berg der Welt, konnte drei Jahre nach der Erstbesteigung der Annapurna erstiegen werden. Heute ist er bei den Bergsteigern der begehrteste Berg. Mit viertausendeinhundertneun Besteigungen liegt er in dieser Hinsicht vorn.",
+      "previous_text": "Oh nein, das klingt schmerzhaft. Und wie ging es danach weiter?",
+      "fact_ids": [
+        "272979621-0012",
+        "272979621-0011",
+        "272979621-0028"
+      ],
+      "statements": [
+        {
+          "text": "Der Mount Everest, der höchste Berg der Welt, konnte drei Jahre nach der Annapurna-Erstbesteigung von 1950 erstiegen werden.",
+          "fact_ids": [
+            "272979621-0012",
+            "272979621-0011"
+          ]
+        },
+        {
+          "text": "Mit 4.109 Besteigungen ist der Mount Everest der begehrteste Berg bei den Bergsteigern.",
+          "fact_ids": [
+            "272979621-0028"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0012",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Der höchste Berg der Welt, der Mount Everest, konnte drei Jahre später erstiegen werden.",
+          "context": [
+            "Als erster Achttausender wurde 1950 die Annapurna von den Franzosen Louis Lachenal und Maurice Herzog bestiegen."
+          ]
+        },
+        {
+          "id": "272979621-0011",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als erster Achttausender wurde 1950 die Annapurna von den Franzosen Louis Lachenal und Maurice Herzog bestiegen.",
+          "context": []
+        },
+        {
+          "id": "272979621-0028",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Mit 4.109 Besteigungen ist der Mount Everest der begehrteste Berg bei den Bergsteigern.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.93,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.65
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Der Everest als höchster Berg der Welt, drei Jahre nach der Annapurna-Erstbesteigung (1950) erstiegen (0012 mit 0011); begehrtester Berg bei Bergsteigern mit 4.109 Besteigungen (0028). \"Heute\" und \"liegt vorn\" sind eine zulässige Umformulierung von \"ist der begehrteste Berg\". Der Bezug \"drei Jahre später\" ist durch die Nennung der Annapurna-Erstbesteigung eindeutig aufgelöst. Es gibt keine Zusatzangaben und keine Fragen mit Prämissen."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Lena",
+      "text": "Am wenigsten oft erreicht wurden die Gipfel der Annapurna und des Kangchendzönga. Den Gipfel der Annapurna erreichten Bergsteiger nur einhundertvierundfünfzig Mal, den des Kangchendzönga zweihundertneunzehn Mal.",
+      "previous_text": "Das ist eine ganze Menge Menschen auf einem einzigen Gipfel. Und wie sieht es am anderen Ende aus? Welche Gipfel wurden am seltensten erreicht?",
+      "fact_ids": [
+        "272979621-0031"
+      ],
+      "statements": [
+        {
+          "text": "Am wenigsten oft erreicht wurden die Gipfel der Annapurna und des Kangchendzönga, nämlich nur 154 beziehungsweise 219 Mal.",
+          "fact_ids": [
+            "272979621-0031"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0031",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Am wenigsten oft erreicht wurden die Gipfel der Annapurna und des Kangchendzönga, was nur 154 beziehungsweise 219 Mal gelang.",
+          "context": [
+            "Die restlichen Achttausender wurden mit weniger als 500 Besteigungen deutlich seltener bestiegen."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.88
+        },
+        "jev_error": null,
+        "reason": "Der Fakt-Satz nennt Annapurna mit 154 und Kangchendzönga mit 219 Gipfelerreichungen als die am wenigsten oft erreichten Gipfel. Der Redebeitrag gibt das mit denselben Zahlen und Namen wieder (\"beziehungsweise\" entspricht der Zuordnung in der Reihenfolge). Er fügt nichts hinzu und enthält keine Frage mit unbelegter Prämisse. Der Gegenstand passt zu Felix' Frage nach den am seltensten erreichten Gipfeln."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Lena",
+      "text": "Das war der Shishapangma. Er wurde neunzehnhundertvierundsechzig als letzter Berg dieser Höhe erstbestiegen.",
+      "previous_text": "Interessant. Und welcher Achttausender wurde als letzter bestiegen?",
+      "fact_ids": [
+        "272979621-0015"
+      ],
+      "statements": [
+        {
+          "text": "Als letzter Berg dieser Höhe wurde der Shishapangma 1964 erstbestiegen.",
+          "fact_ids": [
+            "272979621-0015"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0015",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als letzter Berg dieser Höhe wurde der Shishapangma 1964 erstbestiegen.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.95
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Felix",
+      "text": "Warum kam der Shishapangma erst so spät dran?",
+      "previous_text": "Das war der Shishapangma. Er wurde neunzehnhundertvierundsechzig als letzter Berg dieser Höhe erstbestiegen.",
+      "fact_ids": [
+        "272979621-0015"
+      ],
+      "statements": [
+        {
+          "text": "Der Shishapangma wurde als letzter Achttausender erstbestiegen.",
+          "fact_ids": [
+            "272979621-0015"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0015",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als letzter Berg dieser Höhe wurde der Shishapangma 1964 erstbestiegen.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.95,
+          "vollstaendig": 0.85
+        },
+        "jev_error": null,
+        "reason": "Felix stellt eine Nachfrage mit der Bitte um Erklärung. Seine Prämisse, der Shishapangma sei spät erstbestiegen worden, folgt aus dem Fakt-Satz, dass er 1964 als letzter Berg dieser Höhe erstbestiegen wurde. Der Gegenstand ist eindeutig, und die Frage nimmt keine zusätzliche Einzelheit vorweg."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Lena",
+      "text": "Der Grund war die Abriegelung durch China. China hatte das Massiv des Shishapangma bis neunzehnhundertachtundsiebzig nicht für Ausländer freigegeben.",
+      "previous_text": "Warum kam der Shishapangma erst so spät dran?",
+      "fact_ids": [
+        "272979621-0016"
+      ],
+      "statements": [
+        {
+          "text": "Grund für die späte Besteigung des Shishapangma war die Abriegelung durch China, das das Massiv bis 1978 nicht für Ausländer freigegeben hatte.",
+          "fact_ids": [
+            "272979621-0016"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0016",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Grund für die späte Besteigung des Berges war die Abriegelung durch China, das das Massiv bis 1978 nicht für Ausländer freigegeben hatte.",
+          "context": [
+            "Als letzter Berg dieser Höhe wurde der Shishapangma 1964 erstbestiegen."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Felix",
+      "text": "Das ist eine ganz eigene Geschichte. Hat denn einmal jemand alle vierzehn Achttausender bestiegen?",
+      "previous_text": "Der Grund war die Abriegelung durch China. China hatte das Massiv des Shishapangma bis neunzehnhundertachtundsiebzig nicht für Ausländer freigegeben.",
+      "fact_ids": [
+        "272979621-0001"
+      ],
+      "statements": [
+        {
+          "text": "Es gibt vierzehn Achttausender.",
+          "fact_ids": [
+            "272979621-0001"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0001",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Diese 14 höchsten Berge der Erde sind: Mount Everest, K2, Kangchendzönga, Lhotse, Makalu, Cho Oyu, Dhaulagiri I, Manaslu, Nanga Parbat, Annapurna I, Gasherbrum I (Hidden Peak), Broad Peak, Gasherbrum II und Shishapangma.",
+          "context": [
+            "Als Achttausender bezeichnet man Berge, deren Gipfel über 8000 m über dem Meeresspiegel liegen."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.67
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag besteht aus einer Reaktion („Das ist eine ganz eigene Geschichte“, eine Überleitung) und einer Nachfrage, ob jemand alle vierzehn Achttausender bestiegen hat. Die Zahl vierzehn deckt der Fakt-Satz ab, der 14 Achttausender nennt. Die Frage nimmt keine Einzelheit vorweg, die erst die Antwort liefert, sondern fragt nach etwas Neuem und ist damit belegfrei. Es entsteht keine unbelegte Behauptung."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Lena",
+      "text": "Ja. Neunzehnhundertsechsundachtzig bestieg Reinhold Messner als erster Bergsteiger alle vierzehn Achttausender erfolgreich. Er tat das ohne Zuhilfenahme von Flaschensauerstoff.",
+      "previous_text": "Das ist eine ganz eigene Geschichte. Hat denn einmal jemand alle vierzehn Achttausender bestiegen?",
+      "fact_ids": [
+        "272979621-0017"
+      ],
+      "statements": [
+        {
+          "text": "1986 hatte Reinhold Messner als erster Bergsteiger alle 14 Achttausender erfolgreich und ohne Zuhilfenahme von Flaschensauerstoff bestiegen.",
+          "fact_ids": [
+            "272979621-0017"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0017",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "1986 hatte Reinhold Messner als erster Bergsteiger alle 14 Achttausender erfolgreich und ohne Zuhilfenahme von Flaschensauerstoff bestiegen.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.95
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 16,
+      "speaker": "Lena",
+      "text": "Ja. Zweitausendzweiundzwanzig löste Eberhard Jurgalski eine Diskussion aus. Er hatte mit einem Team weiterer Chronisten Berichte, Fotos und Satellitenscans ausgewertet. Sie wiesen nach, dass viele der bislang als erfolgreich angesehenen Bergsteiger in Wirklichkeit den Gipfel mehr oder weniger deutlich verfehlt hatten. In der Regel geschah das ungewollt.",
+      "previous_text": "Beeindruckend. Wurde dazu später noch etwas herausgefunden?",
+      "fact_ids": [
+        "272979621-0019"
+      ],
+      "statements": [
+        {
+          "text": "2022 löste Eberhard Jurgalski eine Diskussion aus, nachdem er mit einem Team weiterer Chronisten durch Auswertungen von Berichten, Fotos und Satellitenscans nachgewiesen hatte, dass viele der bislang an den Achttausendern als erfolgreich angesehenen Bergsteiger in Wirklichkeit den Gipfel, in der Regel ungewollt, mehr oder weniger deutlich verfehlten.",
+          "fact_ids": [
+            "272979621-0019"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0019",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "2022 löste Eberhard Jurgalski eine Diskussion aus, nachdem er mit einem Team weiterer Chronisten durch Auswertungen von Berichten, Fotos und Satellitenscans nachgewiesen hatte, dass viele der bislang an den Achttausendern als erfolgreich angesehenen Bergsteiger in Wirklichkeit den Gipfel (in der Regel ungewollt) mehr oder weniger deutlich verfehlten.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.9
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Jahr 2022, Eberhard Jurgalski, Team weiterer Chronisten, Auswertung von Berichten, Fotos und Satellitenscans, viele als erfolgreich angesehene Bergsteiger verfehlten den Gipfel mehr oder weniger deutlich, in der Regel ungewollt. Der einleitende Teil „Ja.“ ist eine belegfreie Reaktion. Der Gegenstand (Achttausender) ist eindeutig, da Thema des Artikels. Es gibt keine Fragen oder zusätzlichen Angaben."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 17,
+      "speaker": "Felix",
+      "text": "Den Gipfel verfehlt, und das ungewollt. Waren auch bekannte Namen davon betroffen?",
+      "previous_text": "Ja. Zweitausendzweiundzwanzig löste Eberhard Jurgalski eine Diskussion aus. Er hatte mit einem Team weiterer Chronisten Berichte, Fotos und Satellitenscans ausgewertet. Sie wiesen nach, dass viele der bislang als erfolgreich angesehenen Bergsteiger in Wirklichkeit den Gipfel mehr oder weniger deutlich verfehlt hatten. In der Regel geschah das ungewollt.",
+      "fact_ids": [
+        "272979621-0019"
+      ],
+      "statements": [
+        {
+          "text": "Viele als erfolgreich angesehene Bergsteiger haben nach Jurgalskis Nachweisen den Gipfel in der Regel ungewollt verfehlt.",
+          "fact_ids": [
+            "272979621-0019"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0019",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "2022 löste Eberhard Jurgalski eine Diskussion aus, nachdem er mit einem Team weiterer Chronisten durch Auswertungen von Berichten, Fotos und Satellitenscans nachgewiesen hatte, dass viele der bislang an den Achttausendern als erfolgreich angesehenen Bergsteiger in Wirklichkeit den Gipfel (in der Regel ungewollt) mehr oder weniger deutlich verfehlten.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.88
+        },
+        "jev_error": null,
+        "reason": "Der erste Satz greift das eben Gesagte ohne neue Information wieder auf und stimmt mit dem Fakt überein (Gipfel verfehlt, in der Regel ungewollt). Die Frage „Waren auch bekannte Namen davon betroffen?“ ist eine Nachfrage ohne vorweggenommene Einzelheit. Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt weder eine Wertung noch eine Tatsache vorweg. Damit ist der Redebeitrag belegt bzw. belegfrei."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 18,
+      "speaker": "Lena",
+      "text": "Ja. Nach diesen Auswertungen hätten Messner und Kammerlander den Gipfel der Annapurna vertikal um fünf und horizontal um fünfundsechzig Meter verfehlt.",
+      "previous_text": "Den Gipfel verfehlt, und das ungewollt. Waren auch bekannte Namen davon betroffen?",
+      "fact_ids": [
+        "272979621-0020"
+      ],
+      "statements": [
+        {
+          "text": "Messner und Kammerlander hätten den Gipfel der Annapurna vertikal um 5 und horizontal um 65 Meter verfehlt.",
+          "fact_ids": [
+            "272979621-0020"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0020",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "So hätten Messner und Kammerlander den Gipfel der Annapurna vertikal um 5 und horizontal um 65 Meter verfehlt.",
+          "context": [
+            "2022 löste Eberhard Jurgalski eine Diskussion aus, nachdem er mit einem Team weiterer Chronisten durch Auswertungen von Berichten, Fotos und Satellitenscans nachgewiesen hatte, dass viele der bislang an den Achttausendern als erfolgreich angesehenen Bergsteiger in Wirklichkeit den Gipfel (in der Regel ungewollt) mehr oder weniger deutlich verfehlten."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.62
+        },
+        "jev_error": null,
+        "reason": "Die Aussage zu Messner und Kammerlander (Annapurna, vertikal 5 m, horizontal 65 m verfehlt) folgt direkt aus dem Fakt-Satz. „Nach diesen Auswertungen“ bezieht sich eindeutig auf die im Kontext genannten Auswertungen; das ist eine zulässige Auflösung. Das einleitende „Ja“ beantwortet Felix' Frage, ob bekannte Namen betroffen waren, und ist durch den Fakt gedeckt, da Messner und Kammerlander als betroffen genannt werden. Der Redebeitrag enthält keine Frage und keine zusätzliche Angabe."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 20,
+      "speaker": "Lena",
+      "text": "Im engen Sinne von Eberhard Jurgalskis Auswertung hatte bis dahin noch keine Frau alle vierzehn Berge mit Höhen über achttausend Meter bestiegen.",
+      "previous_text": "Wow, das überrascht mich! Und wie sieht es dabei bei den Frauen aus?",
+      "fact_ids": [
+        "272979621-0022"
+      ],
+      "statements": [
+        {
+          "text": "Im engen Sinne von Jurgalskis Auswertung hatte bis dahin noch keine Frau alle vierzehn Berge mit Höhen über achttausend Meter bestiegen.",
+          "fact_ids": [
+            "272979621-0022"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0022",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "In diesem engen Sinne habe bis dahin noch keine Frau alle 14 Berge mit Höhen über 8000 Meter bestiegen.",
+          "context": [
+            "Nach Jurgalskis neuer Lesart hätten lediglich Ed Viesturs (zwischen 1989 und 2005), Veikka Gustafsson (1993–2009) sowie Nirmal Purja auf allen 14 Achttausendergipfeln gestanden (2016–2021)."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 22,
+      "speaker": "Lena",
+      "text": "Am sechzehnten Januar zweitausendeinundzwanzig gelang einem nepalesischen Team um Nirmal Purja die erfolgreiche Winterbesteigung des K2. Damit wurden alle Achttausender auch im Winter erfolgreich bestiegen.",
+      "previous_text": "Verstehe. Und wie sieht es mit Besteigungen im Winter aus?",
+      "fact_ids": [
+        "272979621-0023"
+      ],
+      "statements": [
+        {
+          "text": "Mit der erfolgreichen Winterbesteigung des K2 am 16. Januar 2021 durch ein nepalesisches Team um Nirmal Purja wurden alle Achttausender auch im Winter erfolgreich bestiegen.",
+          "fact_ids": [
+            "272979621-0023"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0023",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Mit der erfolgreichen Winterbesteigung des K2 am 16. Januar 2021 durch ein nepalesisches Team um Nirmal Purja wurden alle Achttausender auch im Winter erfolgreich bestiegen.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.84
+        },
+        "jev_error": null,
+        "reason": "Beide Aussagen (Datum 16. Januar 2021, nepalesisches Team um Nirmal Purja, Winterbesteigung des K2, danach alle Achttausender auch im Winter bestiegen) folgen direkt aus dem Fakt-Satz. Der Redebeitrag enthält keine zusätzlichen Angaben und keine Fragen. Der Gegenstand ist eindeutig, da der Artikel Achttausender behandelt und der K2 genannt wird; das passt zur Frage nach Winterbesteigungen."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 24,
+      "speaker": "Lena",
+      "text": "Ja. Die erste Frau, die im Winter auf einem Achttausender stand, war die Schweizerin Marianne Chapuisat. Das war am zehnten Februar neunzehnhundertdreiundneunzig auf dem Cho Oyu.",
+      "previous_text": "Alle Achttausender auch im Winter, das ist erstaunlich. Gibt es zu Frauen im Winter auf einem Achttausender etwas zu erzählen?",
+      "fact_ids": [
+        "272979621-0024"
+      ],
+      "statements": [
+        {
+          "text": "Die erste Frau, die im Winter auf einem Achttausender stand, war die Schweizerin Marianne Chapuisat am 10. Februar 1993 auf dem Cho Oyu.",
+          "fact_ids": [
+            "272979621-0024"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0024",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Die erste Frau, welche im Winter auf einem Achttausender gestanden hatte, war die Schweizerin Marianne Chapuisat am 10. Februar 1993 auf dem Cho Oyu.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.93
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen (erste Frau im Winter auf einem Achttausender, Schweizerin Marianne Chapuisat, 10. Februar 1993, Cho Oyu) stehen im Fakt-Satz. Das einleitende „Ja“ beantwortet Felix' Nachfrage und ist eine belegfreie Reaktion. Der Gegenstand passt zur vorherigen Frage nach Frauen im Winter auf einem Achttausender. Es kommt nichts Zusätzliches hinzu."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 26,
+      "speaker": "Lena",
+      "text": "Ja. Dem Spanier Carlos Soria gelang am sechsundzwanzigsten September zweitausendfünfundzwanzig die Besteigung des Manaslu. Er war dabei sechsundachtzig Jahre alt. Damit ist er bislang der älteste Mensch, der einen Achttausender bestieg.",
+      "previous_text": "Spannend. Wie sieht es eigentlich mit dem Alter der Bergsteiger aus? Gibt es da etwas Besonderes?",
+      "fact_ids": [
+        "272979621-0025"
+      ],
+      "statements": [
+        {
+          "text": "Als bislang ältestem Menschen, der einen Achttausender bestieg, gelang dem Spanier Carlos Soria am 26. September 2025 im Alter von 86 Jahren die Besteigung des Manaslu.",
+          "fact_ids": [
+            "272979621-0025"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0025",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als bislang ältestem Menschen, der einen Achttausender bestieg, gelang dem Spanier Carlos Soria am 26. September 2025 im Alter von 86 Jahren die Besteigung des Manaslu.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.93
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Carlos Soria, Spanier, bestieg am 26. September 2025 im Alter von 86 Jahren den Manaslu und ist bislang der älteste Mensch, der einen Achttausender bestieg. Das einleitende „Ja“ ist eine Reaktion auf Felix' Frage. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben, und der Gegenstand (Alter der Bergsteiger) passt zur vorherigen Frage."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 27,
+      "speaker": "Felix",
+      "text": "Das ist beeindruckend! Was gibt es zu diesem Rekord von Carlos Soria noch zu sagen?",
+      "previous_text": "Ja. Dem Spanier Carlos Soria gelang am sechsundzwanzigsten September zweitausendfünfundzwanzig die Besteigung des Manaslu. Er war dabei sechsundachtzig Jahre alt. Damit ist er bislang der älteste Mensch, der einen Achttausender bestieg.",
+      "fact_ids": [
+        "272979621-0025"
+      ],
+      "statements": [
+        {
+          "text": "Carlos Soria ist bislang der älteste Mensch, der einen Achttausender bestieg.",
+          "fact_ids": [
+            "272979621-0025"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0025",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als bislang ältestem Menschen, der einen Achttausender bestieg, gelang dem Spanier Carlos Soria am 26. September 2025 im Alter von 86 Jahren die Besteigung des Manaslu.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.88
+        },
+        "jev_error": null,
+        "reason": "Felix' Beitrag besteht aus einer Reaktion (\"Das ist beeindruckend!\") und einer offenen Nachfrage nach mehr Informationen zum Rekord von Carlos Soria. Die Frage nimmt keine bestimmte Einzelheit oder Wertung vorweg; dass es einen Rekord gibt, stützt der Fakt-Satz (ältester Mensch auf einem Achttausender). Es werden keine neuen Behauptungen aufgestellt."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 28,
+      "speaker": "Lena",
+      "text": "Carlos Soria löste damit einen anderen Altersrekord ab. Den hatte der Japaner Yūichirō Miura am dreiundzwanzigsten Mai zweitausenddreizehn aufgestellt. Miura war achtzig Jahre alt und hatte den Mount Everest erfolgreich bestiegen.",
+      "previous_text": "Das ist beeindruckend! Was gibt es zu diesem Rekord von Carlos Soria noch zu sagen?",
+      "fact_ids": [
+        "272979621-0026"
+      ],
+      "statements": [
+        {
+          "text": "Carlos Soria löste den vom Japaner Yūichirō Miura am 23. Mai 2013 aufgestellten Altersrekord ab, als der 80-jährige Miura den Mount Everest erfolgreich bestiegen hatte.",
+          "fact_ids": [
+            "272979621-0026"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0026",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Er löste damit den vom Japaner Yūichirō Miura am 23. Mai 2013 aufgestellten Altersrekord ab, als der 80-jährige Miura den Mount Everest erfolgreich bestiegen hatte.",
+          "context": [
+            "Als bislang ältestem Menschen, der einen Achttausender bestieg, gelang dem Spanier Carlos Soria am 26. September 2025 im Alter von 86 Jahren die Besteigung des Manaslu."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 30,
+      "speaker": "Lena",
+      "text": "Ja. Bei den Todesfällen an den Achttausendern steht der Mount Everest mit zweihundertelf Toten an der Spitze.",
+      "previous_text": "Das ist wirklich erstaunlich. Gibt es auch Zahlen zu Todesfällen an den Achttausendern?",
+      "fact_ids": [
+        "272979621-0033"
+      ],
+      "statements": [
+        {
+          "text": "Bei den Todesfällen an den Achttausendern steht der Mount Everest mit 211 Toten an der Spitze.",
+          "fact_ids": [
+            "272979621-0033"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0033",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Auch hier steht der Mount Everest mit 211 Toten an der Spitze.",
+          "context": [
+            "An den Achttausendern starben 753 Bergsteiger nach Unglücken oder schweren Erkrankungen wie der akuten Höhenkrankheit."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 31,
+      "speaker": "Felix",
+      "text": "Oh. Und wer folgt auf dem Mount Everest bei den Todesfällen?",
+      "previous_text": "Ja. Bei den Todesfällen an den Achttausendern steht der Mount Everest mit zweihundertelf Toten an der Spitze.",
+      "fact_ids": [
+        "272979621-0033"
+      ],
+      "statements": [
+        {
+          "text": "Der Mount Everest steht bei den Todesfällen mit 211 Toten an der Spitze.",
+          "fact_ids": [
+            "272979621-0033"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0033",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Auch hier steht der Mount Everest mit 211 Toten an der Spitze.",
+          "context": [
+            "An den Achttausendern starben 753 Bergsteiger nach Unglücken oder schweren Erkrankungen wie der akuten Höhenkrankheit."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.89
+        },
+        "jev_error": null,
+        "reason": "Felix' Redebeitrag besteht aus einer Reaktion („Oh.“) und einer Nachfrage, wer auf dem Mount Everest folgt. Die Frage setzt nur voraus, dass es eine Rangfolge gibt. Das ergibt sich aus Lenas Aussage und dem Fakt, dass der Everest mit 211 Toten an der Spitze steht. Die Frage nimmt keine bestimmte Einzelheit oder Wertung vorweg, und der Redebeitrag enthält keine neue Behauptung."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 32,
+      "speaker": "Lena",
+      "text": "Danach kommen der K2 mit siebenundsiebzig Toten und der Nanga Parbat mit sechsundsechzig Toten.",
+      "previous_text": "Oh. Und wer folgt auf dem Mount Everest bei den Todesfällen?",
+      "fact_ids": [
+        "272979621-0034"
+      ],
+      "statements": [
+        {
+          "text": "Nach dem Mount Everest kommen der K2 mit 77 und der Nanga Parbat mit 66 Toten.",
+          "fact_ids": [
+            "272979621-0034"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0034",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Danach kommen der K2 mit 77 und der Nanga Parbat mit 66 Toten.",
+          "context": [
+            "Auch hier steht der Mount Everest mit 211 Toten an der Spitze."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.95,
+          "vollstaendig": 0.95
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 34,
+      "speaker": "Lena",
+      "text": "Die wenigsten Todesfälle gab es am Gasherbrum II mit neunzehn, am Lhotse mit zwanzig und am Broad Peak mit dreiundzwanzig. Diese Zahlen haben den Stand von Februar zweitausendneun.",
+      "previous_text": "Und am anderen Ende der Liste? Wo war es am wenigsten tödlich?",
+      "fact_ids": [
+        "272979621-0035"
+      ],
+      "statements": [
+        {
+          "text": "Die wenigsten Todesfälle gab es am Gasherbrum II mit 19, am Lhotse mit 20 und am Broad Peak mit 23.",
+          "fact_ids": [
+            "272979621-0035"
+          ]
+        },
+        {
+          "text": "Diese Zahlen haben den Stand von Februar 2009.",
+          "fact_ids": [
+            "272979621-0035"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0035",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Die wenigsten Todesfälle gab es am Gasherbrum II mit 19, Lhotse mit 20 und Broad Peak mit 23 (Stand: Februar 2009).",
+          "context": [
+            "Danach kommen der K2 mit 77 und der Nanga Parbat mit 66 Toten."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 36,
+      "speaker": "Lena",
+      "text": "Ja. Die Höhenkrankheit kann in ein akutes und lebensbedrohliches Höhenhirnödem übergehen. Dafür steht die Abkürzung HACE. Auch kann sich ein ebenfalls lebensgefährliches Höhenlungenödem bilden. Das nennt man kurz HAPE.",
+      "previous_text": "Verstehe. Gibt es neben Unglücken auch gesundheitliche Gefahren in so großer Höhe?",
+      "fact_ids": [
+        "259624529-0007"
+      ],
+      "statements": [
+        {
+          "text": "Die Höhenkrankheit kann in ein akutes und lebensbedrohliches Höhenhirnödem (HACE) übergehen, auch kann sich ein ebenfalls lebensgefährliches Höhenlungenödem (HAPE) bilden.",
+          "fact_ids": [
+            "259624529-0007"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "259624529-0007",
+          "article": "Höhenkrankheit",
+          "revid": 259624529,
+          "sentence": "Die Höhenkrankheit kann in ein akutes und lebensbedrohliches Höhenhirnödem (HACE) übergehen, auch kann sich ein ebenfalls lebensgefährliches Höhenlungenödem (HAPE) bilden.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 1.0,
+          "vollstaendig": 0.93
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen direkt aus dem Fakt-Satz: Die Höhenkrankheit kann in ein akutes, lebensbedrohliches Höhenhirnödem (HACE) übergehen, und ein ebenfalls lebensgefährliches Höhenlungenödem (HAPE) kann sich bilden. Das einleitende „Ja“ ist eine Reaktion auf Felix' Frage. Der Gegenstand (Höhenkrankheit) ist eindeutig, da er im Artikel und im Redebeitrag genannt wird; keine zusätzlichen Angaben oder neuen Beziehungen."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 37,
+      "speaker": "Felix",
+      "text": "Das klingt ernst. Ich denke noch einmal an die Winterbesteigung des K2. Was ist über Nirmal Purja noch bekannt?",
+      "previous_text": "Ja. Die Höhenkrankheit kann in ein akutes und lebensbedrohliches Höhenhirnödem übergehen. Dafür steht die Abkürzung HACE. Auch kann sich ein ebenfalls lebensgefährliches Höhenlungenödem bilden. Das nennt man kurz HAPE.",
+      "fact_ids": [
+        "272979621-0023"
+      ],
+      "statements": [
+        {
+          "text": "Ein nepalesisches Team um Nirmal Purja bestieg am 16. Januar 2021 den K2 im Winter.",
+          "fact_ids": [
+            "272979621-0023"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0023",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Mit der erfolgreichen Winterbesteigung des K2 am 16. Januar 2021 durch ein nepalesisches Team um Nirmal Purja wurden alle Achttausender auch im Winter erfolgreich bestiegen.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.3
+        },
+        "jev_error": null,
+        "reason": "Die Aussagen stützen sich auf den Fakt-Satz: Die Winterbesteigung des K2 durch ein nepalesisches Team um Nirmal Purja ist dort genannt. \"Das klingt ernst\" ist eine Reaktion. \"Ich denke noch einmal an...\" ist eine Aussage über sich selbst bzw. ein Wiederaufgreifen. Die Schlussfrage \"Was ist über Nirmal Purja noch bekannt?\" ist eine offene Nachfrage ohne vorweggenommene Einzelheit und daher belegfrei. Der Bezug \"die Winterbesteigung des K2\" ist eindeutig, weil Purja im Fakt mit dieser Besteigung verbunden wird."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 38,
+      "speaker": "Lena",
+      "text": "Nirmal Purja hatte insgesamt siebenundfünfzig erfolgreiche Besteigungen an Achttausendern absolviert.",
+      "previous_text": "Das klingt ernst. Ich denke noch einmal an die Winterbesteigung des K2. Was ist über Nirmal Purja noch bekannt?",
+      "fact_ids": [
+        "271913885-0001"
+      ],
+      "statements": [
+        {
+          "text": "Nirmal Purja hatte insgesamt 57 erfolgreiche Besteigungen an Achttausendern absolviert.",
+          "fact_ids": [
+            "271913885-0001"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "271913885-0001",
+          "article": "Nirmal Purja",
+          "revid": 271913885,
+          "sentence": "Er hatte insgesamt 57 erfolgreiche Besteigungen an Achttausendern absolviert.",
+          "context": [
+            "Nirmal Purja MBE (war als Nims oder Nimsdai Purja bekannt; * 25. Juli 1983 in Dana, Nepal; † 30. Juli 2026 am Broad Peak, Pakistan) war ein nepalesisch-britischer Bergsteiger und ehemaliger Soldat der Brigade der Gurkhas sowie des Special Boat Service, einer Eliteeinheit der britischen Royal Navy."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 39,
+      "speaker": "Felix",
+      "text": "Wow, das ist eine Menge. Wie ging seine Geschichte weiter?",
+      "previous_text": "Nirmal Purja hatte insgesamt siebenundfünfzig erfolgreiche Besteigungen an Achttausendern absolviert.",
+      "fact_ids": [
+        "271913885-0001"
+      ],
+      "statements": [
+        {
+          "text": "Nirmal Purja hatte insgesamt 57 erfolgreiche Besteigungen an Achttausendern absolviert.",
+          "fact_ids": [
+            "271913885-0001"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "271913885-0001",
+          "article": "Nirmal Purja",
+          "revid": 271913885,
+          "sentence": "Er hatte insgesamt 57 erfolgreiche Besteigungen an Achttausendern absolviert.",
+          "context": [
+            "Nirmal Purja MBE (war als Nims oder Nimsdai Purja bekannt; * 25. Juli 1983 in Dana, Nepal; † 30. Juli 2026 am Broad Peak, Pakistan) war ein nepalesisch-britischer Bergsteiger und ehemaliger Soldat der Brigade der Gurkhas sowie des Special Boat Service, einer Eliteeinheit der britischen Royal Navy."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.93
+        },
+        "jev_error": null,
+        "reason": "„Wow, das ist eine Menge.“ ist eine Reaktion (Staunen) und braucht keinen Beleg. „Wie ging seine Geschichte weiter?“ ist eine Nachfrage bzw. Überleitungsfrage ohne bestimmte Einzelheit oder Wertung als Prämisse, also belegfrei. Der Redebeitrag enthält keine zusätzliche Behauptung. Der Bezug „seine“ ist durch den vorherigen Redebeitrag eindeutig, nämlich Nirmal Purja."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 40,
+      "speaker": "Lena",
+      "text": "Nirmal Purja starb im Juli zweitausendsechsundzwanzig. Er kam bei einem Lawinenabgang am Broad Peak im Karakorum ums Leben.",
+      "previous_text": "Wow, das ist eine Menge. Wie ging seine Geschichte weiter?",
+      "fact_ids": [
+        "271913885-0002"
+      ],
+      "statements": [
+        {
+          "text": "Nirmal Purja starb im Juli 2026 bei einem Lawinenabgang am Broad Peak im Karakorum.",
+          "fact_ids": [
+            "271913885-0002"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "271913885-0002",
+          "article": "Nirmal Purja",
+          "revid": 271913885,
+          "sentence": "Purja starb im Juli 2026 bei einem Lawinenabgang am Broad Peak im Karakorum.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 42,
+      "speaker": "Lena",
+      "text": "Insgesamt hat China Anteil an neun Achttausendern, Nepal an acht und Pakistan an fünf. Indien hat Anteil an einem, dem Kangchendzönga.",
+      "previous_text": "Das ist traurig. Zu welchen Ländern gehören die Achttausender eigentlich?",
+      "fact_ids": [
+        "272979621-0009"
+      ],
+      "statements": [
+        {
+          "text": "Insgesamt hat China Anteil an neun Achttausendern, Nepal an acht, Pakistan an fünf und Indien an einem, dem Kangchendzönga.",
+          "fact_ids": [
+            "272979621-0009"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0009",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Insgesamt hat China Anteil an neun Achttausendern, Nepal an acht, Pakistan an fünf und Indien an einem (Kangchendzönga).",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.97
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 44,
+      "speaker": "Lena",
+      "text": "Ja, fünf. Der Nanga Parbat liegt ganz in Pakistan und der Shishapangma ganz in China. Dhaulagiri, Annapurna und Manaslu liegen ganz in Nepal.",
+      "previous_text": "Interessant. Gibt es Achttausender, die ganz in einem einzigen Land liegen?",
+      "fact_ids": [
+        "272979621-0007"
+      ],
+      "statements": [
+        {
+          "text": "Fünf Achttausender liegen ganz in einem Land: der Nanga Parbat in Pakistan, der Shishapangma in China sowie Dhaulagiri, Annapurna und Manaslu in Nepal.",
+          "fact_ids": [
+            "272979621-0007"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272979621-0007",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Fünf Achttausender liegen ganz in einem Land: der Nanga Parbat in Pakistan, der Shishapangma in China sowie Dhaulagiri, Annapurna und Manaslu in Nepal.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.97
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 45,
+      "speaker": "Felix",
+      "text": "Dann fasse ich zusammen, was ich heute gehört habe. Louis Lachenal und Maurice Herzog standen am dritten Juni neunzehnhundertfünfzig als erste Menschen auf einem Achttausender. Reinhold Messner bestieg als erster Bergsteiger alle vierzehn ohne Flaschensauerstoff. Der Mount Everest ist mit viertausendeinhundertneun Besteigungen der begehrteste Berg und steht bei den Todesfällen mit zweihundertelf Toten an der Spitze. Carlos Soria ist mit sechsundachtzig Jahren der bislang älteste Mensch auf einem Achttausender. Und fünf Achttausender liegen ganz in einem Land.",
+      "previous_text": "Ja, fünf. Der Nanga Parbat liegt ganz in Pakistan und der Shishapangma ganz in China. Dhaulagiri, Annapurna und Manaslu liegen ganz in Nepal.",
+      "fact_ids": [
+        "243501538-0002",
+        "272979621-0017",
+        "272979621-0028",
+        "272979621-0033",
+        "272979621-0025",
+        "272979621-0007"
+      ],
+      "statements": [
+        {
+          "text": "Louis Lachenal und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines Achttausenders standen.",
+          "fact_ids": [
+            "243501538-0002"
+          ]
+        },
+        {
+          "text": "1986 hatte Reinhold Messner als erster Bergsteiger alle 14 Achttausender ohne Flaschensauerstoff bestiegen.",
+          "fact_ids": [
+            "272979621-0017"
+          ]
+        },
+        {
+          "text": "Mit 4.109 Besteigungen ist der Mount Everest der begehrteste Berg bei den Bergsteigern.",
+          "fact_ids": [
+            "272979621-0028"
+          ]
+        },
+        {
+          "text": "Bei den Todesfällen an den Achttausendern steht der Mount Everest mit 211 Toten an der Spitze.",
+          "fact_ids": [
+            "272979621-0033"
+          ]
+        },
+        {
+          "text": "Carlos Soria bestieg im Alter von 86 Jahren den Manaslu und ist bislang der älteste Mensch, der einen Achttausender bestieg.",
+          "fact_ids": [
+            "272979621-0025"
+          ]
+        },
+        {
+          "text": "Fünf Achttausender liegen ganz in einem Land.",
+          "fact_ids": [
+            "272979621-0007"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "243501538-0002",
+          "article": "Louis Lachenal",
+          "revid": 243501538,
+          "sentence": "Er und Maurice Herzog waren die ersten Menschen, die am 3. Juni 1950 auf dem Gipfel eines Achttausenders standen.",
+          "context": [
+            "Louis Lachenal (* 17. Juli 1921 in Annecy; † 25. November 1955 im Vallée Blanche bei Chamonix) war ein französischer Alpinist.",
+            "Louis Lachenal gehörte 1950 der erfolgreichen französischen Annapurna-Expedition an, an der auch Maurice Herzog, Gaston Rébuffat, Lionel Terray, Marcel Ichac, Jean Couzy, Marcel Schatz und Jacques Oudot beteiligt waren."
+          ]
+        },
+        {
+          "id": "272979621-0017",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "1986 hatte Reinhold Messner als erster Bergsteiger alle 14 Achttausender erfolgreich und ohne Zuhilfenahme von Flaschensauerstoff bestiegen.",
+          "context": []
+        },
+        {
+          "id": "272979621-0028",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Mit 4.109 Besteigungen ist der Mount Everest der begehrteste Berg bei den Bergsteigern.",
+          "context": []
+        },
+        {
+          "id": "272979621-0033",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Auch hier steht der Mount Everest mit 211 Toten an der Spitze.",
+          "context": [
+            "An den Achttausendern starben 753 Bergsteiger nach Unglücken oder schweren Erkrankungen wie der akuten Höhenkrankheit."
+          ]
+        },
+        {
+          "id": "272979621-0025",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Als bislang ältestem Menschen, der einen Achttausender bestieg, gelang dem Spanier Carlos Soria am 26. September 2025 im Alter von 86 Jahren die Besteigung des Manaslu.",
+          "context": []
+        },
+        {
+          "id": "272979621-0007",
+          "article": "Achttausender",
+          "revid": 272979621,
+          "sentence": "Fünf Achttausender liegen ganz in einem Land: der Nanga Parbat in Pakistan, der Shishapangma in China sowie Dhaulagiri, Annapurna und Manaslu in Nepal.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "aussage_3": 0.99,
+          "aussage_4": 0.99,
+          "aussage_5": 1.0,
+          "vollstaendig": 0.87
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Lachenal und Herzog am 3. Juni 1950 als erste auf einem Achttausender (0002), Messner als erster ohne Flaschensauerstoff auf allen 14 (0017), Everest mit 4.109 Besteigungen am begehrtesten (0028) und mit 211 Toten an der Spitze (0033), Carlos Soria mit 86 Jahren der bislang älteste (0025), fünf Achttausender ganz in einem Land (0007). Der Einleitungssatz ist eine Überleitung ohne neue Information. Der Bezug „hier“ in 0033 ist durch den Artikel zu Achttausendern eindeutig und wird im Redebeitrag als Todesfälle aufgelöst."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    }
+  ],
+  "comments": []
+}
