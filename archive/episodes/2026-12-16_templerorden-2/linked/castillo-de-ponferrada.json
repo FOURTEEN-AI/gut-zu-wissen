@@ -1,0 +1,69 @@
+{
+  "title": "Castillo de Ponferrada",
+  "revid": 231890918,
+  "revision_status": "sighted",
+  "revision_timestamp": "2023-03-16T22:31:15Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Bauwerk des Templerordens",
+    "Kategorie:Bauwerk in der Provinz León",
+    "Kategorie:Burg in Europa",
+    "Kategorie:Burg in Kastilien und León",
+    "Kategorie:Kulturdenkmal in der Provinz León",
+    "Kategorie:Ponferrada",
+    "Kategorie:Wikipedia:Belege fehlen"
+  ],
+  "intro_wikitext": "{{Infobox Burg\n|Name = Castillo de Ponferrada\n|Bild = Castillo ponferrada 2005.jpg\n|Bildbeschreibung = Haupttor des ''Castillo de Ponferrada''\n|Alternativname = Castillo de los Templarios<ref>[https://www.ponferrada.org/turismo/es/monumentos/castillo-templarios Castillo de los Templarios]  auf ponferrada.org (spanisch)</ref>\n|Entstehungszeit = 1178\n|Typologie n. geo. Lage = \n|Erhaltungszustand = Teilweise erhalten\n|Ständische Stellung = \n|Mauerwerksmerkmale = \n|Heutiger Ortsname = [[Ponferrada]]\n|Breitengrad = 42/32/39/N\n|Längengrad = 6/35/37/W\n|Region-ISO = ES-LE\n|Poskarte = \n|Höhenordinate = \n|Höhe-Bezug = ES\n}}\n\nDie '''Burg von Ponferrada''' ist eine mittelalterliche [[Templerorden|Templerfestung]] in [[Ponferrada]], das in der nordspanischen [[Provinz León]] gelegen ist.",
+  "segments": [
+    {
+      "id": "231890918-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Alternativname = Castillo de los Templarios<ref>[https://www.ponferrada.org/turismo/es/monumentos/castillo-templarios Castillo de los Templarios]  auf ponferrada.org (spanisch)</ref>",
+      "plain": "Infobox Burg – Alternativname(n): Castillo de los Templarios"
+    },
+    {
+      "id": "231890918-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Heutiger Ortsname = [[Ponferrada]]",
+      "plain": "Infobox Burg – Ort: Ponferrada"
+    },
+    {
+      "id": "231890918-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Entstehungszeit = 1178",
+      "plain": "Infobox Burg – Entstehungszeit: 1178"
+    },
+    {
+      "id": "231890918-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Erhaltungszustand = Teilweise erhalten",
+      "plain": "Infobox Burg – Erhaltungszustand: Teilweise erhalten"
+    },
+    {
+      "id": "231890918-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Burg von Ponferrada''' ist eine mittelalterliche [[Templerorden|Templerfestung]] in [[Ponferrada]], das in der nordspanischen [[Provinz León]] gelegen ist.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 231890918,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "231890918-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Burg von Ponferrada ist eine mittelalterliche Templerfestung in Ponferrada, das in der nordspanischen Provinz León gelegen ist.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

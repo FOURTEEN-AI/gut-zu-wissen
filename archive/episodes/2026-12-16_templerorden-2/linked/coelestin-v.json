@@ -1,0 +1,103 @@
+{
+  "title": "Coelestin V.",
+  "revid": 270320465,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-09-08T11:58:35Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Benediktiner",
+    "Kategorie:Coelestin V.",
+    "Kategorie:Cölestiner",
+    "Kategorie:Geboren im 13. Jahrhundert",
+    "Kategorie:Gestorben 1296",
+    "Kategorie:Heiliger (13. Jahrhundert)",
+    "Kategorie:Historische Person (Italien)",
+    "Kategorie:Mann",
+    "Kategorie:Papst"
+  ],
+  "intro_wikitext": "[[Datei:Celestine V Castel Nuovo Napoli n02.jpg|mini|Coelestin V. auf einem Fresko von [[Niccolò di Tommaso]] (um 1370)]]\n'''Coelestin V.''', bürgerlich '''Pietro da Morrone''' [[OSBCoel]] (auch ''Petrus de Murrone'' oder ''Pietro Angelari'', * um 1209/1210 oder um 1215 in [[Sant’Angelo Limosano]] oder [[Isernia]];<ref>Isernia als Geburtsort ist in zweifelhaften Urkunden belegt; das in der Vita in Volgare des Stefano Tiraboschi genannte Sant’Angelo erscheint auch wegen des Eintritts in das Kloster Faifula wahrscheinlicher (vgl. Herde, Cölestin S. 2–3 sowie Herdes Artikel im DBI).</ref> †&nbsp;[[19. Mai]]&nbsp;[[1296]] in [[Fumone]]) war [[Eremit]] und Gründer des [[Cölestinerorden]]s, bevor er im Juli 1294 zum Papst gewählt wurde. Im Dezember desselben Jahres trat er aus eigenem Ermessen vom Amt zurück und gehörte damit zu den wenigen [[Liste von Päpsten, die auf das Amt verzichtet haben|Päpsten, die auf ihr Amt verzichtet haben]] (nach ihm taten es bisher nur die Päpste [[Gregor XII.]] 1415 und [[Benedikt XVI.]] 2013). Er starb 1296 in der [[Festungshaft|Ehrenhaft]], die sein Nachfolger verfügt hatte.\n\nCoelestin ist einer der [[Schutzpatron]]e der Stadt [[L’Aquila]] und der [[Buchbinder]]. Im [[Heiligenkalender]] ist ihm der 19.&nbsp;Mai gewidmet.",
+  "segments": [
+    {
+      "id": "270320465-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Coelestin V.''', bürgerlich '''Pietro da Morrone''' [[OSBCoel]] (auch ''Petrus de Murrone'' oder ''Pietro Angelari'', * um 1209/1210 oder um 1215 in [[Sant’Angelo Limosano]] oder [[Isernia]];<ref>Isernia als Geburtsort ist in zweifelhaften Urkunden belegt; das in der Vita in Volgare des Stefano Tiraboschi genannte Sant’Angelo erscheint auch wegen des Eintritts in das Kloster Faifula wahrscheinlicher (vgl. Herde, Cölestin S. 2–3 sowie Herdes Artikel im DBI).</ref> †&nbsp;[[19. Mai]]&nbsp;[[1296]] in [[Fumone]]) war [[Eremit]] und Gründer des [[Cölestinerorden]]s, bevor er im Juli 1294 zum Papst gewählt wurde.",
+      "plain": null
+    },
+    {
+      "id": "270320465-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im Dezember desselben Jahres trat er aus eigenem Ermessen vom Amt zurück und gehörte damit zu den wenigen [[Liste von Päpsten, die auf das Amt verzichtet haben|Päpsten, die auf ihr Amt verzichtet haben]] (nach ihm taten es bisher nur die Päpste [[Gregor XII.]] 1415 und [[Benedikt XVI.]] 2013).",
+      "plain": null
+    },
+    {
+      "id": "270320465-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er starb 1296 in der [[Festungshaft|Ehrenhaft]], die sein Nachfolger verfügt hatte.",
+      "plain": null
+    },
+    {
+      "id": "270320465-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Coelestin ist einer der [[Schutzpatron]]e der Stadt [[L’Aquila]] und der [[Buchbinder]].",
+      "plain": null
+    },
+    {
+      "id": "270320465-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im [[Heiligenkalender]] ist ihm der 19.&nbsp;Mai gewidmet.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 270320465,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "270320465-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Coelestin V., bürgerlich Pietro da Morrone OSBCoel (auch Petrus de Murrone oder Pietro Angelari, * um 1209/1210 oder um 1215 in Sant’Angelo Limosano oder Isernia; † 19. Mai 1296 in Fumone) war Eremit und Gründer des Cölestinerordens, bevor er im Juli 1294 zum Papst gewählt wurde.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "270320465-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "270320465-0000"
+        ],
+        "plain": "Im Dezember desselben Jahres trat er aus eigenem Ermessen vom Amt zurück und gehörte damit zu den wenigen Päpsten, die auf ihr Amt verzichtet haben (nach ihm taten es bisher nur die Päpste Gregor XII. 1415 und Benedikt XVI. 2013).",
+        "context_plain": [
+          "Coelestin V., bürgerlich Pietro da Morrone OSBCoel (auch Petrus de Murrone oder Pietro Angelari, * um 1209/1210 oder um 1215 in Sant’Angelo Limosano oder Isernia; † 19. Mai 1296 in Fumone) war Eremit und Gründer des Cölestinerordens, bevor er im Juli 1294 zum Papst gewählt wurde."
+        ]
+      },
+      {
+        "segment_id": "270320465-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "270320465-0001"
+        ],
+        "plain": "Er starb 1296 in der Ehrenhaft, die sein Nachfolger verfügt hatte.",
+        "context_plain": [
+          "Im Dezember desselben Jahres trat er aus eigenem Ermessen vom Amt zurück und gehörte damit zu den wenigen Päpsten, die auf ihr Amt verzichtet haben (nach ihm taten es bisher nur die Päpste Gregor XII. 1415 und Benedikt XVI. 2013)."
+        ]
+      },
+      {
+        "segment_id": "270320465-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Coelestin ist einer der Schutzpatrone der Stadt L’Aquila und der Buchbinder.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

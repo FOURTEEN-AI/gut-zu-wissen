@@ -1,0 +1,38 @@
+{
+  "title": "Kreditbrief",
+  "revid": 269535999,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-08-10T07:36:02Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Bankwesen",
+    "Kategorie:Finanzierung",
+    "Kategorie:Geldersatzmittel",
+    "Kategorie:Kreditgeschäft"
+  ],
+  "intro_wikitext": "Der '''Kreditbrief''' ({{enS|''Commercial letter of credit''}}, CLC oder {{enS|''letter of credit''}}, L/C) ist die [[Anweisung (Recht)|Anweisung]] an eines oder mehrere [[Kreditinstitut]]e, dem in der [[Urkunde]] genannten [[Zahlungsempfänger]] eine bestimmte [[Geld]]summe als [[Barauszahlung]] zur Verfügung zu stellen.",
+  "segments": [
+    {
+      "id": "269535999-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der '''Kreditbrief''' ({{enS|''Commercial letter of credit''}}, CLC oder {{enS|''letter of credit''}}, L/C) ist die [[Anweisung (Recht)|Anweisung]] an eines oder mehrere [[Kreditinstitut]]e, dem in der [[Urkunde]] genannten [[Zahlungsempfänger]] eine bestimmte [[Geld]]summe als [[Barauszahlung]] zur Verfügung zu stellen.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 269535999,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "269535999-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Der Kreditbrief (englisch Commercial letter of credit, CLC oder englisch letter of credit, L/C) ist die Anweisung an eines oder mehrere Kreditinstitute, dem in der Urkunde genannten Zahlungsempfänger eine bestimmte Geldsumme als Barauszahlung zur Verfügung zu stellen.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

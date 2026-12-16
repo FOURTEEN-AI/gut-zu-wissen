@@ -1,0 +1,71 @@
+{
+  "title": "Unam Sanctam",
+  "revid": 271392356,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-10-16T21:28:00Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Christentum (14. Jahrhundert)",
+    "Kategorie:Politische Ideengeschichte (Mittelalter)",
+    "Kategorie:Päpstliche Bulle",
+    "Kategorie:Rechtsquelle (14. Jahrhundert)",
+    "Kategorie:Religion 1302",
+    "Kategorie:Römisch-katholische Kirche in Frankreich"
+  ],
+  "intro_wikitext": "'''Unam Sanctam''' ([[Latein|lateinisch]]: „Eine heilige [Kirche]“) ist eine [[Apostolische Konstitution|Konstitution]] von Papst [[Bonifatius VIII.]], die am 18. November 1302 erlassen wurde. Sie gilt als die berühmteste [[päpstliche Bulle]] des [[Mittelalter]]s. In ihr formuliert der Papst die Vormachtstellung des Papsttums gegenüber weltlichen Herrschern.",
+  "segments": [
+    {
+      "id": "271392356-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Unam Sanctam''' ([[Latein|lateinisch]]: „Eine heilige [Kirche]“) ist eine [[Apostolische Konstitution|Konstitution]] von Papst [[Bonifatius VIII.]], die am 18. November 1302 erlassen wurde.",
+      "plain": null
+    },
+    {
+      "id": "271392356-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie gilt als die berühmteste [[päpstliche Bulle]] des [[Mittelalter]]s.",
+      "plain": null
+    },
+    {
+      "id": "271392356-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "In ihr formuliert der Papst die Vormachtstellung des Papsttums gegenüber weltlichen Herrschern.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271392356,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271392356-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Unam Sanctam (lateinisch: „Eine heilige [Kirche]“) ist eine Konstitution von Papst Bonifatius VIII., die am 18. November 1302 erlassen wurde.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271392356-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271392356-0000"
+        ],
+        "plain": "Sie gilt als die berühmteste päpstliche Bulle des Mittelalters.",
+        "context_plain": [
+          "Unam Sanctam (lateinisch: „Eine heilige [Kirche]“) ist eine Konstitution von Papst Bonifatius VIII., die am 18. November 1302 erlassen wurde."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "271392356-0002",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Philipp IV. (Frankreich)",
+  "revid": 271837136,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-02T16:20:03Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Antijudaismus",
+    "Kategorie:Französische Geschichte (13. Jahrhundert)",
+    "Kategorie:Französische Geschichte (14. Jahrhundert)",
+    "Kategorie:Geboren 1268",
+    "Kategorie:Geschichte Frankreichs im Mittelalter",
+    "Kategorie:Gestorben 1314",
+    "Kategorie:Herrscher (13. Jahrhundert)",
+    "Kategorie:Herrscher (14. Jahrhundert)",
+    "Kategorie:Herrscher des Mittelalters",
+    "Kategorie:Kapetinger",
+    "Kategorie:König (Frankreich)",
+    "Kategorie:König (Navarra)",
+    "Kategorie:Mann"
+  ],
+  "intro_wikitext": "[[Datei:Bust of Philippe le Bel SaintDenis.jpg|mini|Grabbüste Philipps IV. des Schönen]]\n'''Philipp IV.''', genannt '''der Schöne''', ({{frS|Philippe IV le Bel}}, {{enS|Philip the Fair}}; * [[1268]] in [[Fontainebleau]]; † [[29. November]] [[1314]] ebenda) aus der Dynastie der [[Kapetinger]] war von 1285 bis 1314 [[Liste der Herrscher Frankreichs|König von Frankreich]] und durch seine Heirat mit [[Johanna I. (Navarra)|Johanna I.]] zugleich [[Königreich Navarra|König von Navarra]] als Philipp I.\n\nEr etablierte [[Frankreich]] als Großmacht in Europa und errichtete mit einer kompromisslosen Autorität ein modernes frühabsolutistisches Staatswesen, welches der mittelalterlichen französischen Monarchie eine bis dahin nie gekannte Machtentfaltung ermöglichte. Besondere Bedeutung besitzt seine Regentschaft wegen der [[Avignonesisches Papsttum|Übersiedlung des Papstes nach Avignon]] und der Zerschlagung des [[Templerorden]]s. Sein Beiname ist zeitgenössisch und bezieht sich auf sein Aussehen, welches dem Ritterideal seiner Zeit entsprochen haben soll.",
+  "segments": [
+    {
+      "id": "271837136-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Philipp IV.''', genannt '''der Schöne''', ({{frS|Philippe IV le Bel}}, {{enS|Philip the Fair}}; * [[1268]] in [[Fontainebleau]]; † [[29. November]] [[1314]] ebenda) aus der Dynastie der [[Kapetinger]] war von 1285 bis 1314 [[Liste der Herrscher Frankreichs|König von Frankreich]] und durch seine Heirat mit [[Johanna I. (Navarra)|Johanna I.]] zugleich [[Königreich Navarra|König von Navarra]] als Philipp I.",
+      "plain": null
+    },
+    {
+      "id": "271837136-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er etablierte [[Frankreich]] als Großmacht in Europa und errichtete mit einer kompromisslosen Autorität ein modernes frühabsolutistisches Staatswesen, welches der mittelalterlichen französischen Monarchie eine bis dahin nie gekannte Machtentfaltung ermöglichte.",
+      "plain": null
+    },
+    {
+      "id": "271837136-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Besondere Bedeutung besitzt seine Regentschaft wegen der [[Avignonesisches Papsttum|Übersiedlung des Papstes nach Avignon]] und der Zerschlagung des [[Templerorden]]s.",
+      "plain": null
+    },
+    {
+      "id": "271837136-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sein Beiname ist zeitgenössisch und bezieht sich auf sein Aussehen, welches dem Ritterideal seiner Zeit entsprochen haben soll.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271837136,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271837136-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Philipp IV., genannt der Schöne, (französisch Philippe IV le Bel, englisch Philip the Fair; * 1268 in Fontainebleau; † 29. November 1314 ebenda) aus der Dynastie der Kapetinger war von 1285 bis 1314 König von Frankreich und durch seine Heirat mit Johanna I. zugleich König von Navarra als Philipp I.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271837136-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271837136-0000"
+        ],
+        "plain": "Er etablierte Frankreich als Großmacht in Europa und errichtete mit einer kompromisslosen Autorität ein modernes frühabsolutistisches Staatswesen, welches der mittelalterlichen französischen Monarchie eine bis dahin nie gekannte Machtentfaltung ermöglichte.",
+        "context_plain": [
+          "Philipp IV., genannt der Schöne, (französisch Philippe IV le Bel, englisch Philip the Fair; * 1268 in Fontainebleau; † 29. November 1314 ebenda) aus der Dynastie der Kapetinger war von 1285 bis 1314 König von Frankreich und durch seine Heirat mit Johanna I. zugleich König von Navarra als Philipp I."
+        ]
+      },
+      {
+        "segment_id": "271837136-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Besondere Bedeutung besitzt seine Regentschaft wegen der Übersiedlung des Papstes nach Avignon und der Zerschlagung des Templerordens.",
+        "context_plain": []
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "271837136-0003",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

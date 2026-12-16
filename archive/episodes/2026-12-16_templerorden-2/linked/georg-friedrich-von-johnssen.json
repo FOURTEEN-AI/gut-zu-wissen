@@ -1,0 +1,59 @@
+{
+  "title": "Georg Friedrich von Johnssen",
+  "revid": 268545309,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-07-06T01:03:36Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Deutscher",
+    "Kategorie:Freimaurer (18. Jahrhundert)",
+    "Kategorie:Freimaurer (Deutschland)",
+    "Kategorie:Geboren im 18. Jahrhundert",
+    "Kategorie:Gestorben 1775",
+    "Kategorie:Mann"
+  ],
+  "intro_wikitext": "'''Georg Friedrich von Johnssen''' (auch '''Johnson''' oder '''von Johnson-Fünen''') (* um 1726?; † [[13. Mai]] [[1775]] auf der [[Wartburg]] bei [[Eisenach]]) war ein Abenteurer und erster großer [[Freimaurerei|freimaurerischer]] [[Hochstapler]], der unter anderem in [[Jena]] agierend einen politischen Konflikt mit [[Preußen]] heraufbeschwor und [[Jesuiten|antijesuitische]] Vorurteile schürte.\n\nEr hieß in Wirklichkeit angeblich '''Johann Samuel Leuchte''' bzw. '''Leucht''' oder '''Leicht'''  und war auch unter dem betrügerischen Namen und Titel eines ''Baron von Johnson'' bekannt.",
+  "segments": [
+    {
+      "id": "268545309-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Georg Friedrich von Johnssen''' (auch '''Johnson''' oder '''von Johnson-Fünen''') (* um 1726?; † [[13. Mai]] [[1775]] auf der [[Wartburg]] bei [[Eisenach]]) war ein Abenteurer und erster großer [[Freimaurerei|freimaurerischer]] [[Hochstapler]], der unter anderem in [[Jena]] agierend einen politischen Konflikt mit [[Preußen]] heraufbeschwor und [[Jesuiten|antijesuitische]] Vorurteile schürte.",
+      "plain": null
+    },
+    {
+      "id": "268545309-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er hieß in Wirklichkeit angeblich '''Johann Samuel Leuchte''' bzw. '''Leucht''' oder '''Leicht'''  und war auch unter dem betrügerischen Namen und Titel eines ''Baron von Johnson'' bekannt.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 268545309,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "268545309-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Georg Friedrich von Johnssen (auch Johnson oder von Johnson-Fünen) (* um 1726?; † 13. Mai 1775 auf der Wartburg bei Eisenach) war ein Abenteurer und erster großer freimaurerischer Hochstapler, der unter anderem in Jena agierend einen politischen Konflikt mit Preußen heraufbeschwor und antijesuitische Vorurteile schürte.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268545309-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "268545309-0000"
+        ],
+        "plain": "Er hieß in Wirklichkeit angeblich Johann Samuel Leuchte bzw. Leucht oder Leicht und war auch unter dem betrügerischen Namen und Titel eines Baron von Johnson bekannt.",
+        "context_plain": [
+          "Georg Friedrich von Johnssen (auch Johnson oder von Johnson-Fünen) (* um 1726?; † 13. Mai 1775 auf der Wartburg bei Eisenach) war ein Abenteurer und erster großer freimaurerischer Hochstapler, der unter anderem in Jena agierend einen politischen Konflikt mit Preußen heraufbeschwor und antijesuitische Vorurteile schürte."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

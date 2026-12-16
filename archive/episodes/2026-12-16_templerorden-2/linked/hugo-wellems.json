@@ -1,0 +1,47 @@
+{
+  "title": "Hugo Wellems",
+  "revid": 260520265,
+  "revision_status": "sighted",
+  "revision_timestamp": "2025-10-12T07:51:49Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:DP-Mitglied",
+    "Kategorie:Deutscher",
+    "Kategorie:Geboren 1912",
+    "Kategorie:Gestorben 1995",
+    "Kategorie:Journalist (Deutschland)",
+    "Kategorie:Mann",
+    "Kategorie:Mitglied der Reichsschrifttumskammer",
+    "Kategorie:NSDAP-Mitglied",
+    "Kategorie:Person (Legion Condor)",
+    "Kategorie:Person (Ostpreußen)",
+    "Kategorie:Publizist",
+    "Kategorie:Träger des Kulturpreises der Landsmannschaft Ostpreußen",
+    "Kategorie:Träger des Preußenschildes"
+  ],
+  "intro_wikitext": "'''Hugo Wellems''' (* [[4. August]] [[1912]] in [[Bonn]];<ref name=\"Klee651\"/> † [[23. März]] [[1995]] in [[Köln]]) war ein [[Publizist]], [[Journalist]], [[Buchautor]] und [[Nationalsozialismus|nationalsozialistischer]] Funktionär.",
+  "segments": [
+    {
+      "id": "260520265-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Hugo Wellems''' (* [[4. August]] [[1912]] in [[Bonn]];<ref name=\"Klee651\"/> † [[23. März]] [[1995]] in [[Köln]]) war ein [[Publizist]], [[Journalist]], [[Buchautor]] und [[Nationalsozialismus|nationalsozialistischer]] Funktionär.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 260520265,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "260520265-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Hugo Wellems (* 4. August 1912 in Bonn; † 23. März 1995 in Köln) war ein Publizist, Journalist, Buchautor und nationalsozialistischer Funktionär.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

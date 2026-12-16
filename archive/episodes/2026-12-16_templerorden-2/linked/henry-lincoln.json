@@ -1,0 +1,47 @@
+{
+  "title": "Henry Lincoln",
+  "revid": 223710964,
+  "revision_status": "sighted",
+  "revision_timestamp": "2022-06-15T05:59:47Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Autor",
+    "Kategorie:Brite",
+    "Kategorie:Drehbuchautor",
+    "Kategorie:Filmschauspieler",
+    "Kategorie:Geboren 1930",
+    "Kategorie:Gestorben 2022",
+    "Kategorie:Literatur (20. Jahrhundert)",
+    "Kategorie:Literatur (Englisch)",
+    "Kategorie:Literatur (Vereinigtes Königreich)",
+    "Kategorie:Mann",
+    "Kategorie:Pseudonym",
+    "Kategorie:Sachliteratur (Esoterik)",
+    "Kategorie:Vertreter einer Verschwörungstheorie"
+  ],
+  "intro_wikitext": "'''Henry Lincoln''' (eigentlich: ''Henry Soskin''; * [[12. Februar]] [[1930]] in [[London]]; † [[24. Februar]] [[2022]])<ref>[https://www.bafta.org/heritage/in-memory-of/henry-lincoln ''Henry Lincoln.''] Biografischer Eintrag in der Datenbank der [[British Academy of Film and Television Arts]], abgerufen am 20. März 2022 (englisch).</ref> war ein [[Vereinigtes Königreich|britischer]] [[Autor]] und [[Schauspieler]].",
+  "segments": [
+    {
+      "id": "223710964-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Henry Lincoln''' (eigentlich: ''Henry Soskin''; * [[12. Februar]] [[1930]] in [[London]]; † [[24. Februar]] [[2022]])<ref>[https://www.bafta.org/heritage/in-memory-of/henry-lincoln ''Henry Lincoln.''] Biografischer Eintrag in der Datenbank der [[British Academy of Film and Television Arts]], abgerufen am 20. März 2022 (englisch).</ref> war ein [[Vereinigtes Königreich|britischer]] [[Autor]] und [[Schauspieler]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 223710964,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "223710964-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Henry Lincoln (eigentlich: Henry Soskin; * 12. Februar 1930 in London; † 24. Februar 2022) war ein britischer Autor und Schauspieler.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Gottesgnadentum",
+  "revid": 268820408,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-07-16T07:51:47Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Christentum und Politik",
+    "Kategorie:Christentumsgeschichte",
+    "Kategorie:Monarchie",
+    "Kategorie:Politische Ideengeschichte (Mittelalter)",
+    "Kategorie:Staatstheorie und -praxis des Barock"
+  ],
+  "intro_wikitext": "{{Weiterleitungshinweis|Dei Gratia|Weitere Bedeutungen von „Dei Gratia“ finden sich unter [[Dei Gratia (Begriffsklärung)]].}}\n\nDas '''Gottesgnadentum''' ist eine im [[spätantike]]n und [[mittelalter]]lichen [[Europa]] entwickelte [[Legitimation (Politikwissenschaft)|Legitimation]] der [[Monarchie]], die sich allein auf den vorgeblichen Willen oder die [[Gnade (Theologie)|Gnade]] [[Gott]]es stützt, nicht auf die Zustimmung menschlicher Einrichtungen oder Institutionen oder gar auf die des [[Volk]]es. Der Begriff, der sich in dem [[latein]]ischen Titelzusatz ''Dei gratia'' („von Gottes Gnaden“) widerspiegelt, steht insbesondere für das [[Absolutismus|absolutistische]] [[König]]tum des bis an die Schwelle des 19. Jahrhunderts bestehenden [[Ancien Régime]].",
+  "segments": [
+    {
+      "id": "268820408-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Das '''Gottesgnadentum''' ist eine im [[spätantike]]n und [[mittelalter]]lichen [[Europa]] entwickelte [[Legitimation (Politikwissenschaft)|Legitimation]] der [[Monarchie]], die sich allein auf den vorgeblichen Willen oder die [[Gnade (Theologie)|Gnade]] [[Gott]]es stützt, nicht auf die Zustimmung menschlicher Einrichtungen oder Institutionen oder gar auf die des [[Volk]]es.",
+      "plain": null
+    },
+    {
+      "id": "268820408-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der Begriff, der sich in dem [[latein]]ischen Titelzusatz ''Dei gratia'' („von Gottes Gnaden“) widerspiegelt, steht insbesondere für das [[Absolutismus|absolutistische]] [[König]]tum des bis an die Schwelle des 19. Jahrhunderts bestehenden [[Ancien Régime]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 268820408,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "268820408-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Das Gottesgnadentum ist eine im spätantiken und mittelalterlichen Europa entwickelte Legitimation der Monarchie, die sich allein auf den vorgeblichen Willen oder die Gnade Gottes stützt, nicht auf die Zustimmung menschlicher Einrichtungen oder Institutionen oder gar auf die des Volkes.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268820408-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "268820408-0000"
+        ],
+        "plain": "Der Begriff, der sich in dem lateinischen Titelzusatz Dei gratia („von Gottes Gnaden“) widerspiegelt, steht insbesondere für das absolutistische Königtum des bis an die Schwelle des 19. Jahrhunderts bestehenden Ancien Régime.",
+        "context_plain": [
+          "Das Gottesgnadentum ist eine im spätantiken und mittelalterlichen Europa entwickelte Legitimation der Monarchie, die sich allein auf den vorgeblichen Willen oder die Gnade Gottes stützt, nicht auf die Zustimmung menschlicher Einrichtungen oder Institutionen oder gar auf die des Volkes."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

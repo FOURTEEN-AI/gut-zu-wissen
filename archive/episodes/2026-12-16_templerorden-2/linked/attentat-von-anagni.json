@@ -1,0 +1,38 @@
+{
+  "title": "Attentat von Anagni",
+  "revid": 271815085,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-01T20:08:22Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:1303",
+    "Kategorie:Anagni",
+    "Kategorie:Caetani (Adelsgeschlecht)",
+    "Kategorie:Geschichte des Papsttums"
+  ],
+  "intro_wikitext": "[[Datei:Sala dello schiaffo.JPG|thumb|right|250px|Sala dello schiaffo, der Raum, in dem Sciarra Colonna Papst Bonifatius geschlagen haben soll]]\n[[Datei:ArrestoBonifac8.jpg|thumb|right|250px|Papst Bonifatius VIII. wird gefangen genommen. (Darstellung aus der ''Nuova Cronica'' des [[Giovanni Villani]], 14. Jahrhundert)]]\n\nDas '''Attentat von Anagni''' am 7. September 1303 war der Endpunkt einer langen Auseinandersetzung zwischen Papst [[Bonifatius VIII.]] und dem [[Liste der Staatsoberhäupter Frankreichs|französischen König]] [[Philipp IV. (Frankreich)|Philipp&nbsp;IV.]]",
+  "segments": [
+    {
+      "id": "271815085-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Das '''Attentat von Anagni''' am 7. September 1303 war der Endpunkt einer langen Auseinandersetzung zwischen Papst [[Bonifatius VIII.]] und dem [[Liste der Staatsoberhäupter Frankreichs|französischen König]] [[Philipp IV. (Frankreich)|Philipp&nbsp;IV.]]",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271815085,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271815085-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Das Attentat von Anagni am 7. September 1303 war der Endpunkt einer langen Auseinandersetzung zwischen Papst Bonifatius VIII. und dem französischen König Philipp IV.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

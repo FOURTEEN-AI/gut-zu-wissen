@@ -1,0 +1,75 @@
+{
+  "title": "Basilika (Bautyp)",
+  "revid": 271183327,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-10-09T13:29:49Z",
+  "fetched_at": "2026-12-16T20:10:46Z",
+  "categories": [
+    "Kategorie:Alte Kirche",
+    "Kategorie:Basilika (Bautyp)",
+    "Kategorie:Bautypus",
+    "Kategorie:Kirchenbautyp",
+    "Kategorie:Römische Architektur",
+    "Kategorie:Römische Gesellschaft",
+    "Kategorie:Wikipedia:Lesenswert"
+  ],
+  "intro_wikitext": "{{Dieser Artikel|erläutert eine Bauform von Kirchengebäuden; der Ehrentitel für besonders bedeutsame Kirchen wird unter [[Basilika (Titel)]] erläutert.}}\n[[Datei:Rome, Forum Romanum, Basilica of Maxentius.jpg|mini|Ruinen der antiken [[Maxentiusbasilika]] (Rom, 4.&nbsp;Jh.)]]\n[[Datei:Pisa Grado 01.jpg|mini|[[Basilika San Piero a Grado]] (Pisa, 10.&nbsp;Jh.)]]\n'''Basilika''' (von {{grcS|βασιλικὴ στοά|basiliké stoá|de=Königshalle|la=basilica domus}}) war ursprünglich der Name großer, für Gerichtssitzungen und Handelsgeschäfte (z.&nbsp;B. als [[Markthalle]]) bestimmter Prachtgebäude.\n\nIm Zuge der [[Christianisierung]] und der [[Alte Kirche|Etablierung des Christentums]] übertrug sich der Begriff schon bald auf die nach dem Vorbild der antiken Basiliken gestalteten [[Kirche (Bauwerk)|Kirchengebäude]] insbesondere aus [[Romanik|romanischer]] Zeit. In der [[Kunstgeschichte|kunst-]] und [[Architekturgeschichte|bauhistorischen]] [[Terminologie]] wird der Begriff Basilika nur für langgestreckte Bauten mit hohem Mittelschiff und niedrigen Seitenschiffen angewendet, entsprechend der [[Frühchristliche Baukunst|frühchristlichen]] Bauform.",
+  "segments": [
+    {
+      "id": "271183327-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Basilika''' (von {{grcS|βασιλικὴ στοά|basiliké stoá|de=Königshalle|la=basilica domus}}) war ursprünglich der Name großer, für Gerichtssitzungen und Handelsgeschäfte (z.&nbsp;B. als [[Markthalle]]) bestimmter Prachtgebäude.",
+      "plain": null
+    },
+    {
+      "id": "271183327-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im Zuge der [[Christianisierung]] und der [[Alte Kirche|Etablierung des Christentums]] übertrug sich der Begriff schon bald auf die nach dem Vorbild der antiken Basiliken gestalteten [[Kirche (Bauwerk)|Kirchengebäude]] insbesondere aus [[Romanik|romanischer]] Zeit.",
+      "plain": null
+    },
+    {
+      "id": "271183327-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "In der [[Kunstgeschichte|kunst-]] und [[Architekturgeschichte|bauhistorischen]] [[Terminologie]] wird der Begriff Basilika nur für langgestreckte Bauten mit hohem Mittelschiff und niedrigen Seitenschiffen angewendet, entsprechend der [[Frühchristliche Baukunst|frühchristlichen]] Bauform.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271183327,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271183327-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Basilika (von altgriechisch βασιλικὴ στοά basiliké stoá, deutsch ‚Königshalle‘, lateinisch basilica domus) war ursprünglich der Name großer, für Gerichtssitzungen und Handelsgeschäfte (z. B. als Markthalle) bestimmter Prachtgebäude.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271183327-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271183327-0000"
+        ],
+        "plain": "Im Zuge der Christianisierung und der Etablierung des Christentums übertrug sich der Begriff schon bald auf die nach dem Vorbild der antiken Basiliken gestalteten Kirchengebäude insbesondere aus romanischer Zeit.",
+        "context_plain": [
+          "Basilika (von altgriechisch βασιλικὴ στοά basiliké stoá, deutsch ‚Königshalle‘, lateinisch basilica domus) war ursprünglich der Name großer, für Gerichtssitzungen und Handelsgeschäfte (z. B. als Markthalle) bestimmter Prachtgebäude."
+        ]
+      },
+      {
+        "segment_id": "271183327-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "In der kunst- und bauhistorischen Terminologie wird der Begriff Basilika nur für langgestreckte Bauten mit hohem Mittelschiff und niedrigen Seitenschiffen angewendet, entsprechend der frühchristlichen Bauform.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}
