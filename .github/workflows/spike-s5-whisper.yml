@@ -49,3 +49,4 @@ jobs:
         with:
           name: s5-${{ inputs.model }}-${{ steps.cache.outputs.cache-hit == 'true' && 'warm' || 'cold' }}
           path: result.json
+          retention-days: 7
