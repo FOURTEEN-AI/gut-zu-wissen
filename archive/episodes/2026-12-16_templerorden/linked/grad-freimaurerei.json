@@ -1,0 +1,92 @@
+{
+  "title": "Grad (Freimaurerei)",
+  "revid": 272086265,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-11T23:00:41Z",
+  "fetched_at": "2026-12-16T19:46:38Z",
+  "categories": [
+    "Kategorie:Freimaurerisches Brauchtum und Ritual"
+  ],
+  "intro_wikitext": "[[Datei:Freemason-costume.jpg|miniatur|Insignien der Freimaurer: Schurz, Beamtenabzeichen „Altstuhlmeister“ und Bijou]]\nDie gesamte Lehre der [[Freimaurerei]] gliedert sich [[großloge]]nübergreifend in drei '''Grade''' (''blaue Johannisfreimaurerei''). In ihrer Symbolsprache sprechen die Freimaurer vom Bau des Tempels der Humanität und in allen Graden im Anschluss an die Arbeitssymbolik der Freimaurerei vom „Bearbeiten“ der entsprechenden Rituale der jeweiligen Grade. \n\nDarauf aufbauend werden von einer Minderheit der Freimaurer verschiedene so genannte Seiten- oder Hochgradsysteme bearbeitet. Da die dabei rituell verwendeten Kleidungsbestandteile und die farbliche Gestaltung der Versammlungsorte jeweils eine andere Arbeitsfarbe haben, werden sie auch als ''weiße, grüne, schwarze'' und ''[[#Hochgrade|rote Grade]]'' bezeichnet. Allen Hochgradsystemen gemeinsame Voraussetzung für die Aufnahme ist der Meistergrad in der Johannisfreimaurerei.",
+  "segments": [
+    {
+      "id": "272086265-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die gesamte Lehre der [[Freimaurerei]] gliedert sich [[großloge]]nübergreifend in drei '''Grade''' (''blaue Johannisfreimaurerei'').",
+      "plain": null
+    },
+    {
+      "id": "272086265-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "In ihrer Symbolsprache sprechen die Freimaurer vom Bau des Tempels der Humanität und in allen Graden im Anschluss an die Arbeitssymbolik der Freimaurerei vom „Bearbeiten“ der entsprechenden Rituale der jeweiligen Grade.",
+      "plain": null
+    },
+    {
+      "id": "272086265-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Darauf aufbauend werden von einer Minderheit der Freimaurer verschiedene so genannte Seiten- oder Hochgradsysteme bearbeitet.",
+      "plain": null
+    },
+    {
+      "id": "272086265-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Da die dabei rituell verwendeten Kleidungsbestandteile und die farbliche Gestaltung der Versammlungsorte jeweils eine andere Arbeitsfarbe haben, werden sie auch als ''weiße, grüne, schwarze'' und ''[[#Hochgrade|rote Grade]]'' bezeichnet.",
+      "plain": null
+    },
+    {
+      "id": "272086265-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Allen Hochgradsystemen gemeinsame Voraussetzung für die Aufnahme ist der Meistergrad in der Johannisfreimaurerei.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272086265,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272086265-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die gesamte Lehre der Freimaurerei gliedert sich großlogenübergreifend in drei Grade (blaue Johannisfreimaurerei).",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272086265-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "In ihrer Symbolsprache sprechen die Freimaurer vom Bau des Tempels der Humanität und in allen Graden im Anschluss an die Arbeitssymbolik der Freimaurerei vom „Bearbeiten“ der entsprechenden Rituale der jeweiligen Grade.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272086265-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272086265-0002"
+        ],
+        "plain": "Da die dabei rituell verwendeten Kleidungsbestandteile und die farbliche Gestaltung der Versammlungsorte jeweils eine andere Arbeitsfarbe haben, werden sie auch als weiße, grüne, schwarze und rote Grade bezeichnet.",
+        "context_plain": [
+          "Darauf aufbauend werden von einer Minderheit der Freimaurer verschiedene so genannte Seiten- oder Hochgradsysteme bearbeitet."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "272086265-0002",
+        "reason": "context_invalid"
+      },
+      {
+        "segment_id": "272086265-0004",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

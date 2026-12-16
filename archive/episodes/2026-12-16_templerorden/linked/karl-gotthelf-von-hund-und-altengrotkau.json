@@ -1,0 +1,61 @@
+{
+  "title": "Karl Gotthelf von Hund und Altengrotkau",
+  "revid": 261794156,
+  "revision_status": "sighted",
+  "revision_timestamp": "2025-11-23T11:55:33Z",
+  "fetched_at": "2026-12-16T19:46:38Z",
+  "categories": [
+    "Kategorie:Deutscher",
+    "Kategorie:Freiherr",
+    "Kategorie:Freimaurer (18. Jahrhundert)",
+    "Kategorie:Freimaurer (Deutschland)",
+    "Kategorie:Geboren 1722",
+    "Kategorie:Gestorben 1776",
+    "Kategorie:Mann",
+    "Kategorie:Wikipedia:Seite mit ref-Parameter details"
+  ],
+  "intro_wikitext": "[[Datei:Karl Gotthelf von Hund und Altengrotkau.jpg|mini|Karl Gotthelf von Hund und Altengrotkau]]\n'''Karl Gotthelf, Reichsfreiherr von Hund und Altengrotkau''' (* [[11. September]] [[1722]] in [[Unwürde]], [[Oberlausitz]]; † [[8. November]] [[1776]] in [[Meiningen]], [[Herzogtum Sachsen-Meiningen]]) stammte aus altem [[Schlesien|schlesischen]] Adel und besaß bedeutende Güter in der Lausitz. Besondere Bedeutung erlangte er als Gründer und Oberhaupt der [[Strikte Observanz|Strikten Observanz]], der größten und bedeutendsten freimaurerischen [[Grad (Freimaurerei)|Hochgrad-Organisation]] auf dem europäischen Kontinent im 18.&nbsp;Jahrhundert.<ref name=\"Schüttler\" details=\"S. 144\">{{Literatur |Autor=Hermann Schüttler |Titel=Zum Verhältnis von Ideologie, Organisation und Auswanderungsplänen im System der Strikten Observanz |Herausgeber= [[Monika Neugebauer-Wölk]], Richard Saage |Sammelwerk=Die Politisierung des Utopischen im 18. Jahrhundert. Vom utopischen Systementwurf zum Zeitalter der Revolution |Reihe=Hallesche Beiträge zur Europäischen Aufklärung |Band=4 |Verlag=Niemeyer |Ort=Tübingen |Datum=1996 |ISBN=3-484-81004-1 |Seiten=143–168}}</ref>",
+  "segments": [
+    {
+      "id": "261794156-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Karl Gotthelf, Reichsfreiherr von Hund und Altengrotkau''' (* [[11. September]] [[1722]] in [[Unwürde]], [[Oberlausitz]]; † [[8. November]] [[1776]] in [[Meiningen]], [[Herzogtum Sachsen-Meiningen]]) stammte aus altem [[Schlesien|schlesischen]] Adel und besaß bedeutende Güter in der Lausitz.",
+      "plain": null
+    },
+    {
+      "id": "261794156-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Besondere Bedeutung erlangte er als Gründer und Oberhaupt der [[Strikte Observanz|Strikten Observanz]], der größten und bedeutendsten freimaurerischen [[Grad (Freimaurerei)|Hochgrad-Organisation]] auf dem europäischen Kontinent im 18.&nbsp;Jahrhundert.<ref name=\"Schüttler\" details=\"S. 144\">{{Literatur |Autor=Hermann Schüttler |Titel=Zum Verhältnis von Ideologie, Organisation und Auswanderungsplänen im System der Strikten Observanz |Herausgeber= [[Monika Neugebauer-Wölk]], Richard Saage |Sammelwerk=Die Politisierung des Utopischen im 18. Jahrhundert. Vom utopischen Systementwurf zum Zeitalter der Revolution |Reihe=Hallesche Beiträge zur Europäischen Aufklärung |Band=4 |Verlag=Niemeyer |Ort=Tübingen |Datum=1996 |ISBN=3-484-81004-1 |Seiten=143–168}}</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 261794156,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "261794156-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Karl Gotthelf, Reichsfreiherr von Hund und Altengrotkau (* 11. September 1722 in Unwürde, Oberlausitz; † 8. November 1776 in Meiningen, Herzogtum Sachsen-Meiningen) stammte aus altem schlesischen Adel und besaß bedeutende Güter in der Lausitz.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "261794156-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "261794156-0000"
+        ],
+        "plain": "Besondere Bedeutung erlangte er als Gründer und Oberhaupt der Strikten Observanz, der größten und bedeutendsten freimaurerischen Hochgrad-Organisation auf dem europäischen Kontinent im 18. Jahrhundert.",
+        "context_plain": [
+          "Karl Gotthelf, Reichsfreiherr von Hund und Altengrotkau (* 11. September 1722 in Unwürde, Oberlausitz; † 8. November 1776 in Meiningen, Herzogtum Sachsen-Meiningen) stammte aus altem schlesischen Adel und besaß bedeutende Güter in der Lausitz."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

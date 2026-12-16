@@ -1,0 +1,121 @@
+{
+  "title": "Avignonesisches Papsttum",
+  "revid": 271938751,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-06T17:26:28Z",
+  "fetched_at": "2026-12-16T19:46:38Z",
+  "categories": [
+    "Kategorie:Abendländisches Schisma",
+    "Kategorie:Christentumsgeschichte (Avignon)",
+    "Kategorie:Exil",
+    "Kategorie:Geschichte des Papsttums"
+  ],
+  "intro_wikitext": "[[Datei:Fazio degli Uberti, II Dittamondo, avec le commentaire d' Andrea Morena da Lodi. Ms. Ital. 81. Fol. 18r.jpg|mini|Mittelalterliche Darstellung von Rom als Witwe in Schwarz, die den Verlust des Papsttums betrauert (MS Ital. 81, folio 18, [[Bibliothèque nationale de France]])]]\nAls '''avignonesisches Papsttum''' (auch „[[Papst]]tum in Avignon“, „avignonesisches Exil“ oder „babylonische Gefangenschaft der Kirche“ genannt) wird der Zeitraum zwischen den Jahren 1309 und 1376<ref>Gerhard Hellwig, Gerhard Linne: ''Daten der Weltgeschichte.'' Bertelsmann, Gütersloh/Berlin/München/Wien 1975, ISBN 3-570-01604-8, {{OCLC|1677239}}, S. 175.</ref> oder 1377<ref>Imanuel Geiss: ''Geschichte griffbereit.'' Band 4: Begriffe. Rowohlt Verlag, Reinbek bei Hamburg 1983, ISBN 3-499-16238-5, {{OCLC|612857806}}, S. 243.</ref> bezeichnet, in dem sieben [[Papst|Päpste]] ihren Sitz in der südfranzösischen Stadt [[Avignon]] hatten. Papst [[Gregor XI.]] ließ sich schließlich von [[Katharina von Siena]] zur Rückkehr nach [[Rom]] bewegen. Er starb allerdings kurz darauf, sodass erst der Nachfolger, der Italiener [[Urban VI.]], wieder wirklich ein römischer Papst war. Die Epoche des [[spätmittelalter]]lichen Papsttums unter französischem Einfluss war damit aber noch nicht überwunden. Kurz nach der Rückkehr kam es im Jahr 1378 zu einer Doppelwahl, die das [[Abendländisches Schisma|Abendländische Schisma]] auslöste, welches bis zum Jahr 1417 andauerte. Auch in dieser Zeit residierte zeitweise ein Papst in Avignon.",
+  "segments": [
+    {
+      "id": "271938751-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Als '''avignonesisches Papsttum''' (auch „[[Papst]]tum in Avignon“, „avignonesisches Exil“ oder „babylonische Gefangenschaft der Kirche“ genannt) wird der Zeitraum zwischen den Jahren 1309 und 1376<ref>Gerhard Hellwig, Gerhard Linne: ''Daten der Weltgeschichte.'' Bertelsmann, Gütersloh/Berlin/München/Wien 1975, ISBN 3-570-01604-8, {{OCLC|1677239}}, S. 175.</ref> oder 1377<ref>Imanuel Geiss: ''Geschichte griffbereit.'' Band 4: Begriffe. Rowohlt Verlag, Reinbek bei Hamburg 1983, ISBN 3-499-16238-5, {{OCLC|612857806}}, S. 243.</ref> bezeichnet, in dem sieben [[Papst|Päpste]] ihren Sitz in der südfranzösischen Stadt [[Avignon]] hatten.",
+      "plain": null
+    },
+    {
+      "id": "271938751-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Papst [[Gregor XI.]] ließ sich schließlich von [[Katharina von Siena]] zur Rückkehr nach [[Rom]] bewegen.",
+      "plain": null
+    },
+    {
+      "id": "271938751-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er starb allerdings kurz darauf, sodass erst der Nachfolger, der Italiener [[Urban VI.]], wieder wirklich ein römischer Papst war.",
+      "plain": null
+    },
+    {
+      "id": "271938751-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Epoche des [[spätmittelalter]]lichen Papsttums unter französischem Einfluss war damit aber noch nicht überwunden.",
+      "plain": null
+    },
+    {
+      "id": "271938751-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Kurz nach der Rückkehr kam es im Jahr 1378 zu einer Doppelwahl, die das [[Abendländisches Schisma|Abendländische Schisma]] auslöste, welches bis zum Jahr 1417 andauerte.",
+      "plain": null
+    },
+    {
+      "id": "271938751-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Auch in dieser Zeit residierte zeitweise ein Papst in Avignon.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271938751,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271938751-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Als avignonesisches Papsttum (auch „Papsttum in Avignon“, „avignonesisches Exil“ oder „babylonische Gefangenschaft der Kirche“ genannt) wird der Zeitraum zwischen den Jahren 1309 und 1376 oder 1377 bezeichnet, in dem sieben Päpste ihren Sitz in der südfranzösischen Stadt Avignon hatten.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271938751-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Papst Gregor XI. ließ sich schließlich von Katharina von Siena zur Rückkehr nach Rom bewegen.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271938751-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271938751-0001"
+        ],
+        "plain": "Er starb allerdings kurz darauf, sodass erst der Nachfolger, der Italiener Urban VI., wieder wirklich ein römischer Papst war.",
+        "context_plain": [
+          "Papst Gregor XI. ließ sich schließlich von Katharina von Siena zur Rückkehr nach Rom bewegen."
+        ]
+      },
+      {
+        "segment_id": "271938751-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271938751-0001",
+          "271938751-0002",
+          "271938751-0003"
+        ],
+        "plain": "Kurz nach der Rückkehr kam es im Jahr 1378 zu einer Doppelwahl, die das Abendländische Schisma auslöste, welches bis zum Jahr 1417 andauerte.",
+        "context_plain": [
+          "Papst Gregor XI. ließ sich schließlich von Katharina von Siena zur Rückkehr nach Rom bewegen.",
+          "Er starb allerdings kurz darauf, sodass erst der Nachfolger, der Italiener Urban VI., wieder wirklich ein römischer Papst war.",
+          "Die Epoche des spätmittelalterlichen Papsttums unter französischem Einfluss war damit aber noch nicht überwunden."
+        ]
+      },
+      {
+        "segment_id": "271938751-0005",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271938751-0004"
+        ],
+        "plain": "Auch in dieser Zeit residierte zeitweise ein Papst in Avignon.",
+        "context_plain": [
+          "Kurz nach der Rückkehr kam es im Jahr 1378 zu einer Doppelwahl, die das Abendländische Schisma auslöste, welches bis zum Jahr 1417 andauerte."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

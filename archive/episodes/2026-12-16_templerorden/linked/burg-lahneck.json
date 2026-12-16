@@ -1,0 +1,120 @@
+{
+  "title": "Burg Lahneck",
+  "revid": 272345924,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-21T12:33:17Z",
+  "fetched_at": "2026-12-16T19:46:38Z",
+  "categories": [
+    "Kategorie:Aussichtspunkt in Rheinland-Pfalz",
+    "Kategorie:Bauwerk in Lahnstein",
+    "Kategorie:Burg am Mittelrhein",
+    "Kategorie:Burg im Rhein-Lahn-Kreis",
+    "Kategorie:Burg in Europa",
+    "Kategorie:Erbaut im 13. Jahrhundert",
+    "Kategorie:Geographie (Lahnstein)",
+    "Kategorie:Gotisches Bauwerk in Rheinland-Pfalz",
+    "Kategorie:Kulturdenkmal in Lahnstein",
+    "Kategorie:Kulturlandschaft Oberes Mittelrheintal",
+    "Kategorie:Kurmainz",
+    "Kategorie:Nach der Haager Konvention geschütztes Kulturgut in Rheinland-Pfalz",
+    "Kategorie:Ort im Rhein-Lahn-Kreis"
+  ],
+  "intro_wikitext": "{{Infobox Burg\n|Name = Burg Lahneck\n|Bild = Burg Lahneck 2010.jpg\n|Bildbeschreibung = Burg Lahneck vom Lahnstein aus\n|Alternativname = \n|Entstehungszeit = 1226\n|Typologie n. geo. Lage = Spornburg\n|Erhaltungszustand = erhalten\n|Ständische Stellung = Klerikale\n|Mauerwerksmerkmale = \n|Heutiger Ortsname = [[Lahnstein]]-[[Oberlahnstein]]\n|Breitengrad = 50/18/22.64/N\n|Längengrad = 07/36/44.87/E\n|Region-ISO = DE-RP\n|Poskarte = \n|Höhenordinate = 164\n|Höhe-Bezug = DE-NHN\n}}\n\nDie '''Burg Lahneck''' ist eine in der ersten Hälfte des 13. Jahrhunderts auf einem steil hervorspringenden {{Höhe|164|DE-NHN|link=1}} hohen Felsensporn über dem linken Lahnufer an der [[Lahn]]mündung erbaute [[Spornburg]]. Sie steht im Stadtteil [[Oberlahnstein]] der Stadt [[Lahnstein]] an [[Rhein]] und Lahn gegenüber [[Schloss Stolzenfels]]. Ihr Grundriss weist eine Symmetrie in Form eines länglichen Rechtecks auf, die typisch für die Burgen der späten [[Staufer]]zeit ist.",
+  "segments": [
+    {
+      "id": "272345924-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Heutiger Ortsname = [[Lahnstein]]-[[Oberlahnstein]]",
+      "plain": "Infobox Burg – Ort: Lahnstein-Oberlahnstein"
+    },
+    {
+      "id": "272345924-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Entstehungszeit = 1226",
+      "plain": "Infobox Burg – Entstehungszeit: 1226"
+    },
+    {
+      "id": "272345924-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Typologie n. geo. Lage = Spornburg",
+      "plain": "Infobox Burg – Burgentyp: Spornburg"
+    },
+    {
+      "id": "272345924-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Erhaltungszustand = erhalten",
+      "plain": "Infobox Burg – Erhaltungszustand: erhalten"
+    },
+    {
+      "id": "272345924-0004",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Ständische Stellung = Klerikale",
+      "plain": "Infobox Burg – Ständische Stellung: Klerikale"
+    },
+    {
+      "id": "272345924-0005",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Burg | Höhenordinate = 164 | Höhe-Bezug = DE-NHN",
+      "plain": "Infobox Burg – Höhenlage: 164 m ü. NHN"
+    },
+    {
+      "id": "272345924-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Burg Lahneck''' ist eine in der ersten Hälfte des 13. Jahrhunderts auf einem steil hervorspringenden {{Höhe|164|DE-NHN|link=1}} hohen Felsensporn über dem linken Lahnufer an der [[Lahn]]mündung erbaute [[Spornburg]].",
+      "plain": null
+    },
+    {
+      "id": "272345924-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie steht im Stadtteil [[Oberlahnstein]] der Stadt [[Lahnstein]] an [[Rhein]] und Lahn gegenüber [[Schloss Stolzenfels]].",
+      "plain": null
+    },
+    {
+      "id": "272345924-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "Ihr Grundriss weist eine Symmetrie in Form eines länglichen Rechtecks auf, die typisch für die Burgen der späten [[Staufer]]zeit ist.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272345924,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272345924-0006",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Burg Lahneck ist eine in der ersten Hälfte des 13. Jahrhunderts auf einem steil hervorspringenden 164 m ü. NHN hohen Felsensporn über dem linken Lahnufer an der Lahnmündung erbaute Spornburg.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272345924-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272345924-0006"
+        ],
+        "plain": "Sie steht im Stadtteil Oberlahnstein der Stadt Lahnstein an Rhein und Lahn gegenüber Schloss Stolzenfels.",
+        "context_plain": [
+          "Die Burg Lahneck ist eine in der ersten Hälfte des 13. Jahrhunderts auf einem steil hervorspringenden 164 m ü. NHN hohen Felsensporn über dem linken Lahnufer an der Lahnmündung erbaute Spornburg."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "272345924-0008",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

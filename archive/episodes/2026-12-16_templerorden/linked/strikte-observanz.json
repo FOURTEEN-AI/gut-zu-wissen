@@ -1,0 +1,100 @@
+{
+  "title": "Strikte Observanz",
+  "revid": 268953629,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-07-19T20:24:03Z",
+  "fetched_at": "2026-12-16T19:46:38Z",
+  "categories": [
+    "Kategorie:Freimaurerisches Brauchtum und Ritual",
+    "Kategorie:Geschichte der Freimaurerei"
+  ],
+  "intro_wikitext": "[[Datei:Karl Gotthelf von Hund und Altengrotkau.jpg|mini|Karl Gotthelf von Hund und Altengrotkau]]\n\nBei der '''Strikten Observanz''' handelt es sich um ein [[Freimaurerei|freimaurerisches]] [[Hochgradsystem]], das ab Mitte des 18. Jahrhunderts die meisten deutschen und eine Vielzahl europäischer [[Freimaurerloge]]n seinem Einfluss unterwarf. Im Gegensatz zum englischen Drei-Grad-Freimaurersystem der [[Johannisloge]]n bot die Strikte Observanz ein sehr hierarchisches Lehrsystem, das angeblich stark auf Elementen des [[Templerorden]]s basierte.\n\nDie Mitglieder der Strikten Observanz wähnten sich von sogenannten „Geheimen Oberen“ geführt und betrachteten sich als Nachfolger der Templer,<ref group=\"Anm.\">Nach der sogenannten ''Templerlegende'' der Freimaurerei flohen einige Ritter des Templerordens nach dessen Auflösung im Jahr 1314 nach Schottland. Dort wurden sie von der [[Steinmetzbruderschaft]] vor Verfolgung geschützt und gaben ihr geheimes Wissen an diese weiter.</ref> was einer historischen Überprüfung nicht standhält. Sie wird heute von keinem relevanten freimaurerischen System mehr behauptet. Das Vorhandensein freimaurerischer Templer bereits im Jahre 1743 wird als Erfindung des Reichsfreiherrn [[Karl Gotthelf von Hund und Altengrotkau]] angesehen, der selbst nachweisbar erst 1751 den ersten freimaurerischen Templerorden gründete.<ref>Ferdinand Runkel: ''Geschichte der Freimaurerei.'' Band I, Edition Lempertz, Königswinter 2006, S. 195 (Nachdruck der Ausgabe von 1932).</ref>",
+  "segments": [
+    {
+      "id": "268953629-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Bei der '''Strikten Observanz''' handelt es sich um ein [[Freimaurerei|freimaurerisches]] [[Hochgradsystem]], das ab Mitte des 18. Jahrhunderts die meisten deutschen und eine Vielzahl europäischer [[Freimaurerloge]]n seinem Einfluss unterwarf.",
+      "plain": null
+    },
+    {
+      "id": "268953629-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im Gegensatz zum englischen Drei-Grad-Freimaurersystem der [[Johannisloge]]n bot die Strikte Observanz ein sehr hierarchisches Lehrsystem, das angeblich stark auf Elementen des [[Templerorden]]s basierte.",
+      "plain": null
+    },
+    {
+      "id": "268953629-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Mitglieder der Strikten Observanz wähnten sich von sogenannten „Geheimen Oberen“ geführt und betrachteten sich als Nachfolger der Templer,<ref group=\"Anm.\">Nach der sogenannten ''Templerlegende'' der Freimaurerei flohen einige Ritter des Templerordens nach dessen Auflösung im Jahr 1314 nach Schottland. Dort wurden sie von der [[Steinmetzbruderschaft]] vor Verfolgung geschützt und gaben ihr geheimes Wissen an diese weiter.</ref> was einer historischen Überprüfung nicht standhält.",
+      "plain": null
+    },
+    {
+      "id": "268953629-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie wird heute von keinem relevanten freimaurerischen System mehr behauptet.",
+      "plain": null
+    },
+    {
+      "id": "268953629-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Das Vorhandensein freimaurerischer Templer bereits im Jahre 1743 wird als Erfindung des Reichsfreiherrn [[Karl Gotthelf von Hund und Altengrotkau]] angesehen, der selbst nachweisbar erst 1751 den ersten freimaurerischen Templerorden gründete.<ref>Ferdinand Runkel: ''Geschichte der Freimaurerei.'' Band I, Edition Lempertz, Königswinter 2006, S. 195 (Nachdruck der Ausgabe von 1932).</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 268953629,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "268953629-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Bei der Strikten Observanz handelt es sich um ein freimaurerisches Hochgradsystem, das ab Mitte des 18. Jahrhunderts die meisten deutschen und eine Vielzahl europäischer Freimaurerlogen seinem Einfluss unterwarf.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268953629-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Im Gegensatz zum englischen Drei-Grad-Freimaurersystem der Johannislogen bot die Strikte Observanz ein sehr hierarchisches Lehrsystem, das angeblich stark auf Elementen des Templerordens basierte.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268953629-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Mitglieder der Strikten Observanz wähnten sich von sogenannten „Geheimen Oberen“ geführt und betrachteten sich als Nachfolger der Templer, was einer historischen Überprüfung nicht standhält.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268953629-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "268953629-0002"
+        ],
+        "plain": "Sie wird heute von keinem relevanten freimaurerischen System mehr behauptet.",
+        "context_plain": [
+          "Die Mitglieder der Strikten Observanz wähnten sich von sogenannten „Geheimen Oberen“ geführt und betrachteten sich als Nachfolger der Templer, was einer historischen Überprüfung nicht standhält."
+        ]
+      },
+      {
+        "segment_id": "268953629-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Das Vorhandensein freimaurerischer Templer bereits im Jahre 1743 wird als Erfindung des Reichsfreiherrn Karl Gotthelf von Hund und Altengrotkau angesehen, der selbst nachweisbar erst 1751 den ersten freimaurerischen Templerorden gründete.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

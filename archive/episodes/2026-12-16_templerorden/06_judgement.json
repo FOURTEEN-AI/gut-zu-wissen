@@ -1,0 +1,1409 @@
+{
+  "judgements": [
+    {
+      "turn_index": 0,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 1.0,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen direkt aus den Fakt-Sätzen: Der Templerorden als geistlicher Ritterorden von 1118 bis 1312 (elfhundertachtzehn bis dreizehnhundertzwölf) und die Bezeichnungen Templer, Tempelritter, Tempelherren. \"Heute geht es um...\" ist eine Überleitung ohne neue Behauptung. Es gibt keine Fragen und keine zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 1,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.83
+      },
+      "jev_error": null,
+      "reason": "Felix stellt nur eine Nachfrage nach der Herkunft des Namens Tempelritter. Das ist eine Nachfrage ohne Behauptung. Die Prämisse, dass der Name eine Herkunft hat, ist trivial und nimmt keine bestimmte Einzelheit vorweg. Die Bezeichnung selbst wird im vorherigen Beitrag und im Fakt-Satz genannt, daher ist der Redebeitrag belegfrei zulässig."
+    },
+    {
+      "turn_index": 2,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den beiden Fakt-Sätzen: Der Name rührt vom Angebot König Balduins, einen Flügel der al-Aqsa-Moschee als Quartier zu nutzen (0009). Die Moschee lag auf dem Tempelberg in Jerusalem und diente ihm als Palast (0009). Der Orden nannte sich daraufhin Arme Ritter Christi und des Tempels von Salomon zu Jerusalem, woraus sich Tempelritter, Templer und Templerorden ableiten (0034). Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben. Der Gegenstand (Orden, Balduin) ist eindeutig und beantwortet Felix' Frage zum Namen."
+    },
+    {
+      "turn_index": 3,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.85
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Behauptung. „Interessant.“ ist eine Reaktion, und „Was war an diesem Orden denn das Besondere?“ ist eine offene Nachfrage ohne vorweggenommene Einzelheit, Wertung oder Tatsache. „Dieser Orden“ bezieht sich eindeutig auf den Orden aus dem vorherigen Redebeitrag. Fakt-IDs sind nicht nötig."
+    },
+    {
+      "turn_index": 4,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.98,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 5,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine offene Nachfrage zum Ordensleben, die an Lenas Aussage über den Templerorden anknüpft. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es dazu etwas zu erzählen gibt. Damit ist sie belegfrei, und Fakt-IDs sind nicht nötig."
+    },
+    {
+      "turn_index": 6,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "aussage_3": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 7,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht nur aus einer Reaktion („Erstaunlich!“) und einer Nachfrage nach der Größe des Ordens. Das ist eine Überleitungsfrage ohne vorweggenommene Einzelheit, Wertung oder Tatsachenbehauptung. Es gibt keine Behauptung, die belegt werden müsste, deshalb sind keine Fakt-IDs nötig."
+    },
+    {
+      "turn_index": 8,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Die Zahlen (etwa 15.000 Mitglieder, um die 9000 über ganz Europa verstreute Besitzungen) stimmen mit [0085] überein, und „Staat im Staat“ sowie „nahezu unantastbar für weltliche Herrscher“ stehen in [0057]. Gegenstand ist in beiden Fakten der Templerorden, der Artikelthema ist und auf den sich „der Orden“ im Gespräch eindeutig bezieht. Die Antwort passt zur Frage nach der Größe. Der Redebeitrag enthält keine zusätzlichen Angaben und keine Fragen mit unbelegter Prämisse. Dass „Dadurch“ im Fakt auf die Unterstellung unter den Papst verweist, wird nicht verändert oder neu verknüpft."
+    },
+    {
+      "turn_index": 9,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.94,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage, eine Bitte um Erklärung des von Lena eben Gesagten („Staat im Staat“). Er enthält keine neue Behauptung und keine Prämisse, die über das zuvor Gesagte hinausgeht. Der zitierte Fakt nennt dieselbe Formulierung, daher ist nichts Unbelegtes enthalten."
+    },
+    {
+      "turn_index": 10,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 11,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 12,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.93,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den beiden Fakt-Sätzen. Kreditbriefe als Vorläufer der Reiseschecks und fortschrittliche Buchführung stehen in 0084. Geldverleih gegen Zinsen, der verboten war und stillschweigend hingenommen wurde, steht in 0059. Das „er“ in 0059 meint das Thema des Artikels, den Templerorden, daher ist die Auflösung zu „der Orden“ erlaubt. Es kommt keine zusätzliche Angabe hinzu."
+    },
+    {
+      "turn_index": 13,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage („Wer nahm diese Dienste denn in Anspruch?“) und enthält keine Behauptung. Die Prämisse, dass der Orden Dienste anbot, wurde im vorherigen Redebeitrag genannt und deckt der Fakt-Satz über Kreditbriefe und Buchführung. Eine bestimmte Einzelheit oder Wertung wird nicht vorweggenommen, daher ist er belegfrei."
+    },
+    {
+      "turn_index": 14,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 15,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.39
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht nur aus Reaktionen: „Das überrascht mich“ ist ein Gefühl im Moment (Staunen), und „Wie schlug sich der Orden im Krieg?“ ist eine offene Nachfrage bzw. Überleitung. Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Tatsache vorweg, denn dass der Orden im Krieg war, ist nur eine allgemeine Voraussetzung, dass es etwas zu erzählen gibt. Es gibt keine Behauptung, die Fakt-Sätze bräuchte."
+    },
+    {
+      "turn_index": 16,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 17,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 18,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 19,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.94,
+        "vollstaendig": 0.69
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage („Und wie endete die Zeit der Templer im Heiligen Land?“) und damit belegfrei. Sie setzt nur voraus, dass es zum Ende der Templerzeit etwas zu erzählen gibt, und nimmt keine Einzelheit, Wertung oder Vermutung vorweg. Das Thema (Templer im Heiligen Land) ist im vorherigen Redebeitrag und im Fakt-Satz eindeutig genannt. Der Redebeitrag enthält keine Behauptung, die belegt werden müsste."
+    },
+    {
+      "turn_index": 20,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 21,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.96,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 22,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.82
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Die Ablehnung des Mitgliedsantrags König Philipps IV. (Philipp der Schöne) steht in 0095, die Verhaftungswelle als gut durchorganisiertes, polizeiliches Kommandounternehmen und das erste bekannte seiner Art in 0114. Der Gegenstand ist über das Artikelthema Templerorden und den Redebeitrag eindeutig; „gegen die Templer“ ist eine zulässige Auflösung des Bezugs. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 23,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage („Wie erfolgreich war diese Aktion?“). Sie bezieht sich eindeutig auf die zuvor genannte Verhaftungswelle gegen die Templer und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Der Redebeitrag enthält keine Behauptung, daher ist er belegfrei."
+    },
+    {
+      "turn_index": 24,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 25,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 26,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 27,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.75
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine offene Nachfrage (\"Wie stand der König eigentlich zu den Templern?\"). Sie greift den König aus Lenas Beitrag auf und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Die Prämisse, dass es einen König gab, der mit den Templern zu tun hatte, hat Lena bereits genannt. Die Frage ist daher belegfrei; der zitierte Fakt wird nicht behauptet."
+    },
+    {
+      "turn_index": 28,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 29,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine offene Nachfrage bzw. Überleitungsfrage („Und wer spielte sonst noch eine Rolle in diesem Prozess?“). Sie enthält keine Behauptung und keine konkrete Einzelheit, Wertung oder Vermutung als Prämisse; dass es einen Prozess gab, wurde im Gespräch und im Fakt-Satz bereits genannt. Damit ist sie belegfrei."
+    },
+    {
+      "turn_index": 30,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.93,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus dem Fakt-Satz. Das Bezugswort „er“ wird laut Kontext zu Philipp IV. aufgelöst, was erlaubt ist. Clemens V. stammte aus Frankreich und verlegte den Amtssitz nach Avignon. Philipp IV. drohte wegen angeblicher Kinder des Papstes mit einem Ketzerprozess gegen Bonifatius VIII., den Vorgänger und Mentor. Bonifatius VIII. war bis zu seinem Tod infolge des von Philipp IV. initiierten Attentats von Anagni (1303) Papst. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 31,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Felix stellt nur eine Nachfrage zu einem Begriff, den Lena im vorherigen Redebeitrag genannt hat (Attentat von Anagni). Die Frage ist eine Bitte um Erklärung und nimmt keine Einzelheit, Wertung oder Vermutung vorweg. Dass es ein Attentat von Anagni gab, steht außerdem im zitierten Fakt. Der Redebeitrag enthält damit keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 32,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Die ersten beiden Sätze folgen wörtlich aus Fakt 271815085-0000 (7. September 1303, Endpunkt der Auseinandersetzung zwischen Bonifatius VIII. und Philipp IV.). Der dritte Satz folgt aus 271392356-0002; \"In ihr\" wird sinnvoll als \"In Unam Sanctam\" aufgelöst, und der Artikel nennt Unam Sanctam als Thema. Der Papst ist durch den vorherigen Satz eindeutig Bonifatius VIII. Es gibt keine zusätzlichen Angaben und keine unbelegten Fragen."
+    },
+    {
+      "turn_index": 33,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.65
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion (\"Oh, das klingt nach einem handfesten Streit\") und eine allgemeine Nachfrage (\"Wie ging es dann weiter?\"). Beides ist belegfrei; die Frage nimmt keine bestimmte Einzelheit vorweg und enthält keine neue Behauptung."
+    },
+    {
+      "turn_index": 34,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 35,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.85
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Reaktion („Spannend!“) und einer Nachfrage nach dem Sitz des Papstes. Die Frage setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Eine Behauptung steckt nicht darin, daher sind keine Fakt-Sätze nötig."
+    },
+    {
+      "turn_index": 36,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 37,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion (\"Aha, Avignon also\", ein Wiederaufgreifen des eben Gesagten) und eine offene Nachfrage (\"Wie ging es danach weiter?\"). Beides ist belegfrei. Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, daher gibt es keine Behauptung und keine Prämisse, die Fakten bräuchte."
+    },
+    {
+      "turn_index": 38,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 39,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 40,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 41,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.79
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage nach dem weiteren Schicksal von Jacques de Molay. Sie enthält keine Behauptung und keine Prämisse, die erst die Antwort liefert, und nennt den Namen ausdrücklich. Der Name stammt aus dem zitierten Fakt zum Templerorden. Als Nachfrage ist sie belegfrei."
+    },
+    {
+      "turn_index": 42,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.92,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt die Hinrichtung nur mit dem Bezugswort „die Hinrichtung“, aber im Artikel „Templerorden“ und im Kontext (Widerruf, Verbrennung als „relapsus“) geht es um die Hinrichtung von Jacques de Molay, nach dem Felix gefragt hat. Der Redebeitrag löst den Bezug korrekt auf und gibt Ort (Westseite des Pont Neuf, Île de la Cité, Paris) wortgetreu wieder, ohne etwas hinzuzufügen."
+    },
+    {
+      "turn_index": 43,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.97,
+        "vollstaendig": 0.72
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine Nachfrage bzw. Überleitungsfrage („Gibt es an diesem Ort heute etwas zu sehen?“). Sie setzt nur voraus, dass es dort etwas zu sehen geben könnte, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. „Dieser Ort“ bezieht sich eindeutig auf die im vorherigen Beitrag genannte Hinrichtungsstätte am Pont Neuf. Der Beitrag enthält keine Behauptung, die belegt werden müsste, und ist daher belegfrei zulässig."
+    },
+    {
+      "turn_index": 44,
+      "accepted": false,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.56,
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt den Ort nur mit „An dieser Stelle“. Dass damit die Hinrichtungsstätte am Pont Neuf gemeint ist, steht allein im Kontext, und der gilt als nicht belegt. Lena übernimmt „An dieser Stelle“ und „dort“, ohne den Ort zu benennen, und Felix fragt nur nach „diesem Ort“. Weder der Redebeitrag noch der vorherige Beitrag nennt also einen eindeutigen Gegenstand. Dass die Gedenktafel und die Blumen zu diesem Ort gehören, ist deshalb nicht belegt."
+    },
+    {
+      "turn_index": 45,
+      "accepted": false,
+      "decided_by": "gate",
+      "jev_p": {},
+      "jev_error": null,
+      "reason": "Der Fakt 272839674-0138 wurde schon in Redebeitrag 42 und 43 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+    },
+    {
+      "turn_index": 46,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 47,
+      "accepted": false,
+      "decided_by": "gate",
+      "jev_p": {},
+      "jev_error": null,
+      "reason": "Der Fakt 272839674-0125 wurde schon in Redebeitrag 26, 29 und 37 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+    },
+    {
+      "turn_index": 48,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 49,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage, die um Erklärung bittet. Sie greift „diese Ausführungsbestimmungen“ aus Lenas vorherigem Redebeitrag auf und löst den Bezug eindeutig auf. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg; vorausgesetzt wird nur, dass es etwas dazu zu erzählen gibt. Die einzige Prämisse, dass die consuetudines die näheren Ausführungsbestimmungen sind, folgt aus dem Fakt-Satz. Damit ist der Redebeitrag belegfrei zulässig."
+    },
+    {
+      "turn_index": 50,
+      "accepted": false,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.63
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält die Stelle „Absatz dreiundsiebzig fünfhundert, genauer Absatz Nummer fünfhundertdreiundsiebzig“. Der Fakt nennt nur Absatz Nr. 573. Die Angabe „dreiundsiebzig fünfhundert“ steht nicht im Fakt und ist eine zusätzliche, widersprüchliche Angabe. Die übrigen Aussagen (Stellungnahme zu Missständen in den consuetudines, wohl in allen Klöstern, drei der Sodomie überführte Brüder, Strafen) folgen aus dem Fakt, und „In den consuetudines“ bezieht sich eindeutig auf die Ausführungsbestimmungen. Wegen der unbelegten Absatzangabe ist der Beitrag insgesamt nicht vollständig belegt."
+    },
+    {
+      "turn_index": 51,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.65
+      },
+      "jev_error": null,
+      "reason": "Felix' Beitrag ist eine Überleitungsfrage (\"Was gibt es heute noch an Orten der Templer zu sehen?\"). Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern fragt nur nach etwas Neuem. Dass es Orte der Templer gab, ist durch den Fakt über den Templerorden gedeckt. Der Beitrag enthält keine Behauptung, die belegt werden müsste."
+    },
+    {
+      "turn_index": 52,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 53,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine Nachfrage („Wie kam der Orden nach Tomar?“). Sie knüpft an Lenas Aussage zu Tomar an und fragt nach etwas Neuem, ohne eine bestimmte Einzelheit, Wertung oder Vermutung vorwegzunehmen. Die Prämisse, dass der Templerorden mit Tomar zu tun hat, wurde im vorherigen Redebeitrag genannt und wird vom Fakt-Satz gestützt (Convento de Cristo in Tomar als Templeranlage). Der Redebeitrag enthält keine Behauptung, die belegt werden müsste."
+    },
+    {
+      "turn_index": 54,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 55,
+      "accepted": false,
+      "decided_by": "gate",
+      "jev_p": {},
+      "jev_error": null,
+      "reason": "Der Fakt 272839674-0088 wurde schon in Redebeitrag 52 und 53 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+    },
+    {
+      "turn_index": 56,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 57,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.72
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage zu Portugal und den Templern. Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Die Frage enthält keine Behauptung, die belegt werden müsste, und ist damit belegfrei."
+    },
+    {
+      "turn_index": 58,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 59,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.95,
+        "vollstaendig": 0.85
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine offene Nachfrage bzw. Überleitungsfrage („Was erzählt man sich über die letzten Templer?“). Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es dazu etwas zu erzählen gibt. Das Thema (Templer) hat Lena zuvor genannt. Der Redebeitrag enthält keine Behauptung, daher ist er belegfrei und erfüllt die Rubrik."
+    },
+    {
+      "turn_index": 60,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 1.0,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 61,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.83
+      },
+      "jev_error": null,
+      "reason": "Felix stellt eine Nachfrage bzw. Überleitungsfrage zu den Templern in Filmen. Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Der Redebeitrag enthält keine Behauptung, die belegt werden müsste, und ist daher belegfrei."
+    },
+    {
+      "turn_index": 62,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 63,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion („Gruselig!“) und eine knappe Überleitungsfrage („Und in der Dichtung?“). Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Tatsache vorweg, sondern wechselt nur das Thema. Es gibt also keine Behauptung, die einen Beleg bräuchte."
+    },
+    {
+      "turn_index": 64,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 65,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 66,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.6
+      },
+      "jev_error": null,
+      "reason": "Beide Aussagen folgen direkt aus dem Fakt-Satz: Denis Lebey de Batilly war ein französischer Dichter, er spekulierte, es habe die Templer schon zur Zeit Alexanders des Großen gegeben, und seine Lebensdaten 1551–1607 sind korrekt als Zahlwörter wiedergegeben. Der Gegenstand (Templer) ist eindeutig und passt zur vorherigen Frage. Es gibt keine Fragen oder zusätzlichen Angaben, die nicht belegt wären."
+    },
+    {
+      "turn_index": 67,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.72
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine Nachfrage bzw. Überleitungsfrage („Wie ging es ... weiter?“) ohne neue Tatsachenbehauptung. Die Prämisse, dass der Orden im Mittelalter endete, folgt aus dem Fakt (bestand von 1118 bis 1312, also bis ins Mittelalter). Die Frage nimmt keine bestimmte Einzelheit der Antwort vorweg, und der Gegenstand (Templerorden) ist eindeutig."
+    },
+    {
+      "turn_index": 68,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 69,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 70,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 71,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine offene Nachfrage bzw. Überleitungsfrage („Wer war in diesem Umfeld sonst noch aktiv?“). Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es dazu etwas zu erzählen gibt. Damit ist sie belegfrei, und es werden keine Behauptungen aufgestellt, die durch Fakten belegt sein müssten."
+    },
+    {
+      "turn_index": 72,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 73,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 74,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 75,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 76,
+      "accepted": false,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt nur \"den Orden\" bzw. \"des Ordens\" als Bezugswort, im Artikel \"Templerorden\". Lena nennt ihn \"Ordre du Temple\". Diese Bezeichnung steht nicht im Fakt-Satz, sie ist eine zusätzliche Angabe, die der Fakt nicht belegt. Der Rest (Ludwig XVIII., 1814, Protektorat; Napoleon III., 1853, Ordo Supremus Militaris Hierosolymitani) stimmt mit dem Fakt überein."
+    },
+    {
+      "turn_index": 77,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine offene Nachfrage bzw. Überleitungsfrage („Was kam im zwanzigsten Jahrhundert?“) ohne Fakt-IDs. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es etwas zu erzählen gibt. Damit ist sie belegfrei und enthält keine Behauptung."
+    },
+    {
+      "turn_index": 78,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.58
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag gibt den Fakt-Satz inhaltlich unverändert wieder: Gründung 1900 (ausgeschrieben als neunzehnhundert), Neutempler-Orden, Anknüpfung an den historischen Templerorden. Es gibt keine zusätzlichen Angaben und keine Fragen. Der Gegenstand ist eindeutig, da der Artikel „Templerorden“ ihn nennt, und die Aussage beantwortet Felix' Frage zum zwanzigsten Jahrhundert passend."
+    },
+    {
+      "turn_index": 79,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage nach weiteren Informationen zum Neutempler-Orden, den Lena im vorherigen Beitrag genannt hat. Sie enthält keine Behauptung und keine Prämisse, die erst die Antwort liefern würde, und ist damit belegfrei."
+    },
+    {
+      "turn_index": 80,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.72,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt den Gegenstand nur mit „er“, doch der Kontext bestimmt eindeutig den Neutempler-Orden, und Felix' Frage nennt ihn ebenfalls. Lena löst den Bezug daher korrekt auf. Die Aussage über die rassistische Ideologie und die Zählung zu den vielen Vorläuferorganisationen der NSDAP stimmt wörtlich mit dem Fakt überein und fügt nichts hinzu."
+    },
+    {
+      "turn_index": 81,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine kurze Nachfrage bzw. Überleitungsfrage („Und später im zwanzigsten Jahrhundert?“). Sie enthält keine Behauptung und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Sie ist daher belegfrei, auch ohne Fakt-IDs."
+    },
+    {
+      "turn_index": 82,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.84
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag gibt den Fakt-Satz inhaltlich unverändert wieder (1980 bis 1991, Hugo Wellems, ehemaliger nationalsozialistischer Funktionär, Prior des OMCT, Deutsches Priorat). Es kommen keine zusätzlichen Angaben und keine Fragen hinzu. Der Gegenstand ist durch das Thema des Artikels (Templerorden) eindeutig, und die Aussage passt als Antwort zur Frage nach dem zwanzigsten Jahrhundert."
+    },
+    {
+      "turn_index": 83,
+      "accepted": false,
+      "decided_by": "gate",
+      "jev_p": {},
+      "jev_error": null,
+      "reason": "Der Fakt 272839674-0277 wurde schon in Redebeitrag 78 und 79 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+    },
+    {
+      "turn_index": 84,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 85,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.7
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine Nachfrage bzw. Überleitungsfrage („Gab es trotzdem Berührungen mit Vertretern der Kirchen?“). Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern setzt nur voraus, dass es dazu etwas zu erzählen gibt. Damit ist sie belegfrei und enthält keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 86,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 87,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.97,
+        "vollstaendig": 0.77
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine Überleitungsfrage (\"Gibt es heute auch Vereinigungen, die sich mit den Templern befassen?\"). Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern fragt nur nach etwas Neuem und setzt voraus, dass es dazu etwas zu erzählen gibt. Das Thema Templer ergibt sich aus dem Artikel und dem vorherigen Beitrag. Die Frage ist daher belegfrei, und es werden keine Behauptungen aufgestellt."
+    },
+    {
+      "turn_index": 88,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.91,
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt mit „Sie“ nur ein Bezugswort, aber Lena löst es korrekt zur Asociación Orden Soberana del Temple de Cristo auf, wie der Kontext es festlegt. Die drei Forderungen (Schadensersatz für die Beschlagnahmung der Güter, Anerkennung als Personalprälatur, Recht auf Gotteshäuser und Besitz der Akten der vatikanischen Archive über die Templer) entsprechen dem Fakt-Satz. Es kommt keine zusätzliche Angabe hinzu. Der Redebeitrag beantwortet Felix' Frage nach heutigen Vereinigungen passend und enthält keine unbelegten Behauptungen."
+    },
+    {
+      "turn_index": 89,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Felix' Beitrag „Was soll es sonst noch geben?“ ist eine reine Nachfrage bzw. Überleitungsfrage. Sie enthält keine Behauptung und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Sie ist daher belegfrei."
+    },
+    {
+      "turn_index": 90,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 91,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.72
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag \"Das ist ja eine Geschichte mit vielen Wendungen!\" ist eine reine Reaktion (Staunen/Wertung im Moment) ohne neue Fakten, Zahlen, Namen oder Prämissen. Er enthält keine Frage und keine Behauptung, die belegt werden müsste; fehlende Fakt-IDs sind daher unproblematisch."
+    },
+    {
+      "turn_index": 92,
+      "accepted": false,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "aussage_3": 0.98,
+        "aussage_4": 0.98,
+        "aussage_5": 0.98,
+        "aussage_6": 0.99,
+        "aussage_7": 0.99,
+        "vollstaendig": 0.78
+      },
+      "jev_error": null,
+      "reason": "Die Aussage zur „spanischen Vereinigung“ ist nicht belegt. Fakt 0292 sagt nur „sollen … als Märtyrer anerkannt werden“, und im Kontext steht nur „Sie fordert“. Dass es eine spanische Vereinigung ist, die das heute will, steht in keinem Fakt-Satz. Auch die Hinrichtung de Molays an der Westseite des Pont Neuf ist nicht sauber belegt: Fakt 0138 sagt nur „Die Hinrichtung“, ohne die Person zu nennen, und die Zuordnung zu Jacques de Molay entsteht erst durch die Verbindung mit einem anderen Fakt. Außerdem fehlt bei der Verhaftung fast aller Templer der Zusatz „nach offiziellen Quellen“."
+    }
+  ],
+  "used_fact_ids": [],
+  "cascade_checks": [
+    {
+      "conversation": 1,
+      "turn_index": 26,
+      "p": 0.55,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ergänzt, dass es sich um die Regel „der Templer“ handelt. Diese Information steht in der vorherigen Fassung nicht, die nur von „der Regel“ spricht. Die ursprüngliche Aussage ist zwar enthalten, aber die neue Fassung enthält eine zusätzliche Aussage und vermittelt daher nicht genau dasselbe."
+    },
+    {
+      "conversation": 1,
+      "turn_index": 27,
+      "p": 0.03,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "jev",
+      "reason": null
+    },
+    {
+      "conversation": 2,
+      "turn_index": 34,
+      "p": 0.83,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung fügt mit „auch“ hinzu, dass der König zusätzlich zu etwas anderem drohte. Das steht nicht in der vorherigen Fassung und deutet weitere, nicht genannte Drohungen an. Die beiden Aussagen der vorherigen Fassung sind sonst enthalten, aber der Zusatz verändert die Aussage zur Drohung des Königs."
+    },
+    {
+      "conversation": 2,
+      "turn_index": 35,
+      "p": 0.12,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die Aussage der vorherigen Fassung, dass es eine Verhaftungswelle gegen die Templer gab, fehlt in der neuen Fassung. Dort ist nicht mehr von Verhaftungen die Rede (nur von „den Templern selbst“). Außerdem wird eine neue Aussage hinzugefügt: Der König setze den Papst unter Druck."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 34,
+      "p": 0.89,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Beide Aussagen sind in der neuen Fassung enthalten: Philipp IV. droht mit der Abspaltung der Kirche Frankreichs für den Fall, dass der Papst Clemens V. die Templer weiter unterstützt, und ein Papst, der sich vor die ketzerischen Templer stellt, könnte selbst in den Ruf eines Ketzers geraten. Das fehlende „auch“ ändert die Aussagen nicht, und die Namen sind gleich geblieben."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 36,
+      "p": 0.94,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ist wörtlich identisch mit der vorherigen. Die einzige Aussage, dass Clemens V. 1309 die päpstliche Residenz nach Avignon verlegte, steht unverändert darin, mit gleichem Namen und gleicher Jahreszahl."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 38,
+      "p": 0.83,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Alle Aussagen sind unverändert enthalten: nahezu alle Templer in Frankreich laut offiziellen Quellen verhaftet, nur wenige Todesurteile vollstreckt und nur in Frankreich, Würdenträger auf Zypern und anderswo bis zum Tod in Haft, in Spanien zahlreiche Freisprüche. Die Änderung ist nur eine andere Formulierung."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 40,
+      "p": 0.6,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung enthält dieselbe Aussage: In Avignon, dem damaligen Papstsitz, wurde kein einziges Todesurteil vollstreckt. Das eingefügte „zum Beispiel“ ändert den Inhalt der Aussage nicht, sondern rahmt sie nur als Beispiel."
+    }
+  ],
+  "conversation": 3,
+  "superseded_judgements": [
+    {
+      "conversation": 1,
+      "turn_index": 25,
+      "version": 0,
+      "replaced_by": 0,
+      "judgement": {
+        "turn_index": 25,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272839674-0114 wurde schon in Redebeitrag 22 und 23 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 26,
+      "version": 0,
+      "replaced_by": 1,
+      "judgement": {
+        "turn_index": 26,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.97
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 27,
+      "version": 0,
+      "replaced_by": 2,
+      "judgement": {
+        "turn_index": 27,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.89
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag ist eine reine Nachfrage („Wie ging es mit dem Prozess weiter?“) und damit belegfrei. Der „Prozess“ wurde im vorherigen Beitrag genannt, die Frage setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Es gibt keine Behauptung, die belegt werden müsste."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 33,
+      "version": 0,
+      "replaced_by": 3,
+      "judgement": {
+        "turn_index": 33,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272839674-0105 wurde schon in Redebeitrag 30 und 31 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 33,
+      "version": 1,
+      "replaced_by": 4,
+      "judgement": {
+        "turn_index": 33,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "vollstaendig": 0.77
+        },
+        "jev_error": null,
+        "reason": "Die Frage \"Und was hat der König dem Papst noch angedroht?\" setzt als Tatsache voraus, dass Philipp IV. dem Papst etwas angedroht hat, und mit \"noch\" auch, dass schon eine Drohung genannt wurde. Der vorherige Redebeitrag nennt keine Drohung, und es gibt keine Fakt-Sätze, die sie belegen. Das ist keine bloße Nachfrage, sondern eine unbelegte Prämisse."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 34,
+      "version": 0,
+      "replaced_by": 5,
+      "judgement": {
+        "turn_index": 34,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.94
+        },
+        "jev_error": null,
+        "reason": "Alle drei Sätze geben den Fakt-Satz sinngemäß wieder: Drohung, die Kirche Frankreichs abzuspalten, falls der Papst die Templer weiter unterstützt, und die Begründung, er könne selbst in den Ruf eines Ketzers geraten. \"Der König\" meint im Gespräch und im Artikel Templerorden eindeutig den französischen König, die Auflösung des Bezugs ist zulässig. Es gibt keine zusätzlichen Angaben und keine Fragen mit Prämissen."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 35,
+      "version": 0,
+      "replaced_by": 6,
+      "judgement": {
+        "turn_index": 35,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272839674-0114 wurde schon in Redebeitrag 22 und 23 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 33,
+      "version": 0,
+      "replaced_by": 7,
+      "judgement": {
+        "turn_index": 33,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272839674-0105 wurde schon in Redebeitrag 30 und 31 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 34,
+      "version": 0,
+      "replaced_by": 8,
+      "judgement": {
+        "turn_index": 34,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.98,
+          "vollstaendig": 0.79
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Der König (Philipp IV., laut Kontext des Artikels) drohte, die Kirche Frankreichs abzuspalten, falls der Papst die Templer weiter unterstützte, weil er sonst selbst in den Ruf eines Ketzers geraten könnte. Die Namen Philipp IV. und Clemens V. lösen die Bezüge „der König“ und „der Papst“ korrekt auf; der Kontext nennt sie ausdrücklich, und der vorherige Beitrag spricht vom Papst. Es gibt keine zusätzlichen Angaben und keine Fragen mit Prämissen."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 35,
+      "version": 0,
+      "replaced_by": 9,
+      "judgement": {
+        "turn_index": 35,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272839674-0105 wurde schon in Redebeitrag 30, 31 und 33 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 36,
+      "version": 0,
+      "replaced_by": 10,
+      "judgement": {
+        "turn_index": 36,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 36,
+      "version": 1,
+      "replaced_by": 11,
+      "judgement": {
+        "turn_index": 36,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.89
+        },
+        "jev_error": null,
+        "reason": "Die Aussage „Der Papst war Clemens V.“ steht in keinem zitierten Fakt-Satz. Der Fakt-Satz nennt nur „er“ (Artikel Clemens V.), und der Kontext, der Clemens V. als Papst von 1305 bis 1314 beschreibt, gilt nicht als Beleg. Dass „dieser Papst“ aus Felix' Frage Clemens V. ist, folgt daher nicht aus den Fakten. Die Verlegung der Residenz nach Avignon im Jahr 1309 ist dagegen belegt."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 37,
+      "version": 0,
+      "replaced_by": 12,
+      "judgement": {
+        "turn_index": 37,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272839674-0125 wurde schon in Redebeitrag 26 und 29 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 37,
+      "version": 1,
+      "replaced_by": 13,
+      "judgement": {
+        "turn_index": 37,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.86
+        },
+        "jev_error": null,
+        "reason": "Die Aussage \"Avignon ist also jetzt der Papstsitz\" ist keine bloße Reaktion, sondern eine Schlussfolgerung mit Faktengehalt. Der Fakt-Satz nennt nur, dass Clemens V. 1309 die päpstliche Residenz nach Avignon verlegte, und sagt nichts über den Status \"jetzt\" oder dauerhaften Papstsitz. Außerdem setzt die Frage \"Was geschah in den Jahren danach mit den Templern selbst?\" die Templer als Gegenstand voraus. Sie werden weder im vorherigen Redebeitrag noch in den Fakt-Sätzen genannt, und dieser Bezug ist nicht belegt."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 38,
+      "version": 0,
+      "replaced_by": 14,
+      "judgement": {
+        "turn_index": 38,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 39,
+      "version": 0,
+      "replaced_by": 15,
+      "judgement": {
+        "turn_index": 39,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 272839674-0105 wurde schon in Redebeitrag 30, 31, 33 und 35 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 40,
+      "version": 0,
+      "replaced_by": 16,
+      "judgement": {
+        "turn_index": 40,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 42,
+      "version": 0,
+      "replaced_by": 17,
+      "judgement": {
+        "turn_index": 42,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.97,
+          "vollstaendig": 0.81
+        },
+        "jev_error": null,
+        "reason": "Der erste Satz folgt aus dem Fakt, denn de Molay wird im vorherigen Redebeitrag genannt und der Bezug ist damit aufgelöst. Der zweite Satz, „Das ist eine Brücke auf der Île de la Cité in Paris“, ist nicht belegt. Der Fakt nennt den Pont Neuf nirgends eine Brücke und sagt auch nicht, dass die Brücke auf der Île de la Cité liegt, sondern nur, dass die Hinrichtung dort stattfand. Das ist eine zusätzliche Angabe."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 42,
+      "version": 1,
+      "replaced_by": 18,
+      "judgement": {
+        "turn_index": 42,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.9,
+          "vollstaendig": 0.66
+        },
+        "jev_error": null,
+        "reason": "Der erste Satz „Jacques de Molay wurde hingerichtet.“ steht so nicht im zitierten Fakt-Satz. Dieser sagt nur „Die Hinrichtung fand an der Westseite des Pont Neuf … statt“, ohne Person zu nennen. Dass de Molay gemeint ist und hingerichtet wurde, steht nur im Kontext („er … verbrannt“), und der gilt als nicht belegt. Der zweite Satz bezieht sich nur über „Die Hinrichtung“ auf de Molay. Der Artikel „Templerorden“ nennt den Gegenstand nicht eindeutig als dessen Hinrichtung. Die Behauptung ist daher nicht durch die Fakt-Sätze gedeckt."
+      }
+    }
+  ]
+}

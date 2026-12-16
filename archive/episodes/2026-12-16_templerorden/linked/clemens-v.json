@@ -1,0 +1,83 @@
+{
+  "title": "Clemens V.",
+  "revid": 270571698,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-09-17T16:51:11Z",
+  "fetched_at": "2026-12-16T19:46:38Z",
+  "categories": [
+    "Kategorie:Bischof von Comminges",
+    "Kategorie:Erzbischof von Bordeaux",
+    "Kategorie:Franzose",
+    "Kategorie:Geboren im 13. Jahrhundert",
+    "Kategorie:Gestorben 1314",
+    "Kategorie:Grammontenserorden",
+    "Kategorie:Mann",
+    "Kategorie:Papst",
+    "Kategorie:Person des Christentums (Avignon)"
+  ],
+  "intro_wikitext": "[[Datei:Clément V Rome bibliothèque Palatine.jpg|mini|Clemens V.]]\n'''Clemens V.''', ursprünglich '''Bertrand de Got''' (geboren in der Mitte des 13. Jahrhunderts auf [[Burg Villandraut]], [[Frankreich]], gestorben [[20. April]] [[1314]] in [[Roquemaure (Gard)|Roquemaure]], Frankreich), war ein französischer Geistlicher und Jurist. Vom 5.&nbsp;Juni 1305 bis zu seinem Tod war er [[Papst]] der [[Römisch-katholische Kirche|katholischen Kirche]]. 1309 verlegte er die päpstliche Residenz nach [[Avignon]].",
+  "segments": [
+    {
+      "id": "270571698-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Clemens V.''', ursprünglich '''Bertrand de Got''' (geboren in der Mitte des 13. Jahrhunderts auf [[Burg Villandraut]], [[Frankreich]], gestorben [[20. April]] [[1314]] in [[Roquemaure (Gard)|Roquemaure]], Frankreich), war ein französischer Geistlicher und Jurist.",
+      "plain": null
+    },
+    {
+      "id": "270571698-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Vom 5.&nbsp;Juni 1305 bis zu seinem Tod war er [[Papst]] der [[Römisch-katholische Kirche|katholischen Kirche]].",
+      "plain": null
+    },
+    {
+      "id": "270571698-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "1309 verlegte er die päpstliche Residenz nach [[Avignon]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 270571698,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "270571698-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Clemens V., ursprünglich Bertrand de Got (geboren in der Mitte des 13. Jahrhunderts auf Burg Villandraut, Frankreich, gestorben 20. April 1314 in Roquemaure, Frankreich), war ein französischer Geistlicher und Jurist.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "270571698-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "270571698-0000"
+        ],
+        "plain": "Vom 5. Juni 1305 bis zu seinem Tod war er Papst der katholischen Kirche.",
+        "context_plain": [
+          "Clemens V., ursprünglich Bertrand de Got (geboren in der Mitte des 13. Jahrhunderts auf Burg Villandraut, Frankreich, gestorben 20. April 1314 in Roquemaure, Frankreich), war ein französischer Geistlicher und Jurist."
+        ]
+      },
+      {
+        "segment_id": "270571698-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "270571698-0000",
+          "270571698-0001"
+        ],
+        "plain": "1309 verlegte er die päpstliche Residenz nach Avignon.",
+        "context_plain": [
+          "Clemens V., ursprünglich Bertrand de Got (geboren in der Mitte des 13. Jahrhunderts auf Burg Villandraut, Frankreich, gestorben 20. April 1314 in Roquemaure, Frankreich), war ein französischer Geistlicher und Jurist.",
+          "Vom 5. Juni 1305 bis zu seinem Tod war er Papst der katholischen Kirche."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

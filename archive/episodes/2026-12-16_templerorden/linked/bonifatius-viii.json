@@ -1,0 +1,53 @@
+{
+  "title": "Bonifatius VIII.",
+  "revid": 272675810,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-01T21:48:00Z",
+  "fetched_at": "2026-12-16T19:46:38Z",
+  "categories": [
+    "Kategorie:Familienmitglied des Adelsgeschlechts Caetani",
+    "Kategorie:Geboren im 13. Jahrhundert",
+    "Kategorie:Gestorben 1303",
+    "Kategorie:Historische Person (Italien)",
+    "Kategorie:Kardinal (13. Jahrhundert)",
+    "Kategorie:Mann",
+    "Kategorie:Papst"
+  ],
+  "intro_wikitext": "[[Datei:Bonifacius VIII - Fresco in Lateran.jpg|mini|Fresko im [[Lateran]], [[Giotto di Bondone]] zugeschrieben (Ausschnitt): Papst Bonifatius VIII. ruft 1300 das erste Heilige Jahr aus.]]\n'''Bonifatius&nbsp;VIII.''' (* um [[1235]] in [[Anagni]] als ''Benedetto Caetani''; † [[11.&nbsp;Oktober]] [[1303]] in [[Rom]]), [[Eindeutschung|eingedeutscht]] '''Bonifaz&nbsp;VIII.''', war [[Papst]] von 1294 bis 1303. Er führte das [[Jubeljahr]] ein.",
+  "segments": [
+    {
+      "id": "272675810-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Bonifatius&nbsp;VIII.''' (* um [[1235]] in [[Anagni]] als ''Benedetto Caetani''; † [[11.&nbsp;Oktober]] [[1303]] in [[Rom]]), [[Eindeutschung|eingedeutscht]] '''Bonifaz&nbsp;VIII.''', war [[Papst]] von 1294 bis 1303.",
+      "plain": null
+    },
+    {
+      "id": "272675810-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er führte das [[Jubeljahr]] ein.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272675810,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272675810-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Bonifatius VIII. (* um 1235 in Anagni als Benedetto Caetani; † 11. Oktober 1303 in Rom), eingedeutscht Bonifaz VIII., war Papst von 1294 bis 1303.",
+        "context_plain": []
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "272675810-0001",
+        "reason": "too_short"
+      }
+    ]
+  }
+}
