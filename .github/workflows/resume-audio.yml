@@ -83,6 +83,7 @@ jobs:
           name: audio-${{ github.run_id }}
           path: build/audio/
           if-no-files-found: ignore
+          retention-days: 7
       # Review issue for the drawn turns (phase 1 step 12); records its number in 09_review.json.
       # Without a drawn turn the issue is only for the explicit label. A failure fails the job;
       # the archive is committed anyway.
