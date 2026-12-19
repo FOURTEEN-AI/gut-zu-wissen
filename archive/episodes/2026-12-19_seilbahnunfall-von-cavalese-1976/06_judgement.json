@@ -1,0 +1,1104 @@
+{
+  "judgements": [
+    {
+      "turn_index": 0,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage an Lena, die um eine Erklärung des Themas bittet. Er enthält keine Behauptung, keine Wertung und keine Prämisse, die einen Beleg brauchte. Fakt-IDs sind deshalb nicht nötig."
+    },
+    {
+      "turn_index": 1,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den beiden Fakt-Sätzen: Datum (9. März 1976), italienische Alpen, Absturz einer Kabine der Cermisbahn, 43 Personen, 42 Tote, eine Schwerverletzte und der bis heute schwerste Luftseilbahnunfall. „Eine Person wurde schwer verletzt“ gibt „eine Schwerverletzte“ sinngemäß wieder. Die Einleitung „Heute geht es um…“ ist eine Überleitung als Antwort auf Felix' Frage. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 2,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.84
+      },
+      "jev_error": null,
+      "reason": "„Das ist erschütternd.“ ist eine belegfreie Reaktion, ein Gefühl im Moment. Die Frage „Wie voll war diese Kabine an dem Tag eigentlich?“ ist eine Nachfrage, die nichts vorwegnimmt. „Diese Kabine“ meint eindeutig die im vorherigen Beitrag genannte Kabine der Cermisbahn. Der zitierte Fakt (43 Personen) beantwortet die Frage und passt zum Gegenstand. Es gibt keine neue Behauptung und keine Prämisse, die nicht gedeckt wäre."
+    },
+    {
+      "turn_index": 3,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.8
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen direkt aus dem Fakt-Satz: Abfahrt talwärts um 17:20 Uhr am Unfalltag, Zulassung für 41 Personen, Besetzung mit 42 Fahrgästen und dem Kabinenführer. Der Gegenstand \"diese Kabine\" aus Felix' Frage passt zum Fakt, und der Artikel behandelt den Unfall von Cavalese. Es gibt keine Zusatzangaben, keine Fragen mit Prämissen und keine unzulässige Verbindung von Fakten."
+    },
+    {
+      "turn_index": 4,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.69
+      },
+      "jev_error": null,
+      "reason": "Felix stellt eine Nachfrage, die keine konkrete Einzelheit vorwegnimmt. Dass die Besetzung den Absturz verursacht haben könnte, ist eine offene Vermutung, die der vorherige Beitrag mit der Überbelegung nahelegt. Sie behauptet nichts und ist als Nachfrage belegfrei. Der Absturz ist der Gegenstand des Artikels und wurde im Gespräch vorausgesetzt, die Frage setzt also keine ungesagte Tatsache voraus."
+    },
+    {
+      "turn_index": 5,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 6,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion („Verstehe.“), eine Überleitung („Dann schauen wir auf die Technik.“) und eine Nachfrage („Wie gut war die Bahn in Schuss?“). Die Frage setzt nur voraus, dass es zum Zustand der Bahn etwas zu erzählen gibt, und nimmt keine Einzelheit, Wertung oder Vermutung vorweg. Er enthält keine Behauptung, daher sind keine Fakt-IDs nötig."
+    },
+    {
+      "turn_index": 7,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 8,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 9,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen (Sicherheitsfaktor in der technischen Mechanik, die Synonyme Sicherheitszahl und Sicherheitskoeffizient, die höher ausgelegte Versagensgrenze von Bauwerk, Bauteil oder Material, die theoretische Ermittlung, z. B. statische Berechnung) stehen im Fakt-Satz. Der Gegenstand ist eindeutig, das Thema des Artikels ist der Sicherheitsfaktor. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 10,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 11,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "aussage_1": 0.98,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 12,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 13,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.98,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen (Kerben als Beschädigungen am Tragseil, davonsprühende Funken, Beobachtung durch einen Mitarbeiter unmittelbar vor dem Absturz an den Seilen) folgen direkt aus dem Fakt-Satz. Der Gegenstand ist durch das Artikelthema (Seilbahnunfall von Cavalese) eindeutig und passt zur Frage nach dem Weg zur Ursache. Es gibt keine zusätzlichen Angaben und keine Fragen mit Prämissen."
+    },
+    {
+      "turn_index": 14,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.79
+      },
+      "jev_error": null,
+      "reason": "Der Satz \"Das sind erste Spuren.\" greift Lenas Aussage zu den ersten Hinweisen auf die Unfallursache auf; das deckt der Fakt-Satz (\"Wichtige erste Hinweise\") ab und enthält keine neue Information. Die Frage \"Wie war die Bahn an diesem Tag eigentlich abgesichert?\" ist eine offene Nachfrage und Überleitung. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es zur Absicherung etwas zu erzählen gibt. Damit ist der Redebeitrag belegt bzw. belegfrei."
+    },
+    {
+      "turn_index": 15,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 16,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.25
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag besteht aus einer Reaktion (\"Das lässt mich nicht los\", ein Gefühl im Moment) und einer Nachfrage nach der Person des Seilbahnführers. Die Frage setzt nur voraus, dass der Seilbahnführer das Sicherheitssystem überbrückt hat. Das steht im Fakt-Satz 273023786-0017 und wurde im vorherigen Redebeitrag genannt. Die Frage nimmt keine Einzelheit vorweg und macht keine neue Behauptung."
+    },
+    {
+      "turn_index": 17,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 18,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.75
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine Nachfrage nach einer Ausbildung des zuvor genannten Elektrikers. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern setzt nur voraus, dass es dazu etwas zu erzählen gibt. „Er“ bezieht sich eindeutig auf den Seilbahnführer aus Lenas vorherigem Beitrag. Der Redebeitrag enthält keine Behauptung, daher ist er belegfrei und in Ordnung."
+    },
+    {
+      "turn_index": 19,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 20,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Behauptung. „Hm, verstehe“ ist eine Reaktion, „Gehen wir noch einmal zurück zum Unglückstag selbst“ ist eine Überleitung. „Wie ging es dort weiter?“ ist eine Nachfrage und nimmt keine bestimmte Einzelheit vorweg. Fakt-IDs sind nicht nötig."
+    },
+    {
+      "turn_index": 21,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 22,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Reaktion („Wahnsinn.“, ein Gefühl im Moment) und einer Nachfrage/Überleitungsfrage („Was geschah dann mit der Kabine selbst?“). Die Frage setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Die Kabine ist im Artikelthema (Cermisbahn-Unglück) eindeutig. Es werden keine Behauptungen aufgestellt, die belegt werden müssten."
+    },
+    {
+      "turn_index": 23,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 24,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Reaktion (\"Furchtbar.\", ein Gefühl im Moment) und einer Nachfrage (\"Wie ging es nach diesem Aufprall weiter?\"). Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Der Aufprall wurde im vorherigen Redebeitrag genannt und steht im Fakt-Satz. Es wird keine unbelegte Behauptung aufgestellt."
+    },
+    {
+      "turn_index": 25,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 26,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.24
+      },
+      "jev_error": null,
+      "reason": "„Mir stockt der Atem“ ist eine Reaktion (Gefühl im Moment). Die Frage „Was geschah mit den Menschen, die in dieser Kabine waren?“ ist eine Nachfrage ohne vorweggenommene Einzelheit. Sie setzt nur voraus, dass Menschen in der Kabine waren, und das belegt der Fakt (43 Personen besetzt). „Diese Kabine“ meint die Kabine aus Lenas Beitrag, also die der Cermisbahn im Artikel zum Unglück von Cavalese. Der Bezug ist eindeutig, es wird keine unbelegte Behauptung aufgestellt."
+    },
+    {
+      "turn_index": 27,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 28,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.56
+      },
+      "jev_error": null,
+      "reason": "„Das ist schwer auszuhalten.“ ist ein Gefühl im Moment, also eine belegfreie Reaktion. „Gab es nach dem Absturz noch etwas Ungewöhnliches?“ ist eine offene Nachfrage ohne bestimmte Einzelheit, Wertung oder Vermutung. Sie setzt nur voraus, dass es einen Absturz gab, und das nennt der Fakt-Satz (Seilbahnunfall von Cavalese, Kabine der Cermisbahn stürzte ab). Der Redebeitrag enthält keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 29,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 30,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einem Dank und einer offenen Nachfrage nach weiteren Informationen über die Bahn. Das sind Reaktionen: eine Überleitung und eine Bitte um Erklärung. Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, und es gibt keine Behauptung, die belegt werden müsste. Fakt-IDs sind daher nicht erforderlich."
+    },
+    {
+      "turn_index": 31,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 32,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Behauptung. „Hm, interessant“ ist eine Reaktion, und „Was weiß man sonst noch zu den Hintergründen?“ ist eine offene Nachfrage ohne vorweggenommene Einzelheit oder Wertung. Sie braucht deshalb keine Fakt-IDs."
+    },
+    {
+      "turn_index": 33,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 34,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.85
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Reaktion (\"Das macht sprachlos.\", ein Gefühl im Moment) und einer Nachfrage (\"Gab es später ein Gerichtsverfahren?\"). Die Frage setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Sie ist daher belegfrei, und es sind keine Fakt-IDs nötig."
+    },
+    {
+      "turn_index": 35,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 36,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.85
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine Nachfrage, die sich auf das vorher Gesagte (Gerichtsurteil, Kompetenz der Betreiber, Prüfung) bezieht. Sie nimmt keine bestimmte Einzelheit, Wertung oder Tatsache vorweg, sondern fragt nur, ob jemand von den Behörden belangt wurde. Sie ist daher belegfrei, und es werden keine Behauptungen aufgestellt."
+    },
+    {
+      "turn_index": 37,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 38,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.68,
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage („Wie ging das Verfahren am Ende aus?“) und setzt nur voraus, dass es ein Verfahren gab, was Lena zuvor mit dem Freispruch der Beamten angedeutet hat. Er nimmt keine Einzelheit, Wertung oder Vermutung vorweg und enthält keine Behauptung, die belegt werden müsste. Der zitierte Fakt wird nicht inhaltlich verwendet, deshalb schadet er nicht."
+    },
+    {
+      "turn_index": 39,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 40,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage bzw. Bitte um Erklärung des eben genannten Begriffs „Verjährung“. Er enthält keine Behauptung und keine Prämisse, die eine bestimmte Einzelheit oder Wertung vorwegnimmt, und ist daher belegfrei."
+    },
+    {
+      "turn_index": 41,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 42,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.65,
+        "vollstaendig": 0.83
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage („Wie ging es für sie weiter?“) und damit belegfrei. „Die Angehörigen der Verunglückten“ und „Wie ging es weiter?“ nehmen keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, die erst die Antwort liefern würde. Eine Tatsachenbehauptung steckt nicht darin. Der zitierte Fakt wird nicht für eine Aussage gebraucht; er stört nicht, weil der Beitrag nichts daraus behauptet."
+    },
+    {
+      "turn_index": 43,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 44,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage („Wie ging es weiter?“). Sie setzt nur voraus, dass es nach dem Gerichtsverfahren etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Das Gerichtsverfahren wurde im vorherigen Redebeitrag genannt. Damit ist der Beitrag belegfrei und enthält keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 45,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen direkt aus dem Fakt-Satz: Untersuchungshaft, dreijährige Haftstrafe, Entlassung nach neun Monaten, gesellschaftliche Isolation und nach eigenem Bekunden anhaltende Stigmatisierung. Der Fakt-Satz bezieht sich mit „er“ auf den Seilbahnführer, den der Kontext eindeutig nennt, und das Auflösen des Bezugs ist erlaubt. Die Reihenfolge „zunächst … dann … danach“ entspricht dem Fakt-Satz. Der Redebeitrag enthält keine Frage und keine zusätzliche Angabe."
+    },
+    {
+      "turn_index": 46,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.76
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Fakt-IDs und auch keine Tatsachenbehauptung. \"Das stimmt nachdenklich.\" ist ein Gefühl im Moment, also eine Reaktion. Die Frage \"Gibt es Berichte darüber, wie Menschen das Unglück selbst erlebt haben?\" ist eine Nachfrage bzw. Überleitung. Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Damit ist der Redebeitrag belegfrei und zulässig."
+    },
+    {
+      "turn_index": 47,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.67,
+        "vollstaendig": 0.83
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus dem Fakt-Satz: der damals 25-Jährige, fünf Jahrzehnte später, tiefe Betroffenheit, der zweite schwere Unfall an der Cermisbahn, der als so bedrückend empfunden wurde, dass er wegziehen wollte, und der Militärjet 1998. Der Bezug passt zum Artikelthema (Seilbahnunfall von Cavalese) und zur Frage nach Erlebnisberichten. Es kommt keine zusätzliche Angabe hinzu und keine neue Beziehung zwischen Fakten."
+    },
+    {
+      "turn_index": 48,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.97,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Felix greift die Aussage aus Lenas Beitrag („zweiter schwerer Unfall an der Cermisbahn“) auf, die vom Fakt-Satz gedeckt ist. Die Frage „Was ist damals passiert?“ ist eine reine Nachfrage und bittet um Erklärung. Sie nimmt keine Einzelheit vorweg, die erst die Antwort liefern würde. Der Redebeitrag enthält also nur belegfreie Reaktionen und eine belegte Wiederholung."
+    },
+    {
+      "turn_index": 49,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 50,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.97,
+        "vollstaendig": 0.31
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Reaktion (\"Mir stockt schon wieder der Atem\") und einer Nachfrage (\"Wie viele Menschen sind bei diesem Unfall gestorben?\"). Die Reaktion ist ein Gefühl im Moment und damit belegfrei. Die Frage ist eine Nachfrage nach etwas Neuem. Sie nimmt keine bestimmte Einzelheit vorweg. Dass Menschen gestorben sind, setzt sie zwar voraus, aber nur in der Art einer Überleitungsfrage, bei der es etwas zu erzählen gibt. \"Dieser Unfall\" bezieht sich eindeutig auf den Seilbahnunfall von Cavalese aus dem vorherigen Redebeitrag. Es gibt keine neue Behauptung, die einen Beleg brauchte."
+    },
+    {
+      "turn_index": 51,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt 20 Tote beim Absturz einer Kabine, die auf dieser Luftseilbahn verkehrte. Das Thema des Artikels (Seilbahnunfall von Cavalese, Cermisbahn) macht den Bezug \"dieser Luftseilbahn\" eindeutig, und der Redebeitrag löst ihn korrekt als Luftseilbahn der Cermisbahn auf. Die Antwort passt zu Felix' Frage nach der Zahl der Toten. Es gibt keine zusätzlichen Angaben und keine unbelegten Fragen oder Prämissen."
+    },
+    {
+      "turn_index": 52,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.64
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine Nachfrage. Sie setzt nur voraus, dass es einen Unfall von 1976 gibt; das folgt aus dem Fakt-Satz (Seilbahnunfall von Cavalese am 9. März 1976, Cermisbahn). Eine Einzelheit, Wertung oder Vermutung nimmt die Frage nicht vorweg, auch keine bestimmte Verbindung zu anderen Unfällen, sie fragt nur offen danach. Der Gegenstand ist durch Lenas Beitrag und den Artikel eindeutig."
+    },
+    {
+      "turn_index": 53,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.69,
+        "vollstaendig": 0.81
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus [273023786-0075]: Rückblicke weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone hin, der 2021 geschah und bei dem 14 Menschen starben. Der Gegenstand ist eindeutig, denn der Artikel handelt vom Unfall von Cavalese, den auch Felix nennt. Das „Ja“ beantwortet Felix' Frage passend. Das Wort „andere“ und die Zahl „drei“ im Fakt-Satz werden weggelassen, das ist unproblematisch. Es kommt keine zusätzliche Angabe hinzu."
+    },
+    {
+      "turn_index": 54,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage (Bitte um Erklärung) zu dem von Lena genannten Seilbahnunfall am Monte Mottarone. Sie enthält keine Behauptung und keine Prämisse, die erst die Antwort liefern würde; dass es am Monte Mottarone einen Vorfall gab, wurde im vorherigen Beitrag gesagt und steht im Fakt-Satz. Damit ist sie belegfrei."
+    },
+    {
+      "turn_index": 55,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 56,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 1.0,
+        "vollstaendig": 0.8
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine Nachfrage, ob jemand überlebt hat. Sie setzt nur voraus, dass es einen Absturz gab, und der wurde im vorherigen Beitrag genannt und steht im Fakt-Satz. Sie nimmt keine Einzelheit, Wertung oder Vermutung vorweg, die erst die Antwort liefert. Der Beitrag ist damit eine belegfreie Reaktion und enthält keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 57,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 58,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.74
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Behauptung. \"Das ist erschütternd.\" ist ein Gefühl im Moment, also eine Reaktion. \"Was steckt denn dahinter?\" ist eine offene Nachfrage und nimmt keine Einzelheit, Wertung oder Vermutung vorweg. Fakt-IDs sind daher nicht nötig."
+    },
+    {
+      "turn_index": 59,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.43,
+        "vollstaendig": 0.85
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz \"Auch dieser resultierte aus einer bewusst (und häufig) außer Betrieb genommenen Sicherheitsvorrichtung\" steht im Artikel zum Unfall von Cavalese 1976. \"Dieser\" meint dort laut Kontext den Unfall am Monte Mottarone von 2021, auf den die Rückblicke hinweisen. Lena löst den Bezug auf, indem sie \"Monte Mottarone\" nennt, und das ist erlaubt. Aussage und Fakt meinen denselben Gegenstand, und \"Sie war bewusst und häufig außer Betrieb genommen worden\" gibt den Fakt wieder. Das einleitende \"Auch\" ist durch den Fakt gedeckt, weil \"auch dieser\" eine Parallele zu einem anderen Unfall nennt. Zusätzliche Angaben macht der Redebeitrag nicht."
+    },
+    {
+      "turn_index": 60,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.59
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Faktenbehauptung. \"Das gibt mir zu denken\" ist ein Gefühl im Moment bzw. eine Aussage über sich selbst, und die Bitte um eine Zusammenfassung ist eine Nachfrage/Überleitung ohne vorweggenommene Einzelheit. Fakt-IDs sind daher nicht nötig."
+    },
+    {
+      "turn_index": 61,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.98,
+        "aussage_3": 0.99,
+        "aussage_4": 0.99,
+        "aussage_5": 0.99,
+        "aussage_6": 0.99,
+        "aussage_7": 0.98,
+        "aussage_8": 0.97,
+        "vollstaendig": 0.52
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Datum, Ort und Absturz der Cermisbahn-Kabine (0000), schwerster Luftseilbahnunfall (0001), häufige Überbrückung des Sicherheitssystems auch diesmal (0017), Abnutzungsspuren am Schlüssel (0037), Anmerkung der Richter (0043), Freispruch der Beamten (0042), gesellschaftliche Isolation des Seilbahnführers nach Untersuchungshaft und Haftstrafe (0062), Ähnlichkeit zum Monte-Mottarone-Unglück 2021 und die bewusst und häufig außer Betrieb genommene Sicherheitsvorrichtung (0075, 0076). „Rückblicke\" und „dieser Unfall\" sind eindeutig aufgelöst. Die Einleitung „Gern.\" ist eine belegfreie Reaktion. Es gibt keine Fragen und keine zusätzlichen Angaben."
+    }
+  ],
+  "used_fact_ids": [
+    "273023786-0000",
+    "273023786-0001",
+    "273023786-0012",
+    "273023786-0031",
+    "273023786-0030",
+    "270734564-0000",
+    "273023786-0029",
+    "273023786-0035",
+    "273023786-0017",
+    "273023786-0013",
+    "273023786-0061",
+    "273023786-0018",
+    "273023786-0019",
+    "273023786-0020",
+    "273023786-0023",
+    "273023786-0026",
+    "273023786-0011",
+    "273023786-0037",
+    "273023786-0043",
+    "273023786-0042",
+    "273023786-0055",
+    "272177420-0002",
+    "273023786-0046",
+    "273023786-0062",
+    "273023786-0066",
+    "273066385-0000",
+    "273066385-0001",
+    "273023786-0075",
+    "272016608-0000",
+    "272016608-0001",
+    "273023786-0076"
+  ],
+  "cascade_checks": [
+    {
+      "conversation": 1,
+      "turn_index": 20,
+      "p": 0.02,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "jev",
+      "reason": null
+    },
+    {
+      "conversation": 2,
+      "turn_index": 21,
+      "p": 0.56,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung enthält dieselbe Aussage: Die beiden Stahlseile schliffen aufeinander, dadurch wurde das Tragseil zunehmend beschädigt, und etwa eine Minute später riss es (das Tragseil). Das Wort „Dann“ gibt nur eine zeitliche Einordnung und ändert den Inhalt nicht wesentlich. Zahlen und Zusammenhänge stimmen überein."
+    },
+    {
+      "conversation": 2,
+      "turn_index": 31,
+      "p": 0.67,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "In der neuen Fassung fehlt, dass es sich um den Bereich der verlangsamten Fahrt handelt; es heißt nur „einen Bereich“. Dadurch ist die Aussage nicht mehr vollständig und nicht gleich wiedergegeben. Die übrigen Angaben (Präsident, Dienstleiter, technischer Direktor, 220 auf 134 Meter, Verkürzung der Fahrdauer, Jahr vor dem Unfall) stehen auch in der neuen Fassung."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 33,
+      "p": 0.94,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Alle drei Aussagen stehen unverändert in der neuen Fassung: die Abnutzungsspuren am Schlüssel als Beleg für häufigen Missbrauch, die überhöhte Fahrgeschwindigkeit der Kabine als Ursache des Seilüberschlags (im Konjunktiv) und das Nahelegen der Verheimlichung von Überbrückung und Telefonat durch Verantwortliche der Seilbahn. Nur das Wort „Außerdem“ fehlt, was den Inhalt nicht ändert."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 36,
+      "p": 0.98,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "jev",
+      "reason": null
+    },
+    {
+      "conversation": 3,
+      "turn_index": 45,
+      "p": 0.81,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung enthält alle Elemente der vorherigen: Untersuchungshaft, dreijährige Haftstrafe, Entlassung nach neun Monaten, danach weitgehende gesellschaftliche Isolation und nach eigenem Bekunden anhaltende Stigmatisierung. Es gibt nur geringfügige sprachliche Abweichungen (\"zunächst in Untersuchungshaft\" statt \"kam in Untersuchungshaft\") ohne inhaltliche Änderung."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 59,
+      "p": 0.89,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ist wortgleich mit der vorherigen Fassung und enthält damit die Aussage vollständig: Der Unfall am Monte Mottarone resultierte aus einer Sicherheitsvorrichtung, die bewusst und häufig außer Betrieb genommen worden war."
+    }
+  ],
+  "conversation": 3,
+  "superseded_judgements": [
+    {
+      "conversation": 1,
+      "turn_index": 19,
+      "version": 0,
+      "replaced_by": 0,
+      "judgement": {
+        "turn_index": 19,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.81,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.18
+        },
+        "jev_error": null,
+        "reason": "Der Fakt-Satz nennt den Gegenstand nur mit „Er“. Dass dieser „Er“ der Elektriker aus Bozen ist, steht allein im Kontext, der als nicht belegt gilt. Die Auflösung des Bezugsworts zu „Der Elektriker aus Bozen“ ist an sich erlaubt, weil der Kontext den Gegenstand so bestimmt. Die Aussage trifft aber auf die vorherige Frage („Hatte er für diese Aufgabe eine Ausbildung?“) zu, die keinen Namen nennt. Zuhörer wüssten ohne den Kontext nicht, wer gemeint ist. Der Fakt-Satz selbst belegt „Elektriker“ und „aus Bozen“ nicht. Diese Angaben stehen nur im Kontext und sind deshalb nicht belegt."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 20,
+      "version": 0,
+      "replaced_by": 1,
+      "judgement": {
+        "turn_index": 20,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.8,
+          "vollstaendig": 0.87
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag besteht aus einer Reaktion (\"Puh.\") und einer Nachfrage (\"Was weiß man über diesen Schlüssel?\"). Die Nachfrage bezieht sich auf den im vorherigen Redebeitrag genannten Schlüssel und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Sie ist daher belegfrei. Es werden keine neuen Behauptungen aufgestellt."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 20,
+      "version": 0,
+      "replaced_by": 2,
+      "judgement": {
+        "turn_index": 20,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15 und 16 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 21,
+      "version": 0,
+      "replaced_by": 3,
+      "judgement": {
+        "turn_index": 21,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.97
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 21,
+      "version": 1,
+      "replaced_by": 4,
+      "judgement": {
+        "turn_index": 21,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15 und 16 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 30,
+      "version": 0,
+      "replaced_by": 5,
+      "judgement": {
+        "turn_index": 30,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.59
+        },
+        "jev_error": null,
+        "reason": "Die Frage \"Wie wurde die Bahn im Jahr vor dem Unfall betrieben?\" setzt als Tatsache voraus, dass die Bahn im Jahr vor dem Unfall betrieben wurde und dass es dazu etwas Bestimmtes zu berichten gibt. Der Fakt-Satz nennt nur den Unfall am 9. März 1976 mit 43 Personen in der Cermisbahn-Kabine. Zum Betrieb im Vorjahr steht darin nichts. Das ist mehr als eine allgemeine Nachfrage oder Überleitung, die Prämisse ist nicht belegt. Die Reaktion \"Interessant\" und die Bitte, die Hintergründe zu verstehen, sind dagegen belegfrei."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 31,
+      "version": 0,
+      "replaced_by": 6,
+      "judgement": {
+        "turn_index": 31,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.79
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Ersuchen des Präsidenten der Cermisbahn, mehr Personen zu transportieren, Verkürzung durch Dienstleiter (capo servizio) und technischen Direktor von 220 auf 134 Meter, zur Verkürzung der Fahrdauer, bereits im Jahr vor dem Unfall. \"Bereich der verlangsamten Fahrt\" löst das Bezugswort \"diesen Bereich\" gemäß Kontext korrekt auf (Bereich der Stützen mit vorgeschriebener verlangsamter Fahrt). Keine zusätzlichen Angaben, keine Fragen im Redebeitrag."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 32,
+      "version": 0,
+      "replaced_by": 7,
+      "judgement": {
+        "turn_index": 32,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15 und 16 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 33,
+      "version": 0,
+      "replaced_by": 8,
+      "judgement": {
+        "turn_index": 33,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 35,
+      "version": 0,
+      "replaced_by": 9,
+      "judgement": {
+        "turn_index": 35,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.83
+        },
+        "jev_error": null,
+        "reason": "Die Aussage zu den Richtern ist durch den Fakt-Satz gedeckt. Der Einstieg „Ja“ beantwortet Felix' Frage „Gab es später ein Gerichtsverfahren?“ aber bejahend und behauptet damit, dass ein Gerichtsverfahren stattgefunden hat. Der Fakt-Satz sagt nur, dass Richter etwas anmerkten, und nennt weder ein Verfahren noch dessen Zeitpunkt („später“). Dass „die Richter … dabei“ in einem Gerichtsverfahren etwas anmerkten, ist eine zusätzliche Angabe, die aus dem Fakt-Satz nicht folgt."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 36,
+      "version": 0,
+      "replaced_by": 10,
+      "judgement": {
+        "turn_index": 36,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "vollstaendig": 0.91
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag ist eine Nachfrage (\"Wurde auch jemand von den Behörden belangt?\"), die an das zuvor Gesagte über Gerichtsurteil und Prüfung anknüpft. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, die erst die Antwort liefern würde, und enthält keine Behauptung. Daher sind keine Fakt-IDs nötig."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 44,
+      "version": 0,
+      "replaced_by": 11,
+      "judgement": {
+        "turn_index": 44,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273023786-0013 wurde schon in Redebeitrag 17 und 18 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 44,
+      "version": 1,
+      "replaced_by": 12,
+      "judgement": {
+        "turn_index": 44,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "vollstaendig": 0.71
+        },
+        "jev_error": null,
+        "reason": "Die Frage \"Was geschah mit dem Seilbahnführer nach dem Unglück?\" setzt voraus, dass es einen Seilbahnführer gab und dass das Unglück eine Seilbahn betraf. Das sagt weder Lenas vorheriger Redebeitrag noch ein Fakt-Satz, denn es sind keine Fakten zitiert. Die Frage führt damit eine neue Person als Tatsache ein, statt nur allgemein nach dem Fortgang zu fragen."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 44,
+      "version": 2,
+      "replaced_by": 13,
+      "judgement": {
+        "turn_index": 44,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273023786-0013 wurde schon in Redebeitrag 17 und 18 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 45,
+      "version": 0,
+      "replaced_by": 14,
+      "judgement": {
+        "turn_index": 45,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 58,
+      "version": 0,
+      "replaced_by": 15,
+      "judgement": {
+        "turn_index": 58,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273023786-0075 wurde schon in Redebeitrag 53 und 54 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 59,
+      "version": 0,
+      "replaced_by": 16,
+      "judgement": {
+        "turn_index": 59,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.33,
+          "vollstaendig": 0.77
+        },
+        "jev_error": null,
+        "reason": "Der Fakt-Satz sagt, dass der Unfall (laut Kontext der am Monte Mottarone) aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung resultierte. Lena löst das Bezugswort „dieser“ korrekt zu „Unfall am Monte Mottarone“ auf. Das „Auch“ passt zu Felix' Frage nach der Ähnlichkeit zu Cavalese. Es kommt keine zusätzliche Angabe hinzu."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 61,
+      "version": 0,
+      "replaced_by": 17,
+      "judgement": {
+        "turn_index": 61,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "aussage_3": 0.99,
+          "aussage_4": 0.99,
+          "aussage_5": 0.99,
+          "aussage_6": 0.99,
+          "aussage_7": 0.98,
+          "aussage_8": 0.99,
+          "aussage_9": 0.99,
+          "aussage_10": 0.97,
+          "vollstaendig": 0.64
+        },
+        "jev_error": null,
+        "reason": "Die Aussage „Das Verfahren wurde in zweiter Instanz wegen Verjährung eingestellt“ steht direkt nach dem Freispruch der Beamten. Zuhörer beziehen sie deshalb auf deren Verfahren. Der Fakt [273023786-0055] sagt aber nur „das Verfahren“. Laut Kontext meint er ein anderes Verfahren, das in erster Instanz 1985 „ebenfalls“ mit einer Verurteilung endete. Der Gegenstand ist also nicht eindeutig, und die Aussage ist so nicht belegt. Die übrigen Aussagen folgen aus den Fakt-Sätzen."
+      }
+    }
+  ]
+}

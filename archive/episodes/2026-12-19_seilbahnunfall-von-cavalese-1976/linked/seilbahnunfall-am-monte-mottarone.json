@@ -1,0 +1,59 @@
+{
+  "title": "Seilbahnunfall am Monte Mottarone",
+  "revid": 272016608,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-09T14:23:18Z",
+  "fetched_at": "2026-12-19T09:14:19Z",
+  "categories": [
+    "Kategorie:Kriminalfall 2021",
+    "Kategorie:Kriminalfall in Italien",
+    "Kategorie:Seilbahnunfall",
+    "Kategorie:Stresa",
+    "Kategorie:Verkehrsunglück 2021",
+    "Kategorie:Verkehrsunglück in Italien"
+  ],
+  "intro_wikitext": "Beim '''Seilbahnunfall am Monte Mottarone''' stürzte am 23. Mai 2021, einem Pfingstsonntag, nach dem Riss eines [[Zugseil]]s sowie deaktivierten Fangbremsen die Kabine Nr. 3<ref>{{Internetquelle |url=https://www.zdf.de/uri/6af83c01-6a90-487b-adc5-8322ecd9fa37 |titel=Seilbahnunglück: Sicherheitsmängel lange vertuscht? |sprache=de |abruf=2021-06-05}}</ref> der [[Seilbahn Stresa–Monte Mottarone]] ab. 14 Menschen starben bei diesem Unglück, ein Kind überlebte schwer verletzt.",
+  "segments": [
+    {
+      "id": "272016608-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Beim '''Seilbahnunfall am Monte Mottarone''' stürzte am 23. Mai 2021, einem Pfingstsonntag, nach dem Riss eines [[Zugseil]]s sowie deaktivierten Fangbremsen die Kabine Nr. 3<ref>{{Internetquelle |url=https://www.zdf.de/uri/6af83c01-6a90-487b-adc5-8322ecd9fa37 |titel=Seilbahnunglück: Sicherheitsmängel lange vertuscht? |sprache=de |abruf=2021-06-05}}</ref> der [[Seilbahn Stresa–Monte Mottarone]] ab.",
+      "plain": null
+    },
+    {
+      "id": "272016608-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "14 Menschen starben bei diesem Unglück, ein Kind überlebte schwer verletzt.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272016608,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272016608-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Beim Seilbahnunfall am Monte Mottarone stürzte am 23. Mai 2021, einem Pfingstsonntag, nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nr. 3 der Seilbahn Stresa–Monte Mottarone ab.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272016608-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272016608-0000"
+        ],
+        "plain": "14 Menschen starben bei diesem Unglück, ein Kind überlebte schwer verletzt.",
+        "context_plain": [
+          "Beim Seilbahnunfall am Monte Mottarone stürzte am 23. Mai 2021, einem Pfingstsonntag, nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nr. 3 der Seilbahn Stresa–Monte Mottarone ab."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

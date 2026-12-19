@@ -1,0 +1,124 @@
+{
+  "title": "Verjährung",
+  "revid": 272177420,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-15T09:35:46Z",
+  "fetched_at": "2026-12-19T09:14:19Z",
+  "categories": [
+    "Kategorie:Privatrecht",
+    "Kategorie:Strafrecht"
+  ],
+  "intro_wikitext": "{{Begriffsklärungshinweis}}\n'''Verjährung''' ist im [[Zivilrecht]] der durch den Ablauf einer bestimmten [[Frist]] bewirkte Verlust der Möglichkeit, einen bestehenden Anspruch durchzusetzen. Im öffentlichen Recht führt die Verjährung in der Regel zum Erlöschen des Anspruchs. Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar, das heißt, die Straftat kann nicht mehr verfolgt werden. Tritt die Vollstreckungsverjährung ein, kann die Strafe nicht mehr vollstreckt werden.\n\nBereits das römische Recht kannte die Verjährung als [[longi temporis praescriptio]].<ref>Liebs/Lehmann/Strobel, \"Lateinische Rechtsregeln und Rechtssprichwörter\", 3. Auflage 1983, geben unter dem Stichwort \"Verjährung\" eine Vielzahl lateinischer Rechtsregeln an</ref> Mitte des 17. Jahrhunderts wurde die strafrechtliche Verjährung mit der Begründung gerechtfertigt: «propter libertatem subditorum, ne semper de iure suo dubitentur» (''zum Schutz der Freiheit der Untertanen, damit sie nicht ständig über ihre Rechtsstellung im Ungewissen bleiben'').<ref>Zuffus, [https://www.google.it/books/edition/TRACTATVS_DE_CRIMINALIS_PROCESSVS_LEGITI/gJe4ggUWb98C?hl=it&gbpv=1&dq=inauthor:%22Johannes+Zuffus%22&printsec=frontcover ''De criminali processus legitimatione'', Romae, 1665, q.93, n. 23] (p. 137).</ref>\n\nZu landesspezifischen Details siehe:\n* [[Verjährung (Deutschland)]]\n* [[Verjährung (Österreich)]]\n* [[Verjährung (Schweiz)]]",
+  "segments": [
+    {
+      "id": "272177420-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Verjährung''' ist im [[Zivilrecht]] der durch den Ablauf einer bestimmten [[Frist]] bewirkte Verlust der Möglichkeit, einen bestehenden Anspruch durchzusetzen.",
+      "plain": null
+    },
+    {
+      "id": "272177420-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im öffentlichen Recht führt die Verjährung in der Regel zum Erlöschen des Anspruchs.",
+      "plain": null
+    },
+    {
+      "id": "272177420-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar, das heißt, die Straftat kann nicht mehr verfolgt werden.",
+      "plain": null
+    },
+    {
+      "id": "272177420-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Tritt die Vollstreckungsverjährung ein, kann die Strafe nicht mehr vollstreckt werden.",
+      "plain": null
+    },
+    {
+      "id": "272177420-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Bereits das römische Recht kannte die Verjährung als [[longi temporis praescriptio]].<ref>Liebs/Lehmann/Strobel, \"Lateinische Rechtsregeln und Rechtssprichwörter\", 3. Auflage 1983, geben unter dem Stichwort \"Verjährung\" eine Vielzahl lateinischer Rechtsregeln an</ref>",
+      "plain": null
+    },
+    {
+      "id": "272177420-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Mitte des 17. Jahrhunderts wurde die strafrechtliche Verjährung mit der Begründung gerechtfertigt: «propter libertatem subditorum, ne semper de iure suo dubitentur» (''zum Schutz der Freiheit der Untertanen, damit sie nicht ständig über ihre Rechtsstellung im Ungewissen bleiben'').<ref>Zuffus, [https://www.google.it/books/edition/TRACTATVS_DE_CRIMINALIS_PROCESSVS_LEGITI/gJe4ggUWb98C?hl=it&gbpv=1&dq=inauthor:%22Johannes+Zuffus%22&printsec=frontcover ''De criminali processus legitimatione'', Romae, 1665, q.93, n. 23] (p. 137).</ref>",
+      "plain": null
+    },
+    {
+      "id": "272177420-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "Zu landesspezifischen Details siehe:",
+      "plain": null
+    },
+    {
+      "id": "272177420-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "[[Verjährung (Deutschland)]]",
+      "plain": null
+    },
+    {
+      "id": "272177420-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "[[Verjährung (Österreich)]]",
+      "plain": null
+    },
+    {
+      "id": "272177420-0009",
+      "type": "sentence",
+      "section": "",
+      "raw": "[[Verjährung (Schweiz)]]",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272177420,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272177420-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar, das heißt, die Straftat kann nicht mehr verfolgt werden.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272177420-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272177420-0002"
+        ],
+        "plain": "Tritt die Vollstreckungsverjährung ein, kann die Strafe nicht mehr vollstreckt werden.",
+        "context_plain": [
+          "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar, das heißt, die Straftat kann nicht mehr verfolgt werden."
+        ]
+      },
+      {
+        "segment_id": "272177420-0005",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Mitte des 17. Jahrhunderts wurde die strafrechtliche Verjährung mit der Begründung gerechtfertigt: «propter libertatem subditorum, ne semper de iure suo dubitentur» (zum Schutz der Freiheit der Untertanen, damit sie nicht ständig über ihre Rechtsstellung im Ungewissen bleiben).",
+        "context_plain": []
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "272177420-0004",
+        "reason": "context_invalid"
+      }
+    ]
+  }
+}

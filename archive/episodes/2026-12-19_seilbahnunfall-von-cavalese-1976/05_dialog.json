@@ -1,0 +1,4036 @@
+{
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "Felix",
+      "text": "Lena, bevor wir tief einsteigen: Worum geht es bei unserem Thema heute eigentlich?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 1,
+      "speaker": "Lena",
+      "text": "Heute geht es um den Seilbahnunfall von Cavalese am neunten März neunzehnhundertsechsundsiebzig. In den italienischen Alpen stürzte damals eine Kabine der Cermisbahn ab. Sie war mit dreiundvierzig Personen besetzt. Zweiundvierzig Menschen starben, eine Person wurde schwer verletzt. Bis heute ist das der schwerste Unfall einer Luftseilbahn.",
+      "fact_ids": [
+        "273023786-0000",
+        "273023786-0001"
+      ],
+      "statements": [
+        {
+          "text": "Beim Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        },
+        {
+          "text": "Es gab 42 Tote und eine Schwerverletzte.",
+          "fact_ids": [
+            "273023786-0001"
+          ]
+        },
+        {
+          "text": "Bis heute ist dies der schwerste Unfall einer Luftseilbahn.",
+          "fact_ids": [
+            "273023786-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "Felix",
+      "text": "Das ist erschütternd. Wie voll war diese Kabine an dem Tag eigentlich?",
+      "fact_ids": [
+        "273023786-0000"
+      ],
+      "statements": [
+        {
+          "text": "Eine Kabine der Cermisbahn stürzte ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "Lena",
+      "text": "Am Unfalltag fuhr um siebzehn Uhr zwanzig eine Kabine talwärts. Sie war für insgesamt einundvierzig Personen zugelassen. Besetzt war sie mit zweiundvierzig Fahrgästen und dem Kabinenführer.",
+      "fact_ids": [
+        "273023786-0012"
+      ],
+      "statements": [
+        {
+          "text": "Am Unfalltag fuhr um 17:20 Uhr eine Kabine talwärts.",
+          "fact_ids": [
+            "273023786-0012"
+          ]
+        },
+        {
+          "text": "Die Kabine war für insgesamt 41 Personen zugelassen.",
+          "fact_ids": [
+            "273023786-0012"
+          ]
+        },
+        {
+          "text": "Besetzt war die Kabine mit 42 Fahrgästen und dem Kabinenführer.",
+          "fact_ids": [
+            "273023786-0012"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "Felix",
+      "text": "Hat diese Besetzung den Absturz verursacht, oder war etwas anderes im Spiel?",
+      "fact_ids": [
+        "273023786-0012"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine war mit 42 Fahrgästen und dem Kabinenführer besetzt.",
+          "fact_ids": [
+            "273023786-0012"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "Lena",
+      "text": "Eine Überlastung durch die überbesetzte Kabine galt als ausgeschlossen. Der Grund war, dass viele der Passagiere Jugendliche oder Kinder waren.",
+      "fact_ids": [
+        "273023786-0031"
+      ],
+      "statements": [
+        {
+          "text": "Eine Überlastung durch die überbesetzte Kabine galt als ausgeschlossen, da viele der Passagiere Jugendliche oder Kinder waren.",
+          "fact_ids": [
+            "273023786-0031"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "Felix",
+      "text": "Verstehe. Dann schauen wir auf die Technik. Wie gut war die Bahn in Schuss?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 7,
+      "speaker": "Lena",
+      "text": "Das Tragseil der Bahn muss eine dreieinhalbfache Sicherheit gegenüber seiner maximalen Betriebslast aufweisen. Es war mit dreißig Jahren Garantie versehen. Außerdem wurde es zwei Wochen vor dem Unfall behördlich kontrolliert. Dabei wurde es für in Ordnung befunden.",
+      "fact_ids": [
+        "273023786-0030"
+      ],
+      "statements": [
+        {
+          "text": "Das Tragseil der Bahn muss eine 3,5-fache Sicherheit gegenüber seiner maximalen Betriebslast aufweisen.",
+          "fact_ids": [
+            "273023786-0030"
+          ]
+        },
+        {
+          "text": "Das Tragseil war mit 30 Jahren Garantie versehen.",
+          "fact_ids": [
+            "273023786-0030"
+          ]
+        },
+        {
+          "text": "Das Tragseil war zwei Wochen vor dem Unfall behördlich kontrolliert und für in Ordnung befunden worden.",
+          "fact_ids": [
+            "273023786-0030"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "Felix",
+      "text": "Was bedeutet diese Sicherheit beim Tragseil technisch genau?",
+      "fact_ids": [
+        "273023786-0030"
+      ],
+      "statements": [
+        {
+          "text": "Das Tragseil muss eine Sicherheit gegenüber seiner maximalen Betriebslast aufweisen.",
+          "fact_ids": [
+            "273023786-0030"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "Lena",
+      "text": "Man spricht vom Sicherheitsfaktor in der technischen Mechanik. Er wird auch Sicherheitszahl oder Sicherheitskoeffizient genannt. Er gibt an, um welchen Faktor die Versagensgrenze eines Bauwerks, Bauteils oder Materials höher ausgelegt wird. Und zwar höher, als sie aufgrund einer theoretischen Ermittlung sein müsste. Eine solche Ermittlung ist zum Beispiel eine statische Berechnung.",
+      "fact_ids": [
+        "270734564-0000"
+      ],
+      "statements": [
+        {
+          "text": "Der Sicherheitsfaktor in der technischen Mechanik wird auch Sicherheitszahl oder Sicherheitskoeffizient genannt.",
+          "fact_ids": [
+            "270734564-0000"
+          ]
+        },
+        {
+          "text": "Er gibt an, um welchen Faktor die Versagensgrenze eines Bauwerks, Bauteils oder Materials höher ausgelegt wird, als sie aufgrund theoretischer Ermittlung, zum Beispiel einer statischen Berechnung, sein müsste.",
+          "fact_ids": [
+            "270734564-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "Felix",
+      "text": "Danke für die Erklärung. Und was ist dann an dem Tag passiert?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 11,
+      "speaker": "Lena",
+      "text": "Anfangs war unklar, wie es zu einem Riss des Tragseils kommen konnte. Ein solcher Riss war zuvor in Europa noch nie vorgekommen.",
+      "fact_ids": [
+        "273023786-0029"
+      ],
+      "statements": [
+        {
+          "text": "Anfangs war unklar, wie es zu einem Riss des Tragseils kommen konnte.",
+          "fact_ids": [
+            "273023786-0029"
+          ]
+        },
+        {
+          "text": "Ein solcher Riss des Tragseils war zuvor in Europa noch nie vorgekommen.",
+          "fact_ids": [
+            "273023786-0029"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "Felix",
+      "text": "Spannend. Wie ist man dem Rätsel dann auf die Spur gekommen?",
+      "fact_ids": [
+        "273023786-0029"
+      ],
+      "statements": [
+        {
+          "text": "Anfangs war unklar, wie es zum Riss des Tragseils kommen konnte.",
+          "fact_ids": [
+            "273023786-0029"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "speaker": "Lena",
+      "text": "Wichtige erste Hinweise auf die Unfallursache waren Beschädigungen am Tragseil, die als Kerben erkennbar waren. Außerdem gab es Funken, die davonsprühten. Ein Mitarbeiter hatte sie unmittelbar vor dem Absturz an den Seilen beobachtet.",
+      "fact_ids": [
+        "273023786-0035"
+      ],
+      "statements": [
+        {
+          "text": "Wichtige erste Hinweise auf die Unfallursache waren als Kerben erkennbare Beschädigungen am Tragseil.",
+          "fact_ids": [
+            "273023786-0035"
+          ]
+        },
+        {
+          "text": "Ebenfalls wichtige erste Hinweise waren davonsprühende Funken, die ein Mitarbeiter unmittelbar vor dem Absturz an den Seilen beobachtet hatte.",
+          "fact_ids": [
+            "273023786-0035"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "speaker": "Felix",
+      "text": "Das sind erste Spuren. Wie war die Bahn an diesem Tag eigentlich abgesichert?",
+      "fact_ids": [
+        "273023786-0035"
+      ],
+      "statements": [
+        {
+          "text": "Kerben am Tragseil und Funken an den Seilen waren wichtige erste Hinweise auf die Unfallursache.",
+          "fact_ids": [
+            "273023786-0035"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "speaker": "Lena",
+      "text": "Das Sicherheitssystem wurde schon zuvor häufig vom Seilbahnführer überbrückt. Auch diesmal geschah das, und zwar nach einer telefonischen Anweisung des stellvertretenden Dienstleiters. Danach wurde die Bahn wieder angefahren.",
+      "fact_ids": [
+        "273023786-0017"
+      ],
+      "statements": [
+        {
+          "text": "Das Sicherheitssystem wurde schon zuvor häufig von dem Seilbahnführer überbrückt.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        },
+        {
+          "text": "Auch diesmal wurde es nach einer telefonischen Anweisung des stellvertretenden Dienstleiters von dem Seilbahnführer überbrückt.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        },
+        {
+          "text": "Die Bahn wurde wieder angefahren.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "speaker": "Felix",
+      "text": "Das lässt mich nicht los. Wer war eigentlich dieser Seilbahnführer, der das Sicherheitssystem überbrückt hat?",
+      "fact_ids": [
+        "273023786-0017"
+      ],
+      "statements": [
+        {
+          "text": "Der Seilbahnführer überbrückte das Sicherheitssystem.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "speaker": "Lena",
+      "text": "Für den unteren Abschnitt hatte der Dienstleiter an diesem Tag einen Seilbahnführer bestimmt. Es war ein sechsunddreißigjähriger Elektriker der Post aus Bozen. Er hatte sich für Hilfstätigkeiten für die Cermisbahn bei seinem eigentlichen Arbeitgeber krankgemeldet. Die Führung der oberen Seilbahn hatte der stellvertretende Dienstleiter übernommen.",
+      "fact_ids": [
+        "273023786-0013"
+      ],
+      "statements": [
+        {
+          "text": "Für den unteren Abschnitt war als Seilbahnführer durch den Dienstleiter ein 36-jähriger Elektriker der Post aus Bozen bestimmt worden.",
+          "fact_ids": [
+            "273023786-0013"
+          ]
+        },
+        {
+          "text": "Dieser Elektriker hatte sich für Hilfstätigkeiten für die Cermisbahn bei seinem eigentlichen Arbeitgeber krankgemeldet.",
+          "fact_ids": [
+            "273023786-0013"
+          ]
+        },
+        {
+          "text": "Die Führung der oberen Seilbahn hatte der stellvertretende Dienstleiter übernommen.",
+          "fact_ids": [
+            "273023786-0013"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "speaker": "Felix",
+      "text": "Hatte er für diese Aufgabe eine Ausbildung?",
+      "fact_ids": [
+        "273023786-0013"
+      ],
+      "statements": [
+        {
+          "text": "Ein Elektriker der Post aus Bozen wurde als Seilbahnführer für den unteren Abschnitt bestimmt.",
+          "fact_ids": [
+            "273023786-0013"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "speaker": "Lena",
+      "text": "Der Seilbahnführer versuchte dreizehn Tage nach dem Unfall, die für die Seilbahnführung erforderlich werdende Zertifizierung zu erlangen. Das tat er auf Veranlassung der Betreibergesellschaft der Cermisbahn. Die Prüfung bestand er jedoch nicht.",
+      "fact_ids": [
+        "273023786-0061"
+      ],
+      "statements": [
+        {
+          "text": "Der Seilbahnführer versuchte 13 Tage nach dem Unfall auf Veranlassung der Betreibergesellschaft der Cermisbahn, die erforderlich werdende Zertifizierung für die Seilbahnführung zu erlangen, bestand die Prüfung jedoch nicht.",
+          "fact_ids": [
+            "273023786-0061"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "speaker": "Felix",
+      "text": "Hm, verstehe. Gehen wir noch einmal zurück zum Unglückstag selbst. Wie ging es dort weiter?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 21,
+      "speaker": "Lena",
+      "text": "Dann schliffen die beiden Stahlseile aufeinander. Dadurch wurde das Tragseil zunehmend beschädigt. Etwa eine Minute später riss es.",
+      "fact_ids": [
+        "273023786-0018"
+      ],
+      "statements": [
+        {
+          "text": "Die beiden Stahlseile schliffen aufeinander, bis etwa eine Minute später das dadurch zunehmend beschädigte Tragseil riss.",
+          "fact_ids": [
+            "273023786-0018"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "speaker": "Felix",
+      "text": "Wahnsinn. Und was geschah dann mit der Kabine selbst?",
+      "fact_ids": [
+        "273023786-0000",
+        "273023786-0018"
+      ],
+      "statements": [
+        {
+          "text": "Eine Kabine der Cermisbahn stürzte ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        },
+        {
+          "text": "Das Tragseil riss.",
+          "fact_ids": [
+            "273023786-0018"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "speaker": "Lena",
+      "text": "Die Kabine stürzte je nach Bericht dreißig Meter oder mehr in die Tiefe. Beim Aufprall auf einem Steilhang wurde sie von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+      "fact_ids": [
+        "273023786-0019"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine stürzte je nach Bericht 30 Meter oder mehr in die Tiefe und wurde beim Aufprall auf einem Steilhang von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+          "fact_ids": [
+            "273023786-0019"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "speaker": "Felix",
+      "text": "Furchtbar. Und wie ging es nach diesem Aufprall weiter?",
+      "fact_ids": [
+        "273023786-0019"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine prallte auf einen Steilhang auf.",
+          "fact_ids": [
+            "273023786-0019"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "speaker": "Lena",
+      "text": "Die Kabine überschlug sich auf dem Hang mehrmals. Durch das Zugseil wurde sie noch etwa hundert Meter weitergeschleift.",
+      "fact_ids": [
+        "273023786-0020"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine überschlug sich auf dem Hang mehrmals und wurde durch das Zugseil noch etwa 100 Meter weitergeschleift.",
+          "fact_ids": [
+            "273023786-0020"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "speaker": "Felix",
+      "text": "Mir stockt der Atem. Was geschah mit den Menschen, die in dieser Kabine waren?",
+      "fact_ids": [
+        "273023786-0000"
+      ],
+      "statements": [
+        {
+          "text": "In der abgestürzten Kabine der Cermisbahn befanden sich Personen.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "speaker": "Lena",
+      "text": "Die Einsatzkräfte konnten zweiundvierzig Personen nur noch tot oder sterbend bergen. Eine vierzehnjährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+      "fact_ids": [
+        "273023786-0023"
+      ],
+      "statements": [
+        {
+          "text": "Die Einsatzkräfte konnten 42 Personen nur noch tot oder sterbend bergen; eine 14-jährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+          "fact_ids": [
+            "273023786-0023"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "speaker": "Felix",
+      "text": "Das ist schwer auszuhalten. Gab es nach dem Absturz noch etwas Ungewöhnliches?",
+      "fact_ids": [
+        "273023786-0000"
+      ],
+      "statements": [
+        {
+          "text": "Eine Kabine der Cermisbahn stürzte ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "speaker": "Lena",
+      "text": "Eine Verwechslung bei der Identifizierung der Verunglückten führte zu einer groß angelegten Suche. Gesucht wurde ein zunächst vermisster Venezianer. Bei dieser Suche wurden auch Hubschrauber eingesetzt.",
+      "fact_ids": [
+        "273023786-0026"
+      ],
+      "statements": [
+        {
+          "text": "Eine Verwechslung bei der Identifizierung der Verunglückten führte zu einer groß angelegten Suche nach einem zunächst vermissten Venezianer, bei der auch Hubschrauber eingesetzt wurden.",
+          "fact_ids": [
+            "273023786-0026"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "speaker": "Felix",
+      "text": "Danke dir. Was weiß man noch über die Bahn selbst?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 31,
+      "speaker": "Lena",
+      "text": "Der Dienstleiter, auf Italienisch capo servizio, und der technische Direktor reduzierten schon im Jahr vor dem Unfall einen Bereich der Strecke. Es ist der Bereich, in dem die Kabine langsamer fahren musste. Sie kürzten ihn von zweihundertzwanzig auf einhundertvierunddreißig Meter. Das sollte die Fahrdauer verkürzen. Der Präsident der Cermisbahn hatte darum ersucht, damit mehr Personen transportiert werden konnten.",
+      "fact_ids": [
+        "273023786-0011"
+      ],
+      "statements": [
+        {
+          "text": "Auf Ersuchen des Präsidenten der Cermisbahn reduzierten der Dienstleiter (capo servizio) und der technische Direktor schon im Jahr vor dem Unfall den Bereich der verlangsamten Fahrt von zweihundertzwanzig auf einhundertvierunddreißig Meter, um mehr Personen transportieren zu können und die Fahrdauer zu verkürzen.",
+          "fact_ids": [
+            "273023786-0011"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "speaker": "Felix",
+      "text": "Hm, interessant. Und was weiß man sonst noch zu den Hintergründen?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 33,
+      "speaker": "Lena",
+      "text": "Am Schlüssel der Sicherheitseinrichtung gab es Abnutzungsspuren. Sie zeugten unmittelbar von dessen sehr häufigem Missbrauch. Eine überhöhte Fahrgeschwindigkeit der Kabine hätte den Seilüberschlag verursacht. Und Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+      "fact_ids": [
+        "273023786-0037"
+      ],
+      "statements": [
+        {
+          "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch.",
+          "fact_ids": [
+            "273023786-0037"
+          ]
+        },
+        {
+          "text": "Eine überhöhte Fahrgeschwindigkeit der Kabine hätte den Seilüberschlag verursacht.",
+          "fact_ids": [
+            "273023786-0037"
+          ]
+        },
+        {
+          "text": "Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+          "fact_ids": [
+            "273023786-0037"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "speaker": "Felix",
+      "text": "Das macht sprachlos. Gab es später ein Gerichtsverfahren?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 35,
+      "speaker": "Lena",
+      "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe. Auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+      "fact_ids": [
+        "273023786-0043"
+      ],
+      "statements": [
+        {
+          "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+          "fact_ids": [
+            "273023786-0043"
+          ]
+        },
+        {
+          "text": "Die Richter merkten außerdem an, dass Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers keine Straftat seien.",
+          "fact_ids": [
+            "273023786-0043"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "speaker": "Felix",
+      "text": "Und wurde dabei auch jemand von den Behörden belangt?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 37,
+      "speaker": "Lena",
+      "text": "Es gab Beamte, denen die behördliche technische Kontrolle der Anlage oblag. Sie wurden freigesprochen.",
+      "fact_ids": [
+        "273023786-0042"
+      ],
+      "statements": [
+        {
+          "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+          "fact_ids": [
+            "273023786-0042"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "speaker": "Felix",
+      "text": "Wie ging das Verfahren am Ende aus?",
+      "fact_ids": [
+        "273023786-0043"
+      ],
+      "statements": [
+        {
+          "text": "Es gab ein Verfahren vor Gericht.",
+          "fact_ids": [
+            "273023786-0043"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "speaker": "Lena",
+      "text": "In zweiter Instanz wurde das Verfahren im Jahr neunzehnhundertsechsundachtzig eingestellt. Der Grund war Verjährung.",
+      "fact_ids": [
+        "273023786-0055"
+      ],
+      "statements": [
+        {
+          "text": "In zweiter Instanz wurde das Verfahren im Jahr neunzehnhundertsechsundachtzig aufgrund von Verjährung eingestellt.",
+          "fact_ids": [
+            "273023786-0055"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "speaker": "Felix",
+      "text": "Was bedeutet Verjährung bei einer Straftat eigentlich?",
+      "fact_ids": [
+        "273023786-0055"
+      ],
+      "statements": [
+        {
+          "text": "Das Verfahren wurde wegen Verjährung eingestellt.",
+          "fact_ids": [
+            "273023786-0055"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "speaker": "Lena",
+      "text": "Die strafrechtliche Verfolgungsverjährung ist ein Verfahrenshindernis. Das heißt: Die Straftat kann nicht mehr verfolgt werden.",
+      "fact_ids": [
+        "272177420-0002"
+      ],
+      "statements": [
+        {
+          "text": "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar, das heißt, die Straftat kann nicht mehr verfolgt werden.",
+          "fact_ids": [
+            "272177420-0002"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "speaker": "Felix",
+      "text": "Und die Angehörigen der Verunglückten? Wie ging es für sie weiter?",
+      "fact_ids": [
+        "273023786-0023"
+      ],
+      "statements": [
+        {
+          "text": "Es gab Verunglückte, die tot oder sterbend geborgen wurden, und damit Angehörige.",
+          "fact_ids": [
+            "273023786-0023"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "speaker": "Lena",
+      "text": "Fast alle Angehörigen der Verunglückten nahmen eine Schadensersatzzahlung an. Sie lag insgesamt bei etwa einer Komma zwei Milliarden Lire. Damit schieden sie aus dem Gerichtsverfahren aus.",
+      "fact_ids": [
+        "273023786-0046"
+      ],
+      "statements": [
+        {
+          "text": "Fast alle Angehörigen der Verunglückten hatten eine Schadensersatzzahlung in einer Gesamthöhe von etwa einer Komma zwei Milliarden Lire angenommen und waren damit aus dem Gerichtsverfahren ausgeschieden.",
+          "fact_ids": [
+            "273023786-0046"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "speaker": "Felix",
+      "text": "Und wie ging es nach dem Gerichtsverfahren für die Beteiligten weiter?",
+      "fact_ids": [
+        "273023786-0046"
+      ],
+      "statements": [
+        {
+          "text": "Es gab ein Gerichtsverfahren, aus dem fast alle Angehörigen der Verunglückten nach einer Schadensersatzzahlung ausgeschieden sind.",
+          "fact_ids": [
+            "273023786-0046"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "speaker": "Lena",
+      "text": "Der Seilbahnführer war zunächst in Untersuchungshaft. Dann folgte eine dreijährige Haftstrafe, aus der er nach neun Monaten entlassen wurde. Danach war er gesellschaftlich weitgehend isoliert. Nach eigenem Bekunden war er anhaltender Stigmatisierung ausgesetzt.",
+      "fact_ids": [
+        "273023786-0062"
+      ],
+      "statements": [
+        {
+          "text": "Der Seilbahnführer war in Untersuchungshaft und erhielt eine dreijährige Haftstrafe, aus der er nach neun Monaten entlassen wurde.",
+          "fact_ids": [
+            "273023786-0062"
+          ]
+        },
+        {
+          "text": "Danach war der Seilbahnführer gesellschaftlich weitgehend isoliert.",
+          "fact_ids": [
+            "273023786-0062"
+          ]
+        },
+        {
+          "text": "Nach eigenem Bekunden war der Seilbahnführer anhaltender Stigmatisierung ausgesetzt.",
+          "fact_ids": [
+            "273023786-0062"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "speaker": "Felix",
+      "text": "Das stimmt nachdenklich. Gibt es Berichte darüber, wie Menschen das Unglück selbst erlebt haben?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 47,
+      "speaker": "Lena",
+      "text": "Ein damals Fünfundzwanzigjähriger schilderte fünf Jahrzehnte später seine tiefe Betroffenheit. Er fügte hinzu, dass er einen zweiten schweren Unfall an der Cermisbahn so bedrückend empfand, dass er wegziehen wollte. Dieser zweite Unfall geschah durch einen Militärjet im Jahr neunzehnhundertachtundneunzig.",
+      "fact_ids": [
+        "273023786-0066"
+      ],
+      "statements": [
+        {
+          "text": "Ein damals Fünfundzwanzigjähriger schilderte fünf Jahrzehnte später die tiefe Betroffenheit.",
+          "fact_ids": [
+            "273023786-0066"
+          ]
+        },
+        {
+          "text": "Er fügte hinzu, dass er es nach dem zweiten schweren Unfall an der Cermisbahn, durch den Militärjet im Jahr neunzehnhundertachtundneunzig, so bedrückend empfand, dass er wegziehen wollte.",
+          "fact_ids": [
+            "273023786-0066"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "speaker": "Felix",
+      "text": "Ein zweiter schwerer Unfall an der Cermisbahn? Was ist damals passiert?",
+      "fact_ids": [
+        "273023786-0066"
+      ],
+      "statements": [
+        {
+          "text": "Es gab an der Cermisbahn einen zweiten schweren Unfall durch einen Militärjet im Jahr neunzehnhundertachtundneunzig.",
+          "fact_ids": [
+            "273023786-0066"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "speaker": "Lena",
+      "text": "Beim Seilbahnunfall von Cavalese am dritten Februar neunzehnhundertachtundneunzig durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil. Es war das Tragseil der Cermisbahn, die von Cavalese auf die Alpe Cermis führt.",
+      "fact_ids": [
+        "273066385-0000"
+      ],
+      "statements": [
+        {
+          "text": "Beim Seilbahnunfall von Cavalese am dritten Februar neunzehnhundertachtundneunzig durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn.",
+          "fact_ids": [
+            "273066385-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "speaker": "Felix",
+      "text": "Mir stockt schon wieder der Atem. Wie viele Menschen sind bei diesem Unfall gestorben?",
+      "fact_ids": [
+        "273066385-0000"
+      ],
+      "statements": [
+        {
+          "text": "Bei dem Unfall von neunzehnhundertachtundneunzig durchtrennte ein Militärflugzeug das Tragseil der Cermisbahn.",
+          "fact_ids": [
+            "273066385-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "speaker": "Lena",
+      "text": "Zwanzig Menschen starben. Sie waren in einer Kabine, die auf der Luftseilbahn der Cermisbahn verkehrte. Diese Kabine stürzte ab.",
+      "fact_ids": [
+        "273066385-0001"
+      ],
+      "statements": [
+        {
+          "text": "Zwanzig Menschen starben beim Absturz einer auf der Luftseilbahn der Cermisbahn verkehrenden Kabine.",
+          "fact_ids": [
+            "273066385-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "speaker": "Felix",
+      "text": "Wird der Unfall von neunzehnhundertsechsundsiebzig heute noch mit anderen Unfällen in Verbindung gebracht?",
+      "fact_ids": [
+        "273023786-0000"
+      ],
+      "statements": [
+        {
+          "text": "Es gab im Jahr neunzehnhundertsechsundsiebzig einen Seilbahnunfall bei Cavalese.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "speaker": "Lena",
+      "text": "Ja. Rückblicke auf den Unfall von Cavalese weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone hin. Er geschah im Jahr zweitausendeinundzwanzig. Dabei starben vierzehn Menschen.",
+      "fact_ids": [
+        "273023786-0075"
+      ],
+      "statements": [
+        {
+          "text": "Rückblicke weisen auf eine Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr zweitausendeinundzwanzig hin, bei dem vierzehn Menschen starben.",
+          "fact_ids": [
+            "273023786-0075"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "speaker": "Felix",
+      "text": "Was ist am Monte Mottarone passiert?",
+      "fact_ids": [
+        "273023786-0075"
+      ],
+      "statements": [
+        {
+          "text": "Es gab einen Seilbahnunfall am Monte Mottarone.",
+          "fact_ids": [
+            "273023786-0075"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "speaker": "Lena",
+      "text": "Am dreiundzwanzigsten Mai zweitausendeinundzwanzig, einem Pfingstsonntag, stürzte die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone ab. Zuvor war ein Zugseil gerissen. Außerdem waren die Fangbremsen deaktiviert.",
+      "fact_ids": [
+        "272016608-0000"
+      ],
+      "statements": [
+        {
+          "text": "Am dreiundzwanzigsten Mai zweitausendeinundzwanzig, einem Pfingstsonntag, stürzte nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone ab.",
+          "fact_ids": [
+            "272016608-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "speaker": "Felix",
+      "text": "Hat bei diesem Absturz jemand überlebt?",
+      "fact_ids": [
+        "272016608-0000"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone stürzte ab.",
+          "fact_ids": [
+            "272016608-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "speaker": "Lena",
+      "text": "Vierzehn Menschen starben bei diesem Unglück. Ein Kind überlebte schwer verletzt.",
+      "fact_ids": [
+        "272016608-0001"
+      ],
+      "statements": [
+        {
+          "text": "Vierzehn Menschen starben beim Unglück am Monte Mottarone, ein Kind überlebte schwer verletzt.",
+          "fact_ids": [
+            "272016608-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "speaker": "Felix",
+      "text": "Das ist erschütternd. Was steckt denn dahinter?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 59,
+      "speaker": "Lena",
+      "text": "Auch der Unfall am Monte Mottarone resultierte aus einer Sicherheitsvorrichtung. Sie war bewusst und häufig außer Betrieb genommen worden.",
+      "fact_ids": [
+        "273023786-0076"
+      ],
+      "statements": [
+        {
+          "text": "Auch der Seilbahnunfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+          "fact_ids": [
+            "273023786-0076"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "speaker": "Felix",
+      "text": "Das gibt mir zu denken. Kannst du das Ganze zum Schluss einmal kurz zusammenfassen, Lena?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 61,
+      "speaker": "Lena",
+      "text": "Gern. Am neunten März neunzehnhundertsechsundsiebzig stürzte bei Cavalese in den italienischen Alpen eine Kabine der Cermisbahn ab. Es ist bis heute der schwerste Unfall einer Luftseilbahn. Das Sicherheitssystem wurde schon zuvor häufig überbrückt, auch diesmal. Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch. Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe. Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen. Der Seilbahnführer war nach Untersuchungshaft und Haftstrafe gesellschaftlich weitgehend isoliert. Und Rückblicke weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone im Jahr zweitausendeinundzwanzig hin. Auch dieser Unfall resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+      "fact_ids": [
+        "273023786-0000",
+        "273023786-0001",
+        "273023786-0017",
+        "273023786-0037",
+        "273023786-0043",
+        "273023786-0042",
+        "273023786-0062",
+        "273023786-0075",
+        "273023786-0076"
+      ],
+      "statements": [
+        {
+          "text": "Am 9. März 1976 stürzte beim Seilbahnunfall von Cavalese in den italienischen Alpen eine Kabine der Cermisbahn ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        },
+        {
+          "text": "Es ist bis heute der schwerste Unfall einer Luftseilbahn.",
+          "fact_ids": [
+            "273023786-0001"
+          ]
+        },
+        {
+          "text": "Das Sicherheitssystem wurde schon zuvor häufig und auch diesmal vom Seilbahnführer überbrückt.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        },
+        {
+          "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch.",
+          "fact_ids": [
+            "273023786-0037"
+          ]
+        },
+        {
+          "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+          "fact_ids": [
+            "273023786-0043"
+          ]
+        },
+        {
+          "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+          "fact_ids": [
+            "273023786-0042"
+          ]
+        },
+        {
+          "text": "Der Seilbahnführer war nach Untersuchungshaft und Haftstrafe gesellschaftlich weitgehend isoliert.",
+          "fact_ids": [
+            "273023786-0062"
+          ]
+        },
+        {
+          "text": "Rückblicke weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone im Jahr 2021 hin.",
+          "fact_ids": [
+            "273023786-0075"
+          ]
+        },
+        {
+          "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+          "fact_ids": [
+            "273023786-0076",
+            "273023786-0075"
+          ]
+        }
+      ]
+    }
+  ],
+  "problems": [],
+  "used_fact_ids": [
+    "273023786-0000",
+    "273023786-0001",
+    "273023786-0012",
+    "273023786-0031",
+    "273023786-0030",
+    "270734564-0000",
+    "273023786-0029",
+    "273023786-0035",
+    "273023786-0017",
+    "273023786-0013",
+    "273023786-0061",
+    "273023786-0018",
+    "273023786-0019",
+    "273023786-0020",
+    "273023786-0023",
+    "273023786-0026",
+    "273023786-0011",
+    "273023786-0037",
+    "273023786-0043",
+    "273023786-0042",
+    "273023786-0055",
+    "272177420-0002",
+    "273023786-0046",
+    "273023786-0062",
+    "273023786-0066",
+    "273066385-0000",
+    "273066385-0001",
+    "273023786-0075",
+    "272016608-0000",
+    "272016608-0001",
+    "273023786-0076"
+  ],
+  "conversation": 3,
+  "regenerations": [
+    {
+      "conversation": 1,
+      "turn_index": 19,
+      "kind": "retry",
+      "reason": "Der Fakt-Satz nennt den Gegenstand nur mit „Er“. Dass dieser „Er“ der Elektriker aus Bozen ist, steht allein im Kontext, der als nicht belegt gilt. Die Auflösung des Bezugsworts zu „Der Elektriker aus Bozen“ ist an sich erlaubt, weil der Kontext den Gegenstand so bestimmt. Die Aussage trifft aber auf die vorherige Frage („Hatte er für diese Aufgabe eine Ausbildung?“) zu, die keinen Namen nennt. Zuhörer wüssten ohne den Kontext nicht, wer gemeint ist. Der Fakt-Satz selbst belegt „Elektriker“ und „aus Bozen“ nicht. Diese Angaben stehen nur im Kontext und sind deshalb nicht belegt.",
+      "previous": {
+        "index": 19,
+        "speaker": "Lena",
+        "text": "Der Elektriker aus Bozen bekam den Schlüssel für den Überbrückungsschalter der Sicherheitsvorrichtung ausgehändigt. Die erforderliche Ausbildung zur Seilbahnführung hatte er jedoch nicht.",
+        "fact_ids": [
+          "273023786-0014"
+        ],
+        "statements": [
+          {
+            "text": "Der Seilbahnführer bekam den Schlüssel für den Überbrückungsschalter der Sicherheitsvorrichtung ausgehändigt.",
+            "fact_ids": [
+              "273023786-0014"
+            ]
+          },
+          {
+            "text": "Er hatte nicht die erforderliche Ausbildung zur Seilbahnführung.",
+            "fact_ids": [
+              "273023786-0014"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 20,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 20,
+        "speaker": "Felix",
+        "text": "Puh. Und was weiß man über diesen Schlüssel?",
+        "fact_ids": [
+          "273023786-0014"
+        ],
+        "statements": [
+          {
+            "text": "Der Seilbahnführer bekam den Schlüssel für den Überbrückungsschalter ausgehändigt.",
+            "fact_ids": [
+              "273023786-0014"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 20,
+      "kind": "retry",
+      "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15 und 16 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 20,
+        "speaker": "Felix",
+        "text": "Hm, verstehe. Dann gehen wir zurück zum Unglückstag selbst. Was geschah mit den Seilen, nachdem die Bahn wieder angefahren worden war?",
+        "fact_ids": [
+          "273023786-0017"
+        ],
+        "statements": [
+          {
+            "text": "Das Sicherheitssystem wurde überbrückt und die Bahn wieder angefahren.",
+            "fact_ids": [
+              "273023786-0017"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 21,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 21,
+        "speaker": "Lena",
+        "text": "Die beiden Stahlseile schliffen aufeinander. Dadurch wurde das Tragseil zunehmend beschädigt. Etwa eine Minute später riss das Tragseil.",
+        "fact_ids": [
+          "273023786-0018"
+        ],
+        "statements": [
+          {
+            "text": "Die beiden Stahlseile schliffen aufeinander, bis etwa eine Minute später das dadurch zunehmend beschädigte Tragseil riss.",
+            "fact_ids": [
+              "273023786-0018"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 21,
+      "kind": "cascade",
+      "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15 und 16 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 21,
+        "speaker": "Lena",
+        "text": "Das Sicherheitssystem war überbrückt, und damit schliffen die beiden Stahlseile aufeinander. Das Tragseil wurde dadurch zunehmend beschädigt. Etwa eine Minute später riss es.",
+        "fact_ids": [
+          "273023786-0017",
+          "273023786-0018"
+        ],
+        "statements": [
+          {
+            "text": "Das Sicherheitssystem wurde überbrückt, und damit schliffen die beiden Stahlseile aufeinander.",
+            "fact_ids": [
+              "273023786-0017",
+              "273023786-0018"
+            ]
+          },
+          {
+            "text": "Das Tragseil wurde dadurch zunehmend beschädigt und riss etwa eine Minute später.",
+            "fact_ids": [
+              "273023786-0018"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 30,
+      "kind": "retry",
+      "reason": "Die Frage \"Wie wurde die Bahn im Jahr vor dem Unfall betrieben?\" setzt als Tatsache voraus, dass die Bahn im Jahr vor dem Unfall betrieben wurde und dass es dazu etwas Bestimmtes zu berichten gibt. Der Fakt-Satz nennt nur den Unfall am 9. März 1976 mit 43 Personen in der Cermisbahn-Kabine. Zum Betrieb im Vorjahr steht darin nichts. Das ist mehr als eine allgemeine Nachfrage oder Überleitung, die Prämisse ist nicht belegt. Die Reaktion \"Interessant\" und die Bitte, die Hintergründe zu verstehen, sind dagegen belegfrei.",
+      "previous": {
+        "index": 30,
+        "speaker": "Felix",
+        "text": "Interessant. Jetzt würde ich gern die Hintergründe verstehen. Wie wurde die Bahn im Jahr vor dem Unfall betrieben?",
+        "fact_ids": [
+          "273023786-0000"
+        ],
+        "statements": [
+          {
+            "text": "Es gab einen Unfall an der Cermisbahn.",
+            "fact_ids": [
+              "273023786-0000"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 31,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 31,
+        "speaker": "Lena",
+        "text": "Auf Ersuchen des Präsidenten der Cermisbahn, mehr Personen transportieren zu können, reduzierten der Dienstleiter, der sogenannte capo servizio, und der technische Direktor den Bereich der verlangsamten Fahrt. Sie kürzten ihn von zweihundertzwanzig auf einhundertvierunddreißig Meter. Das taten sie zur Verkürzung der Fahrdauer, und zwar bereits im Jahr vor dem Unfall.",
+        "fact_ids": [
+          "273023786-0011"
+        ],
+        "statements": [
+          {
+            "text": "Auf Ersuchen des Präsidenten der Cermisbahn, mehr Personen transportieren zu können, reduzierten der Dienstleiter und der technische Direktor den Bereich der verlangsamten Fahrt zur Verkürzung der Fahrdauer bereits im Jahr vor dem Unfall von 220 auf 134 Meter.",
+            "fact_ids": [
+              "273023786-0011"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 32,
+      "kind": "retry",
+      "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15 und 16 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 32,
+        "speaker": "Felix",
+        "text": "Hm. Und zur Überbrückung des Sicherheitssystems: Was weiß man darüber noch?",
+        "fact_ids": [
+          "273023786-0017"
+        ],
+        "statements": [
+          {
+            "text": "Das Sicherheitssystem wurde überbrückt.",
+            "fact_ids": [
+              "273023786-0017"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 33,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 33,
+        "speaker": "Lena",
+        "text": "Am Schlüssel der Sicherheitseinrichtung gab es Abnutzungsspuren. Sie zeugten unmittelbar von dessen sehr häufigem Missbrauch. Außerdem hätte eine überhöhte Fahrgeschwindigkeit der Kabine den Seilüberschlag verursacht. Und Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+        "fact_ids": [
+          "273023786-0037"
+        ],
+        "statements": [
+          {
+            "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch.",
+            "fact_ids": [
+              "273023786-0037"
+            ]
+          },
+          {
+            "text": "Eine überhöhte Fahrgeschwindigkeit der Kabine hätte den Seilüberschlag verursacht.",
+            "fact_ids": [
+              "273023786-0037"
+            ]
+          },
+          {
+            "text": "Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+            "fact_ids": [
+              "273023786-0037"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 35,
+      "kind": "retry",
+      "reason": "Die Aussage zu den Richtern ist durch den Fakt-Satz gedeckt. Der Einstieg „Ja“ beantwortet Felix' Frage „Gab es später ein Gerichtsverfahren?“ aber bejahend und behauptet damit, dass ein Gerichtsverfahren stattgefunden hat. Der Fakt-Satz sagt nur, dass Richter etwas anmerkten, und nennt weder ein Verfahren noch dessen Zeitpunkt („später“). Dass „die Richter … dabei“ in einem Gerichtsverfahren etwas anmerkten, ist eine zusätzliche Angabe, die aus dem Fakt-Satz nicht folgt.",
+      "previous": {
+        "index": 35,
+        "speaker": "Lena",
+        "text": "Ja, und die Richter merkten dabei etwas an. Es habe keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben. Auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+        "fact_ids": [
+          "273023786-0043"
+        ],
+        "statements": [
+          {
+            "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+            "fact_ids": [
+              "273023786-0043"
+            ]
+          },
+          {
+            "text": "Die Richter merkten auch an, Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+            "fact_ids": [
+              "273023786-0043"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 36,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 36,
+        "speaker": "Felix",
+        "text": "Wurde auch jemand von den Behörden belangt?",
+        "fact_ids": [],
+        "statements": []
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 44,
+      "kind": "retry",
+      "reason": "Der Fakt 273023786-0013 wurde schon in Redebeitrag 17 und 18 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 44,
+        "speaker": "Felix",
+        "text": "Und was ist eigentlich aus dem Seilbahnführer geworden?",
+        "fact_ids": [
+          "273023786-0013"
+        ],
+        "statements": [
+          {
+            "text": "Es gab einen Seilbahnführer, einen sechsunddreißigjährigen Elektriker der Post aus Bozen.",
+            "fact_ids": [
+              "273023786-0013"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 44,
+      "kind": "retry",
+      "reason": "Die Frage \"Was geschah mit dem Seilbahnführer nach dem Unglück?\" setzt voraus, dass es einen Seilbahnführer gab und dass das Unglück eine Seilbahn betraf. Das sagt weder Lenas vorheriger Redebeitrag noch ein Fakt-Satz, denn es sind keine Fakten zitiert. Die Frage führt damit eine neue Person als Tatsache ein, statt nur allgemein nach dem Fortgang zu fragen.",
+      "previous": {
+        "index": 44,
+        "speaker": "Felix",
+        "text": "Und was geschah mit dem Seilbahnführer nach dem Unglück?",
+        "fact_ids": [],
+        "statements": []
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 44,
+      "kind": "retry",
+      "reason": "Der Fakt 273023786-0013 wurde schon in Redebeitrag 17 und 18 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 44,
+        "speaker": "Felix",
+        "text": "Und was wurde eigentlich aus dem Seilbahnführer?",
+        "fact_ids": [
+          "273023786-0013"
+        ],
+        "statements": [
+          {
+            "text": "Für den unteren Abschnitt der Seilbahn war an diesem Tag ein Seilbahnführer bestimmt worden.",
+            "fact_ids": [
+              "273023786-0013"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 45,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 45,
+        "speaker": "Lena",
+        "text": "Der Seilbahnführer kam in Untersuchungshaft. Dann folgte eine dreijährige Haftstrafe, aus der er nach neun Monaten entlassen wurde. Danach war er gesellschaftlich weitgehend isoliert. Nach eigenem Bekunden war er anhaltender Stigmatisierung ausgesetzt.",
+        "fact_ids": [
+          "273023786-0062"
+        ],
+        "statements": [
+          {
+            "text": "Nach Untersuchungshaft und dreijähriger Haftstrafe, aus der der Seilbahnführer nach neun Monaten entlassen wurde, war er gesellschaftlich weitgehend isoliert und nach eigenem Bekunden anhaltender Stigmatisierung ausgesetzt.",
+            "fact_ids": [
+              "273023786-0062"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 58,
+      "kind": "retry",
+      "reason": "Der Fakt 273023786-0075 wurde schon in Redebeitrag 53 und 54 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 58,
+        "speaker": "Felix",
+        "text": "Worin besteht denn die Ähnlichkeit zu Cavalese?",
+        "fact_ids": [
+          "273023786-0075"
+        ],
+        "statements": [
+          {
+            "text": "Rückblicke weisen auf eine Ähnlichkeit zwischen Cavalese und dem Unfall am Monte Mottarone hin.",
+            "fact_ids": [
+              "273023786-0075"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 59,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 59,
+        "speaker": "Lena",
+        "text": "Auch der Unfall am Monte Mottarone resultierte aus einer Sicherheitsvorrichtung. Sie war bewusst und häufig außer Betrieb genommen worden.",
+        "fact_ids": [
+          "273023786-0076"
+        ],
+        "statements": [
+          {
+            "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+            "fact_ids": [
+              "273023786-0076"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 61,
+      "kind": "retry",
+      "reason": "Die Aussage „Das Verfahren wurde in zweiter Instanz wegen Verjährung eingestellt“ steht direkt nach dem Freispruch der Beamten. Zuhörer beziehen sie deshalb auf deren Verfahren. Der Fakt [273023786-0055] sagt aber nur „das Verfahren“. Laut Kontext meint er ein anderes Verfahren, das in erster Instanz 1985 „ebenfalls“ mit einer Verurteilung endete. Der Gegenstand ist also nicht eindeutig, und die Aussage ist so nicht belegt. Die übrigen Aussagen folgen aus den Fakt-Sätzen.",
+      "previous": {
+        "index": 61,
+        "speaker": "Lena",
+        "text": "Gern. Am neunten März neunzehnhundertsechsundsiebzig stürzte in Cavalese eine Kabine der Cermisbahn ab. Es ist bis heute der schwerste Unfall einer Luftseilbahn. Schon im Jahr davor war ein Bereich der Strecke zur Verkürzung der Fahrdauer verkürzt worden. Das Sicherheitssystem wurde häufig überbrückt, auch an diesem Tag. Abnutzungsspuren am Schlüssel zeugten von dessen häufigem Missbrauch. Die Richter merkten an, dass es keine Gesetze zur Kompetenz der Betreiber gegeben habe. Beamte der technischen Kontrolle wurden freigesprochen. Das Verfahren wurde in zweiter Instanz wegen Verjährung eingestellt. Der Seilbahnführer war danach gesellschaftlich weitgehend isoliert. Und Rückblicke weisen auf eine Ähnlichkeit zum Unfall am Monte Mottarone hin. Auch dort war eine Sicherheitsvorrichtung bewusst und häufig außer Betrieb genommen worden.",
+        "fact_ids": [
+          "273023786-0000",
+          "273023786-0001",
+          "273023786-0011",
+          "273023786-0017",
+          "273023786-0037",
+          "273023786-0043",
+          "273023786-0042",
+          "273023786-0055",
+          "273023786-0062",
+          "273023786-0075",
+          "273023786-0076"
+        ],
+        "statements": [
+          {
+            "text": "Am neunten März neunzehnhundertsechsundsiebzig stürzte bei Cavalese eine Kabine der Cermisbahn ab.",
+            "fact_ids": [
+              "273023786-0000"
+            ]
+          },
+          {
+            "text": "Es ist bis heute der schwerste Unfall einer Luftseilbahn.",
+            "fact_ids": [
+              "273023786-0001"
+            ]
+          },
+          {
+            "text": "Im Jahr vor dem Unfall wurde der Bereich der verlangsamten Fahrt zur Verkürzung der Fahrdauer reduziert.",
+            "fact_ids": [
+              "273023786-0011"
+            ]
+          },
+          {
+            "text": "Das Sicherheitssystem wurde häufig und auch diesmal vom Seilbahnführer überbrückt.",
+            "fact_ids": [
+              "273023786-0017"
+            ]
+          },
+          {
+            "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten von dessen sehr häufigem Missbrauch.",
+            "fact_ids": [
+              "273023786-0037"
+            ]
+          },
+          {
+            "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+            "fact_ids": [
+              "273023786-0043"
+            ]
+          },
+          {
+            "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+            "fact_ids": [
+              "273023786-0042"
+            ]
+          },
+          {
+            "text": "In zweiter Instanz wurde das Verfahren aufgrund von Verjährung eingestellt.",
+            "fact_ids": [
+              "273023786-0055"
+            ]
+          },
+          {
+            "text": "Der Seilbahnführer war nach Haft gesellschaftlich weitgehend isoliert.",
+            "fact_ids": [
+              "273023786-0062"
+            ]
+          },
+          {
+            "text": "Rückblicke weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone hin.",
+            "fact_ids": [
+              "273023786-0075"
+            ]
+          },
+          {
+            "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+            "fact_ids": [
+              "273023786-0076"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    }
+  ],
+  "discarded_conversations": [
+    {
+      "conversation": 1,
+      "reason": "Turn regeneration budget used up (judge, 2x).",
+      "excluded_fact_ids": [
+        "273023786-0014",
+        "273023786-0049",
+        "273023786-0057"
+      ],
+      "dialog": {
+        "turns": [
+          {
+            "index": 19,
+            "speaker": "Lena",
+            "text": "Nein. Der Seilbahnführer hatte nicht die erforderliche Ausbildung zur Seilbahnführung. Den Schlüssel für den Überbrückungsschalter der Sicherheitsvorrichtung bekam er trotzdem ausgehändigt.",
+            "fact_ids": [
+              "273023786-0014"
+            ],
+            "statements": [
+              {
+                "text": "Der Seilbahnführer hatte nicht die erforderliche Ausbildung zur Seilbahnführung.",
+                "fact_ids": [
+                  "273023786-0014"
+                ]
+              },
+              {
+                "text": "Der Seilbahnführer bekam den Schlüssel für den Überbrückungsschalter der Sicherheitsvorrichtung ausgehändigt.",
+                "fact_ids": [
+                  "273023786-0014"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 20,
+            "speaker": "Felix",
+            "text": "Puh. Und was weiß man über diesen Schlüssel?",
+            "fact_ids": [
+              "273023786-0014"
+            ],
+            "statements": [
+              {
+                "text": "Der Seilbahnführer bekam einen Schlüssel für den Überbrückungsschalter der Sicherheitsvorrichtung ausgehändigt.",
+                "fact_ids": [
+                  "273023786-0014"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 21,
+            "speaker": "Lena",
+            "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch. Außerdem hatten Verantwortliche der Seilbahn dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+            "fact_ids": [
+              "273023786-0037"
+            ],
+            "statements": [
+              {
+                "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch.",
+                "fact_ids": [
+                  "273023786-0037"
+                ]
+              },
+              {
+                "text": "Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+                "fact_ids": [
+                  "273023786-0037"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 22,
+            "speaker": "Felix",
+            "text": "Gab es vor dem Unfall noch weitere Eingriffe in den Betrieb der Bahn, außer dem Überbrücken?",
+            "fact_ids": [
+              "273023786-0017"
+            ],
+            "statements": [
+              {
+                "text": "Das Sicherheitssystem wurde schon zuvor häufig überbrückt.",
+                "fact_ids": [
+                  "273023786-0017"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 23,
+            "speaker": "Lena",
+            "text": "Auf Ersuchen des Präsidenten der Cermisbahn sollten mehr Personen transportiert werden können. Deshalb reduzierten der Dienstleiter, auf Italienisch capo servizio, und der technische Direktor den Bereich der verlangsamten Fahrt an den Stützen. So sollte die Fahrdauer kürzer werden. Das geschah schon im Jahr vor dem Unfall, von zweihundertzwanzig auf einhundertvierunddreißig Meter.",
+            "fact_ids": [
+              "273023786-0011"
+            ],
+            "statements": [
+              {
+                "text": "Auf Ersuchen des Präsidenten der Cermisbahn, um mehr Personen transportieren zu können, reduzierten der Dienstleiter und der technische Direktor den Bereich der verlangsamten Fahrt zur Verkürzung der Fahrdauer.",
+                "fact_ids": [
+                  "273023786-0011"
+                ]
+              },
+              {
+                "text": "Das geschah bereits im Jahr vor dem Unfall, von 220 auf 134 Meter.",
+                "fact_ids": [
+                  "273023786-0011"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 24,
+            "speaker": "Felix",
+            "text": "Zurück zum Unfalltag. Was geschah, nachdem der Seilbahnführer die Bahn wieder angefahren hatte?",
+            "fact_ids": [
+              "273023786-0017"
+            ],
+            "statements": [
+              {
+                "text": "Die Bahn wurde von dem Seilbahnführer wieder angefahren.",
+                "fact_ids": [
+                  "273023786-0017"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 25,
+            "speaker": "Lena",
+            "text": "Damit schliffen die beiden Stahlseile aufeinander. Etwa eine Minute später riss das Tragseil. Es war dadurch zunehmend beschädigt worden.",
+            "fact_ids": [
+              "273023786-0018"
+            ],
+            "statements": [
+              {
+                "text": "Die beiden Stahlseile schliffen aufeinander, bis etwa eine Minute später das dadurch zunehmend beschädigte Tragseil riss.",
+                "fact_ids": [
+                  "273023786-0018"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 26,
+            "speaker": "Felix",
+            "text": "Wahnsinn. Und die Kabine? Was geschah mit ihr?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 27,
+            "speaker": "Lena",
+            "text": "Die Kabine stürzte je nach Bericht dreißig Meter oder mehr in die Tiefe. Beim Aufprall auf einem Steilhang wurde sie von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+            "fact_ids": [
+              "273023786-0019"
+            ],
+            "statements": [
+              {
+                "text": "Die Kabine stürzte je nach Bericht 30 Meter oder mehr in die Tiefe.",
+                "fact_ids": [
+                  "273023786-0019"
+                ]
+              },
+              {
+                "text": "Beim Aufprall auf einem Steilhang wurde die Kabine von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+                "fact_ids": [
+                  "273023786-0019"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 28,
+            "speaker": "Felix",
+            "text": "Das ist furchtbar. Und wie ging es danach weiter?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 29,
+            "speaker": "Lena",
+            "text": "Die Kabine überschlug sich auf dem Hang mehrmals. Durch das Zugseil wurde sie noch etwa hundert Meter weitergeschleift.",
+            "fact_ids": [
+              "273023786-0020"
+            ],
+            "statements": [
+              {
+                "text": "Die Kabine überschlug sich auf dem Hang mehrmals.",
+                "fact_ids": [
+                  "273023786-0020"
+                ]
+              },
+              {
+                "text": "Die Kabine wurde durch das Zugseil noch etwa 100 Meter weitergeschleift.",
+                "fact_ids": [
+                  "273023786-0020"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 30,
+            "speaker": "Felix",
+            "text": "Wie lief danach die Hilfe an der Unglücksstelle ab?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 31,
+            "speaker": "Lena",
+            "text": "Die Retter konnten zweiundvierzig Personen nur noch tot oder sterbend bergen. Eine vierzehnjährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+            "fact_ids": [
+              "273023786-0023"
+            ],
+            "statements": [
+              {
+                "text": "Die Retter konnten 42 Personen nur noch tot oder sterbend bergen.",
+                "fact_ids": [
+                  "273023786-0023"
+                ]
+              },
+              {
+                "text": "Eine 14-jährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+                "fact_ids": [
+                  "273023786-0023"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 32,
+            "speaker": "Felix",
+            "text": "Das macht sprachlos. Gab es bei den Einsätzen noch etwas Besonderes?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 33,
+            "speaker": "Lena",
+            "text": "Eine Verwechslung bei der Identifizierung der Verunglückten führte zu einer groß angelegten Suche. Gesucht wurde ein zunächst vermisster Venezianer. Dabei wurden auch die Hubschrauber eingesetzt.",
+            "fact_ids": [
+              "273023786-0026"
+            ],
+            "statements": [
+              {
+                "text": "Eine Verwechslung bei der Identifizierung der Verunglückten führte zu einer groß angelegten Suche nach einem zunächst vermissten Venezianer.",
+                "fact_ids": [
+                  "273023786-0026"
+                ]
+              },
+              {
+                "text": "Bei dieser Suche wurden auch die Hubschrauber eingesetzt.",
+                "fact_ids": [
+                  "273023786-0026"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 34,
+            "speaker": "Felix",
+            "text": "Kommen wir zu den Folgen. Was geschah nach dem Unfall mit dem Seilbahnführer?",
+            "fact_ids": [
+              "273023786-0013"
+            ],
+            "statements": [
+              {
+                "text": "Ein Elektriker der Post aus Bozen war als Seilbahnführer bestimmt worden.",
+                "fact_ids": [
+                  "273023786-0013"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 35,
+            "speaker": "Lena",
+            "text": "Der Seilbahnführer versuchte dreizehn Tage nach dem Unfall, die Zertifizierung zu erlangen. Sie wurde für die Seilbahnführung erforderlich. Er unternahm das auf Veranlassung der Betreibergesellschaft der Cermisbahn. Die Prüfung bestand er jedoch nicht.",
+            "fact_ids": [
+              "273023786-0061"
+            ],
+            "statements": [
+              {
+                "text": "Der Seilbahnführer versuchte 13 Tage nach dem Unfall auf Veranlassung der Cermisbahn-Betreibergesellschaft, die für die Seilbahnführung erforderlich werdende Zertifizierung zu erlangen.",
+                "fact_ids": [
+                  "273023786-0061"
+                ]
+              },
+              {
+                "text": "Er bestand die Prüfung nicht.",
+                "fact_ids": [
+                  "273023786-0061"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 36,
+            "speaker": "Felix",
+            "text": "Und wie hat später ein Gericht seine Rolle beurteilt?",
+            "fact_ids": [
+              "273023786-0017"
+            ],
+            "statements": [
+              {
+                "text": "Der Seilbahnführer überbrückte das Sicherheitssystem.",
+                "fact_ids": [
+                  "273023786-0017"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 37,
+            "speaker": "Lena",
+            "text": "Das Kassationsgericht bestätigte im Jahr neunzehnhundertneunundsiebzig die Schuld des Seilbahnführers. Die Begründung: Er habe es als qualifizierter Elektriker nicht einmal für nötig gehalten, vor dem Deaktivieren der Sicherheitsanlage nach der Ursache zu suchen. Er habe nicht festgestellt, was zum Stillstand der Anlage geführt hat. Ein solches Verhalten zeuge von offenkundiger Nachlässigkeit und Unvorsichtigkeit. Es sei dem Seilbahnführer jedenfalls zuzurechnen. Es könne möglicherweise ebenso anderen Personen anzulasten sein, die im Verfahren nicht angeklagt worden sind. Keine Schuld sah das Gericht beim Präsidenten der Cermisbahn, beim technischen Direktor und beim Dienstleiter.",
+            "fact_ids": [
+              "273023786-0049"
+            ],
+            "statements": [
+              {
+                "text": "Das Kassationsgericht bestätigte im Jahr 1979 die Schuld des Seilbahnführers.",
+                "fact_ids": [
+                  "273023786-0049"
+                ]
+              },
+              {
+                "text": "Es begründete das damit, dass er als qualifizierter Elektriker es nicht einmal für nötig gehalten habe, vor dem Deaktivieren der Sicherheitsanlage nach der Ursache zu suchen und festzustellen, was zum Stillstand geführt hat.",
+                "fact_ids": [
+                  "273023786-0049"
+                ]
+              },
+              {
+                "text": "Ein solches Verhalten zeuge von offenkundiger Nachlässigkeit und Unvorsichtigkeit.",
+                "fact_ids": [
+                  "273023786-0049"
+                ]
+              },
+              {
+                "text": "Das Verhalten sei dem Seilbahnführer jedenfalls zuzurechnen, auch wenn es möglicherweise ebenso anderen Personen anzulasten sei, die im Verfahren nicht angeklagt worden sind.",
+                "fact_ids": [
+                  "273023786-0049"
+                ]
+              },
+              {
+                "text": "Das Gericht sah keine Schuld des Präsidenten der Cermisbahn, des technischen Direktors und des Dienstleiters.",
+                "fact_ids": [
+                  "273023786-0049"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 38,
+            "speaker": "Felix",
+            "text": "Wurde auch die Behördenseite zur Verantwortung gezogen?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 39,
+            "speaker": "Lena",
+            "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+            "fact_ids": [
+              "273023786-0042"
+            ],
+            "statements": [
+              {
+                "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+                "fact_ids": [
+                  "273023786-0042"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 40,
+            "speaker": "Felix",
+            "text": "Haben die Richter im Verfahren noch etwas Grundsätzliches angemerkt?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 41,
+            "speaker": "Lena",
+            "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe. Auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+            "fact_ids": [
+              "273023786-0043"
+            ],
+            "statements": [
+              {
+                "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+                "fact_ids": [
+                  "273023786-0043"
+                ]
+              },
+              {
+                "text": "Auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+                "fact_ids": [
+                  "273023786-0043"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 42,
+            "speaker": "Felix",
+            "text": "Gab es denn später Vorschriften dazu, wie kompetent das Personal sein muss?",
+            "fact_ids": [
+              "273023786-0043"
+            ],
+            "statements": [
+              {
+                "text": "Es hatte keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben.",
+                "fact_ids": [
+                  "273023786-0043"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 43,
+            "speaker": "Lena",
+            "text": "Es gibt Vorschriften zur Sicherstellung der Kompetenz des verantwortlichen Technikers und des Dienstleiters. Dazu kommen Vorschriften zur Zertifizierung von Mitarbeitern. Sie waren teilweise schon vor dem Unfall verfasst und beschlossen worden.",
+            "fact_ids": [
+              "273023786-0057"
+            ],
+            "statements": [
+              {
+                "text": "Die Vorschriften zur Sicherstellung der Kompetenz des verantwortlichen Technikers und des Dienstleiters und zur Zertifizierung von Mitarbeitern waren teilweise schon vor dem Unfall verfasst und beschlossen worden.",
+                "fact_ids": [
+                  "273023786-0057"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 44,
+            "speaker": "Felix",
+            "text": "Interessant. Wie ging es mit den Gerichtsverfahren weiter?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 45,
+            "speaker": "Lena",
+            "text": "Ein weiteres Verfahren wurde in zweiter Instanz im Jahr neunzehnhundertsechsundachtzig aufgrund von Verjährung eingestellt.",
+            "fact_ids": [
+              "273023786-0055"
+            ],
+            "statements": [
+              {
+                "text": "In zweiter Instanz wurde das Verfahren 1986 aufgrund von Verjährung eingestellt.",
+                "fact_ids": [
+                  "273023786-0055"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 46,
+            "speaker": "Felix",
+            "text": "Was bedeutet Verjährung eigentlich in einem Strafverfahren?",
+            "fact_ids": [
+              "273023786-0055"
+            ],
+            "statements": [
+              {
+                "text": "Ein Verfahren wurde aufgrund von Verjährung eingestellt.",
+                "fact_ids": [
+                  "273023786-0055"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 47,
+            "speaker": "Lena",
+            "text": "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar. Das heißt, die Straftat kann nicht mehr verfolgt werden.",
+            "fact_ids": [
+              "272177420-0002"
+            ],
+            "statements": [
+              {
+                "text": "Die strafrechtliche Verfolgungsverjährung ist ein Verfahrenshindernis, das heißt, die Straftat kann nicht mehr verfolgt werden.",
+                "fact_ids": [
+                  "272177420-0002"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 48,
+            "speaker": "Felix",
+            "text": "Wie ist es dem Seilbahnführer nach seinem Prozess ergangen?",
+            "fact_ids": [
+              "273023786-0049"
+            ],
+            "statements": [
+              {
+                "text": "Das Kassationsgericht bestätigte die Schuld des Seilbahnführers.",
+                "fact_ids": [
+                  "273023786-0049"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 49,
+            "speaker": "Lena",
+            "text": "Er saß in Untersuchungshaft und bekam eine dreijährige Haftstrafe. Nach neun Monaten wurde er daraus entlassen. Danach war er gesellschaftlich weitgehend isoliert. Nach eigenem Bekunden war er anhaltender Stigmatisierung ausgesetzt.",
+            "fact_ids": [
+              "273023786-0062"
+            ],
+            "statements": [
+              {
+                "text": "Nach Untersuchungshaft und dreijähriger Haftstrafe, aus der er nach 9 Monaten entlassen wurde, war er gesellschaftlich weitgehend isoliert.",
+                "fact_ids": [
+                  "273023786-0062"
+                ]
+              },
+              {
+                "text": "Nach eigenem Bekunden war er anhaltender Stigmatisierung ausgesetzt.",
+                "fact_ids": [
+                  "273023786-0062"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 50,
+            "speaker": "Felix",
+            "text": "Das ist bitter. Und die Angehörigen der Opfer?",
+            "fact_ids": [
+              "273023786-0001"
+            ],
+            "statements": [
+              {
+                "text": "Es gab 42 Tote bei dem Unfall.",
+                "fact_ids": [
+                  "273023786-0001"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 51,
+            "speaker": "Lena",
+            "text": "Fast alle Angehörigen der Verunglückten hatten eine Schadensersatzzahlung angenommen. Sie lag in einer Gesamthöhe von etwa eins Komma zwei Milliarden Lire. Damit waren sie aus dem Gerichtsverfahren ausgeschieden.",
+            "fact_ids": [
+              "273023786-0046"
+            ],
+            "statements": [
+              {
+                "text": "Fast alle Angehörigen der Verunglückten hatten eine Schadensersatzzahlung in einer Gesamthöhe von etwa 1,2 Milliarden Lire angenommen.",
+                "fact_ids": [
+                  "273023786-0046"
+                ]
+              },
+              {
+                "text": "Damit waren sie aus dem Gerichtsverfahren ausgeschieden.",
+                "fact_ids": [
+                  "273023786-0046"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 52,
+            "speaker": "Felix",
+            "text": "Gibt es Zeitzeugen, die sich später zum Unfall geäußert haben?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 53,
+            "speaker": "Lena",
+            "text": "Ein damals Fünfundzwanzigjähriger schilderte fünf Jahrzehnte später die tiefe Betroffenheit. Er fügte hinzu, dass er nach dem zweiten schweren Unfall an der Cermisbahn alles so bedrückend empfand, dass er wegziehen wollte. Dieser zweite Unfall war der durch den Militärjet im Jahr neunzehnhundertachtundneunzig.",
+            "fact_ids": [
+              "273023786-0066"
+            ],
+            "statements": [
+              {
+                "text": "Ein damals 25-Jähriger schilderte fünf Jahrzehnte später die tiefe Betroffenheit.",
+                "fact_ids": [
+                  "273023786-0066"
+                ]
+              },
+              {
+                "text": "Er fügte hinzu, dass er nach dem zweiten schweren Unfall an der Cermisbahn, durch den Militärjet im Jahr 1998, es so bedrückend empfand, dass er wegziehen wollte.",
+                "fact_ids": [
+                  "273023786-0066"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 54,
+            "speaker": "Felix",
+            "text": "Moment. Was war das für ein zweiter Unfall an der Cermisbahn?",
+            "fact_ids": [
+              "273023786-0066"
+            ],
+            "statements": [
+              {
+                "text": "Es gab einen zweiten schweren Unfall an der Cermisbahn durch einen Militärjet im Jahr 1998.",
+                "fact_ids": [
+                  "273023786-0066"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 55,
+            "speaker": "Lena",
+            "text": "Am dritten Februar neunzehnhundertachtundneunzig durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der Cermisbahn. Die Bahn führt von Cavalese auf die Alpe Cermis. Zwanzig Menschen starben beim Absturz einer Kabine auf dieser Luftseilbahn.",
+            "fact_ids": [
+              "273066385-0000",
+              "273066385-0001"
+            ],
+            "statements": [
+              {
+                "text": "Am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn.",
+                "fact_ids": [
+                  "273066385-0000"
+                ]
+              },
+              {
+                "text": "20 Menschen starben beim Absturz einer auf dieser Luftseilbahn verkehrenden Kabine.",
+                "fact_ids": [
+                  "273066385-0001"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 56,
+            "speaker": "Felix",
+            "text": "Wurde der Unfall von neunzehnhundertsechsundsiebzig auch mit anderen Unglücken verglichen?",
+            "fact_ids": [
+              "273023786-0000"
+            ],
+            "statements": [
+              {
+                "text": "Der Seilbahnunfall von Cavalese ereignete sich am 9. März 1976.",
+                "fact_ids": [
+                  "273023786-0000"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 57,
+            "speaker": "Lena",
+            "text": "Drei weitere Rückblicke weisen auf Ähnlichkeit zum Seilbahnunfall am Monte Mottarone im Jahr zweitausendeinundzwanzig hin.",
+            "fact_ids": [
+              "273023786-0075"
+            ],
+            "statements": [
+              {
+                "text": "Drei andere Rückblicke weisen auf Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr 2021 hin.",
+                "fact_ids": [
+                  "273023786-0075"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 58,
+            "speaker": "Felix",
+            "text": "Was ist am Monte Mottarone passiert?",
+            "fact_ids": [
+              "273023786-0075"
+            ],
+            "statements": [
+              {
+                "text": "Es gab im Jahr 2021 einen Seilbahnunfall am Monte Mottarone.",
+                "fact_ids": [
+                  "273023786-0075"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 59,
+            "speaker": "Lena",
+            "text": "Am dreiundzwanzigsten Mai zweitausendeinundzwanzig, einem Pfingstsonntag, stürzte die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone ab. Vorausgegangen waren der Riss eines Zugseils und deaktivierte Fangbremsen. Vierzehn Menschen starben, ein Kind überlebte schwer verletzt.",
+            "fact_ids": [
+              "272016608-0000",
+              "272016608-0001"
+            ],
+            "statements": [
+              {
+                "text": "Am 23. Mai 2021, einem Pfingstsonntag, stürzte nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nr. 3 der Seilbahn Stresa–Monte Mottarone ab.",
+                "fact_ids": [
+                  "272016608-0000"
+                ]
+              },
+              {
+                "text": "14 Menschen starben bei diesem Unglück, ein Kind überlebte schwer verletzt.",
+                "fact_ids": [
+                  "272016608-0001"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 60,
+            "speaker": "Felix",
+            "text": "Worin liegt denn die Ähnlichkeit zu Cavalese?",
+            "fact_ids": [
+              "273023786-0075"
+            ],
+            "statements": [
+              {
+                "text": "Rückblicke weisen auf eine Ähnlichkeit zum Unfall am Monte Mottarone hin.",
+                "fact_ids": [
+                  "273023786-0075"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 61,
+            "speaker": "Lena",
+            "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+            "fact_ids": [
+              "273023786-0076"
+            ],
+            "statements": [
+              {
+                "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+                "fact_ids": [
+                  "273023786-0076"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 62,
+            "speaker": "Felix",
+            "text": "Das ist ein langer Weg von der Kabine bis zu den Gerichten. Magst du das Ganze zusammenfassen?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 63,
+            "speaker": "Lena",
+            "text": "Gern. Am neunten März neunzehnhundertsechsundsiebzig stürzte bei Cavalese eine mit dreiundvierzig Personen besetzte Kabine der Cermisbahn ab. Zweiundvierzig Menschen starben, nur eine Vierzehnjährige aus Mailand wurde gerettet. Das Tragseil war zwei Wochen zuvor behördlich kontrolliert und für in Ordnung befunden worden. Ein Riss des Tragseils war in Europa zuvor noch nie vorgekommen. Das Sicherheitssystem war schon zuvor häufig überbrückt worden, und auch diesmal geschah das nach einer telefonischen Anweisung des stellvertretenden Dienstleiters. Den Schlüssel für den Überbrückungsschalter bekam ein Elektriker der Post aus Bozen, dem die erforderliche Ausbildung zur Seilbahnführung fehlte. Danach schliffen die beiden Stahlseile aufeinander, und etwa eine Minute später riss das Tragseil. Das Kassationsgericht bestätigte die Schuld des Seilbahnführers. Beamte der technischen Kontrolle wurden freigesprochen. Fast alle Angehörigen nahmen eine Schadensersatzzahlung an. Und auch am Monte Mottarone im Jahr zweitausendeinundzwanzig war eine Sicherheitsvorrichtung bewusst und häufig außer Betrieb genommen worden.",
+            "fact_ids": [
+              "273023786-0000",
+              "273023786-0001",
+              "273023786-0023",
+              "273023786-0030",
+              "273023786-0029",
+              "273023786-0017",
+              "273023786-0013",
+              "273023786-0014",
+              "273023786-0018",
+              "273023786-0049",
+              "273023786-0042",
+              "273023786-0046",
+              "273023786-0076"
+            ],
+            "statements": [
+              {
+                "text": "Am 9. März 1976 stürzte bei Cavalese eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+                "fact_ids": [
+                  "273023786-0000"
+                ]
+              },
+              {
+                "text": "42 Menschen starben, nur eine 14-jährige Mailänderin wurde gerettet.",
+                "fact_ids": [
+                  "273023786-0001",
+                  "273023786-0023"
+                ]
+              },
+              {
+                "text": "Das Tragseil war zwei Wochen zuvor behördlich kontrolliert und für in Ordnung befunden worden.",
+                "fact_ids": [
+                  "273023786-0030"
+                ]
+              },
+              {
+                "text": "Ein Riss des Tragseils war in Europa zuvor noch nie vorgekommen.",
+                "fact_ids": [
+                  "273023786-0029"
+                ]
+              },
+              {
+                "text": "Das Sicherheitssystem wurde schon zuvor häufig überbrückt, und auch diesmal nach einer telefonischen Anweisung des stellvertretenden Dienstleiters.",
+                "fact_ids": [
+                  "273023786-0017"
+                ]
+              },
+              {
+                "text": "Den Schlüssel für den Überbrückungsschalter bekam der Elektriker der Post aus Bozen, der nicht die erforderliche Ausbildung zur Seilbahnführung hatte.",
+                "fact_ids": [
+                  "273023786-0013",
+                  "273023786-0014"
+                ]
+              },
+              {
+                "text": "Die beiden Stahlseile schliffen aufeinander, bis etwa eine Minute später das Tragseil riss.",
+                "fact_ids": [
+                  "273023786-0018"
+                ]
+              },
+              {
+                "text": "Das Kassationsgericht bestätigte die Schuld des Seilbahnführers.",
+                "fact_ids": [
+                  "273023786-0049"
+                ]
+              },
+              {
+                "text": "Beamte, denen die behördliche technische Kontrolle oblag, wurden freigesprochen.",
+                "fact_ids": [
+                  "273023786-0042"
+                ]
+              },
+              {
+                "text": "Fast alle Angehörigen der Verunglückten nahmen eine Schadensersatzzahlung an.",
+                "fact_ids": [
+                  "273023786-0046"
+                ]
+              },
+              {
+                "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+                "fact_ids": [
+                  "273023786-0076"
+                ]
+              }
+            ]
+          }
+        ],
+        "problems": [
+          {
+            "turn_index": 22,
+            "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15 und 16 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 24,
+            "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15, 16 und 22 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 34,
+            "reason": "Der Fakt 273023786-0013 wurde schon in Redebeitrag 17 und 18 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 36,
+            "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15, 16, 22 und 24 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 60,
+            "reason": "Der Fakt 273023786-0075 wurde schon in Redebeitrag 57 und 58 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          }
+        ],
+        "used_fact_ids": [
+          "273023786-0014",
+          "273023786-0037",
+          "273023786-0017",
+          "273023786-0011",
+          "273023786-0018",
+          "273023786-0019",
+          "273023786-0020",
+          "273023786-0023",
+          "273023786-0026",
+          "273023786-0013",
+          "273023786-0061",
+          "273023786-0049",
+          "273023786-0042",
+          "273023786-0043",
+          "273023786-0057",
+          "273023786-0055",
+          "272177420-0002",
+          "273023786-0062",
+          "273023786-0001",
+          "273023786-0046",
+          "273023786-0066",
+          "273066385-0000",
+          "273066385-0001",
+          "273023786-0000",
+          "273023786-0075",
+          "272016608-0000",
+          "272016608-0001",
+          "273023786-0076",
+          "273023786-0030",
+          "273023786-0029"
+        ]
+      },
+      "judgements": [
+        {
+          "turn_index": 19,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.91
+          },
+          "jev_error": null,
+          "reason": "Der Fakt-Satz sagt, dass er den Schlüssel für den Überbrückungsschalter der Sicherheitsvorrichtung ausgehändigt bekam, aber nicht die erforderliche Ausbildung zur Seilbahnführung hatte. Der Redebeitrag gibt das inhaltlich gleich wieder. Das Bezugswort „er“ wird zum „Seilbahnführer“ aufgelöst, was der Kontext so bestimmt (Seilbahnführer für den unteren Abschnitt). Das „Nein“ beantwortet die Frage des vorherigen Redebeitrags, die sich auf denselben Mann bezieht. Es gibt keine zusätzlichen Angaben und keine Fragen mit Prämissen."
+        },
+        {
+          "turn_index": 20,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.89
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag besteht aus einer Reaktion („Puh.“) und einer Nachfrage nach dem zuvor genannten Schlüssel für den Überbrückungsschalter. Die Frage fragt nur, was man darüber weiß, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Sie ist damit belegfrei, und es gibt keine Behauptung, die belegt werden müsste."
+        },
+        {
+          "turn_index": 21,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 22,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15 und 16 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 23,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.6
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Ersuchen des Präsidenten der Cermisbahn, mehr Personen transportieren, Dienstleiter (capo servizio) und technischer Direktor, Verkürzung der Fahrdauer, Jahr vor dem Unfall, von 220 auf 134 Meter. Das Auflösen von „diesen Bereich“ zu „Bereich der verlangsamten Fahrt an den Stützen“ ergibt sich aus dem Kontext und ist ein erlaubter Bezugsaufbau. Der Gegenstand (Bereich der verlangsamten Fahrt an den Stützen) passt zur vorherigen Frage nach weiteren Eingriffen. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+        },
+        {
+          "turn_index": 24,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15, 16 und 22 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 25,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.92
+          },
+          "jev_error": null,
+          "reason": "Alle drei Aussagen (die beiden Stahlseile schliffen aufeinander, etwa eine Minute später riss das Tragseil, es war dadurch zunehmend beschädigt worden) folgen direkt aus dem Fakt-Satz. Der Gegenstand ist eindeutig, da der Artikel den Seilbahnunfall behandelt und Felix' Frage zum Wiederanfahren passt. Der Redebeitrag enthält keine weiteren Behauptungen oder Fragen."
+        },
+        {
+          "turn_index": 26,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "vollstaendig": 0.95
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 27,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 28,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.78
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag enthält nur eine Reaktion („Das ist furchtbar“, ein Gefühl im Moment) und eine offene Nachfrage („Wie ging es danach weiter?“). Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nichts als Tatsache voraus, das nicht gesagt wurde. Es gibt keine Behauptung, die belegt werden müsste."
+        },
+        {
+          "turn_index": 29,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 30,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.85
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine reine Nachfrage zum weiteren Ablauf („Wie lief danach die Hilfe … ab?“). Sie setzt nur voraus, dass es an der Unglücksstelle Hilfe gab. Das ist eine übliche Überleitungsfrage und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Eine Behauptung enthält der Beitrag nicht, daher sind keine Fakt-IDs nötig."
+        },
+        {
+          "turn_index": 31,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 32,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.87
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag enthält nur Reaktionen: \"Das macht sprachlos.\" ist ein Gefühl im Moment, und \"Gab es bei den Einsätzen noch etwas Besonderes?\" ist eine offene Nachfrage ohne vorweggenommene Einzelheit. Sie setzt lediglich voraus, dass es noch etwas zu erzählen gibt. Behauptungen oder Prämissen, die Fakt-Sätze bräuchten, gibt es nicht."
+        },
+        {
+          "turn_index": 33,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 34,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0013 wurde schon in Redebeitrag 17 und 18 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 35,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.92
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen direkt aus dem Fakt-Satz: dreizehn Tage nach dem Unfall, Versuch der Zertifizierung, die für die Seilbahnführung erforderlich wurde, auf Veranlassung der Betreibergesellschaft der Cermisbahn, Prüfung nicht bestanden. Der Gegenstand (der Seilbahnführer nach dem Unfall) passt zur vorherigen Frage und zum Artikelthema. Es gibt keine zusätzlichen Angaben, Fragen oder nicht belegten Aussagen."
+        },
+        {
+          "turn_index": 36,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15, 16, 22 und 24 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 37,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.98,
+            "aussage_2": 0.99,
+            "aussage_3": 0.99,
+            "aussage_4": 0.99,
+            "vollstaendig": 0.94
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen des Redebeitrags folgen aus dem Fakt-Satz: Kassationsgericht, Jahr 1979, Bestätigung der Schuld des Seilbahnführers, die Begründung (qualifizierter Elektriker, keine Ursachensuche vor dem Deaktivieren der Sicherheitsanlage, offenkundige Nachlässigkeit und Unvorsichtigkeit, Zurechnung, mögliche Mitschuld nicht angeklagter Personen) sowie die fehlende Schuld von Präsident, technischem Direktor und Dienstleiter. Die indirekte Rede ist eine zulässige Umformulierung des Zitats. Der Gegenstand ist eindeutig, da der Artikel den Seilbahnunfall von Cavalese behandelt und Felix' Frage nach der gerichtlichen Beurteilung passt. Es gibt keine zusätzlichen Angaben und keine Fragen mit unbelegten Prämissen."
+        },
+        {
+          "turn_index": 38,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.82
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine reine Nachfrage ohne Fakt-IDs. Sie knüpft an das Gesagte (Schuldfrage, Freispruch der Verantwortlichen der Cermisbahn) an und fragt nach etwas Neuem, ohne eine konkrete Einzelheit, Wertung oder Vermutung vorwegzunehmen. Die Voraussetzung, dass es eine Behördenseite gibt, ist eine allgemeine Nachfrage-Voraussetzung und keine Prämisse mit eigenem Faktengehalt. Daher belegfrei und zulässig."
+        },
+        {
+          "turn_index": 39,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 40,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.78
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine offene Nachfrage ohne Fakt-IDs. \"noch etwas Grundsätzliches angemerkt\" setzt nur voraus, dass es etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Es wird keine Behauptung aufgestellt, daher ist er belegfrei zulässig."
+        },
+        {
+          "turn_index": 41,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 42,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.89
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine Nachfrage, die an Lenas Aussage über fehlende Gesetze anknüpft. Sie nimmt keine bestimmte Einzelheit vorweg und behauptet nicht, dass es später Vorschriften gab, sondern fragt nur danach. Das ist eine belegfreie Nachfrage, und das Thema (Kompetenz der Seilbahn-Betreiber) deckt sich mit dem zitierten Fakt."
+        },
+        {
+          "turn_index": 43,
+          "accepted": false,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.8,
+            "vollstaendig": 0.79
+          },
+          "jev_error": null,
+          "reason": "Der zitierte Fakt-Satz sagt nur, dass \"sie\" teilweise schon vor dem Unfall verfasst und beschlossen worden waren. Dass es Vorschriften zur Kompetenz des verantwortlichen Technikers und des Dienstleiters und zur Zertifizierung von Mitarbeitern gibt, steht nur im Kontext, und der gilt nicht als Beleg. Der Redebeitrag löst das Bezugswort \"Sie\" zwar auf, aber die Sätze 1 und 2 sind durch den Fakt-Satz nicht gedeckt. Nur der letzte Satz folgt aus ihm. Außerdem sagt der Redebeitrag \"Es gibt\" in der Gegenwart, während der Kontext von Veröffentlichung und Weiterentwicklung in den Folgejahren spricht."
+        },
+        {
+          "turn_index": 44,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.89
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag besteht aus einer Reaktion („Interessant.“) und einer Nachfrage zur Überleitung („Wie ging es mit den Gerichtsverfahren weiter?“). Die Frage setzt nur voraus, dass es zu den Gerichtsverfahren etwas zu erzählen gibt, und nimmt keine konkrete Einzelheit, Wertung oder Vermutung vorweg. Damit ist alles belegfrei, und es sind keine Fakt-Sätze nötig."
+        },
+        {
+          "turn_index": 45,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.22
+          },
+          "jev_error": null,
+          "reason": "Die Aussage stimmt mit dem Fakt-Satz überein: zweite Instanz, 1986, Einstellung wegen Verjährung. Der Gegenstand ist eindeutig, denn das Thema des Artikels ist der Seilbahnunfall von Cavalese und der vorherige Redebeitrag fragt nach den Gerichtsverfahren. „Ein weiteres Verfahren“ ist eine Überleitung, die zum Kontext passt (ein anderes Verfahren, ebenfalls mit Verurteilung in erster Instanz). Es kommen keine zusätzlichen Angaben hinzu und es gibt keine Fragen mit Prämisse."
+        },
+        {
+          "turn_index": 46,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.93
+          },
+          "jev_error": null,
+          "reason": "Felix stellt nur eine Nachfrage mit Bitte um Erklärung des Begriffs Verjährung. Sie enthält keine Behauptung und keine Prämisse, die eine bestimmte Einzelheit oder Wertung vorwegnimmt. Der Begriff stammt aus Lenas vorherigem Beitrag und aus dem zitierten Fakt. Damit ist der Beitrag belegfrei und zulässig."
+        },
+        {
+          "turn_index": 47,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 48,
+          "accepted": false,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.66
+          },
+          "jev_error": null,
+          "reason": "Die Frage „Wie ist es dem Seilbahnführer nach seinem Prozess ergangen?“ setzt als Tatsache voraus, dass es einen Prozess gegen den Seilbahnführer gab. Das sagt der vorherige Redebeitrag nicht, er handelt nur von der Verfolgungsverjährung. Der zitierte Fakt nennt nur eine Bestätigung der Schuld durch das Kassationsgericht 1979. Dass es einen Prozess gab, folgt daraus nur indirekt. Der Fakt behandelt außerdem das Urteil, nicht das Ergehen danach. Eine offene Nachfrage wäre belegfrei, hier aber wird ein Prozess als Gegenstand vorausgesetzt, ohne dass die Fakten ihn eindeutig stützen. Zudem wird der Seilbahnführer im Gespräch ohne Bezug zur Verjährung eingeführt."
+        },
+        {
+          "turn_index": 49,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 50,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.8
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag besteht nur aus einer Reaktion („Das ist bitter.“) und einer Nachfrage („Und die Angehörigen der Opfer?“). Beides ist belegfrei. Die Nachfrage setzt keine bestimmte Einzelheit, Wertung oder Vermutung voraus, sondern fragt nur nach etwas Neuem. Der zitierte Fakt wird nicht als Behauptung verwendet, es entsteht also keine unbelegte Aussage."
+        },
+        {
+          "turn_index": 51,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 52,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.82
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine offene Nachfrage ohne Fakt-IDs. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern fragt nur, ob es zum Unfall Zeitzeugen gibt, die sich später geäußert haben. Das ist belegfrei, und der Redebeitrag enthält keine Behauptung."
+        },
+        {
+          "turn_index": 53,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.94
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus dem Fakt-Satz: ein damals 25-Jähriger schilderte fünf Jahrzehnte später die Betroffenheit, nach dem zweiten schweren Unfall an der Cermisbahn empfand er alles so bedrückend, dass er wegziehen wollte, und der zweite Unfall war der durch den Militärjet 1998. Der Gegenstand ist eindeutig (Seilbahnunfall von Cavalese, Cermisbahn), und es gibt keine zusätzlichen Angaben oder Fragen mit Prämissen."
+        },
+        {
+          "turn_index": 54,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.91
+          },
+          "jev_error": null,
+          "reason": "Felix stellt nur eine Nachfrage mit Bitte um Erklärung. Sie nimmt keine neue Einzelheit vorweg: Der zweite Unfall an der Cermisbahn wurde im vorherigen Redebeitrag genannt und steht im Fakt-Satz. Die Frage ist belegfrei, daher ist nichts unbelegt."
+        },
+        {
+          "turn_index": 55,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.95
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 56,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.77
+          },
+          "jev_error": null,
+          "reason": "Die Frage ist eine Nachfrage. Ihre einzige Sachangabe, dass es 1976 einen Unfall gab, folgt aus dem Fakt-Satz (Seilbahnunfall von Cavalese am 9. März 1976). Dass es Vergleiche gab, nimmt die Frage nicht als Tatsache vorweg, sondern fragt danach. Der Gegenstand ist eindeutig, weil der Redebeitrag den Unfall von 1976 selbst nennt."
+        },
+        {
+          "turn_index": 57,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.84
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag gibt den Fakt-Satz sinngemäß wieder: Drei andere Rückblicke weisen auf Ähnlichkeit zum Seilbahnunfall am Monte Mottarone 2021 hin. Der Gegenstand ist eindeutig, da der Artikel den Unfall von Cavalese (1976) behandelt, auf den sich Felix' Frage bezieht. Es gibt keine zusätzlichen Angaben, und die Zahl der Todesopfer wird nicht genannt, aber auch nicht falsch wiedergegeben. Der Redebeitrag enthält keine Frage und keine unbelegten Zusätze."
+        },
+        {
+          "turn_index": 58,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.87
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine reine Nachfrage, die um Erklärung bittet und den von Lena genannten Gegenstand (Monte Mottarone) wieder aufgreift. Er enthält keine Behauptung und keine Prämisse, die erst die Antwort liefern würde. Dass am Monte Mottarone etwas passiert ist, nennt Lena zuvor selbst, und der Fakt-Satz nennt den Seilbahnunfall dort 2021. Die Nachfrage ist daher belegfrei und zulässig."
+        },
+        {
+          "turn_index": 59,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 1.0,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 60,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0075 wurde schon in Redebeitrag 57 und 58 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 61,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.41,
+            "vollstaendig": 0.86
+          },
+          "jev_error": null,
+          "reason": "Der Fakt-Satz nennt mit „Auch dieser“ den Unfall am Monte Mottarone, wie der Kontext (Ähnlichkeit zum Mottarone-Unglück 2021) eindeutig bestimmt. Der Redebeitrag löst den Bezug auf und fügt nichts hinzu: bewusst und häufig außer Betrieb genommene Sicherheitsvorrichtung. Er beantwortet Felix' Frage nach der Ähnlichkeit zu Cavalese passend, und die Aussage steht im Artikel zu Cavalese, der den Vergleich zieht. Der Satz enthält keine weiteren Behauptungen."
+        },
+        {
+          "turn_index": 62,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.63
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag enthält keine Faktenbehauptung. \"Das ist ein langer Weg von der Kabine bis zu den Gerichten\" ist eine Überleitung bzw. ein Wiederaufgreifen des eben Gesagten und fügt keine neue Information hinzu. \"Magst du das Ganze zusammenfassen?\" ist eine Bitte um Erklärung ohne vorweggenommene Einzelheit oder Wertung. Ohne Fakt-IDs ist das zulässig, weil nur Reaktionen vorliegen."
+        },
+        {
+          "turn_index": 63,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.96,
+            "aussage_2": 0.99,
+            "aussage_3": 0.95,
+            "aussage_4": 0.99,
+            "aussage_5": 0.97,
+            "aussage_6": 0.99,
+            "aussage_7": 0.99,
+            "aussage_8": 0.99,
+            "aussage_9": 0.99,
+            "aussage_10": 0.91,
+            "vollstaendig": 0.56
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus den zitierten Fakt-Sätzen. Das gilt für Datum, Kabine mit 43 Personen, 42 Tote und die gerettete Vierzehnjährige aus Mailand, die Kontrolle des Tragseils zwei Wochen zuvor, den in Europa neuen Riss, die häufige Überbrückung nach telefonischer Anweisung, den Schlüssel für den Elektriker aus Bozen ohne Ausbildung, das Aufeinanderschleifen der Seile und den Riss etwa eine Minute später. Ebenso gedeckt sind das Kassationsgericht, der Freispruch der Beamten und die Schadensersatzzahlung fast aller Angehörigen. Die Aussage zu [273023786-0076] stützt sich auf den Kontext, der \"dieser\" eindeutig als Unfall am Monte Mottarone 2021 bestimmt. Der Redebeitrag löst diesen Bezug nur auf, das ist erlaubt. Die Einleitung \"Gern.\" ist belegfrei."
+        }
+      ],
+      "aliases": {
+        "F1": "273023786-0000",
+        "F2": "273023786-0001",
+        "F3": "273023786-0013",
+        "F4": "273023786-0017",
+        "F5": "273023786-0023",
+        "F6": "273023786-0011",
+        "F7": "273023786-0029",
+        "F8": "273023786-0026",
+        "F9": "273023786-0014",
+        "F10": "273023786-0076",
+        "F11": "273023786-0075",
+        "F12": "273023786-0066",
+        "F13": "273023786-0018",
+        "F14": "273023786-0043",
+        "F15": "273023786-0042",
+        "F16": "273023786-0037",
+        "F17": "273023786-0061",
+        "F18": "273023786-0055",
+        "F19": "273023786-0030",
+        "F20": "273023786-0031",
+        "F21": "273023786-0012",
+        "F22": "273023786-0019",
+        "F23": "273023786-0020",
+        "F24": "273023786-0035",
+        "F25": "273023786-0062",
+        "F26": "273023786-0049",
+        "F27": "273023786-0057",
+        "F28": "273023786-0046",
+        "F29": "273066385-0000",
+        "F30": "273066385-0001",
+        "F31": "272016608-0000",
+        "F32": "272016608-0001",
+        "F33": "270734564-0000",
+        "F34": "272177420-0002"
+      },
+      "regeneration": "continuation",
+      "continued_from": 19,
+      "fresh_reason": null,
+      "continuation_reason": "Der Fakt-Satz nennt den Gegenstand nur mit „Er“. Dass dieser „Er“ der Elektriker aus Bozen ist, steht allein im Kontext, der als nicht belegt gilt. Die Auflösung des Bezugsworts zu „Der Elektriker aus Bozen“ ist an sich erlaubt, weil der Kontext den Gegenstand so bestimmt. Die Aussage trifft aber auf die vorherige Frage („Hatte er für diese Aufgabe eine Ausbildung?“) zu, die keinen Namen nennt. Zuhörer wüssten ohne den Kontext nicht, wer gemeint ist. Der Fakt-Satz selbst belegt „Elektriker“ und „aus Bozen“ nicht. Diese Angaben stehen nur im Kontext und sind deshalb nicht belegt."
+    },
+    {
+      "conversation": 2,
+      "reason": "Turn regeneration budget used up (judge, 2x).",
+      "excluded_fact_ids": [
+        "273023786-0014",
+        "273023786-0049",
+        "273023786-0057"
+      ],
+      "dialog": {
+        "turns": [
+          {
+            "index": 30,
+            "speaker": "Felix",
+            "text": "Interessant. Jetzt würde ich gern die Hintergründe verstehen. Gab es vor dem Unfall etwas an der Bahn, das verändert wurde?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 31,
+            "speaker": "Lena",
+            "text": "Ja, im Jahr vor dem Unfall wurde an der Cermisbahn etwas verändert. Auf Ersuchen des Präsidenten der Cermisbahn, mehr Personen transportieren zu können, kürzten der Dienstleiter, der sogenannte capo servizio, und der technische Direktor einen Bereich von zweihundertzwanzig auf einhundertvierunddreißig Meter. Damit wollten sie die Fahrdauer verkürzen.",
+            "fact_ids": [
+              "273023786-0011"
+            ],
+            "statements": [
+              {
+                "text": "Auf Ersuchen des Präsidenten der Cermisbahn, mehr Personen transportieren zu können, reduzierten der Dienstleiter (capo servizio) und der technische Direktor einen Bereich zur Verkürzung der Fahrdauer bereits im Jahr vor dem Unfall von 220 auf 134 Meter.",
+                "fact_ids": [
+                  "273023786-0011"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 32,
+            "speaker": "Felix",
+            "text": "Das ist ein wichtiger Baustein. Was haben die Ermittlungen noch über den Hergang ergeben, nachdem es die ersten Hinweise gab?",
+            "fact_ids": [
+              "273023786-0035"
+            ],
+            "statements": [
+              {
+                "text": "Es gab erste Hinweise auf die Unfallursache.",
+                "fact_ids": [
+                  "273023786-0035"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 33,
+            "speaker": "Lena",
+            "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch. Eine überhöhte Fahrgeschwindigkeit der Kabine hätte den Seilüberschlag verursacht. Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+            "fact_ids": [
+              "273023786-0037"
+            ],
+            "statements": [
+              {
+                "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch.",
+                "fact_ids": [
+                  "273023786-0037"
+                ]
+              },
+              {
+                "text": "Eine überhöhte Fahrgeschwindigkeit der Kabine hätte den Seilüberschlag verursacht.",
+                "fact_ids": [
+                  "273023786-0037"
+                ]
+              },
+              {
+                "text": "Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+                "fact_ids": [
+                  "273023786-0037"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 34,
+            "speaker": "Felix",
+            "text": "Das macht nachdenklich. Wie ging es für die Angehörigen der Verunglückten weiter?",
+            "fact_ids": [
+              "273023786-0001"
+            ],
+            "statements": [
+              {
+                "text": "Bei dem Unfall starben 42 Menschen.",
+                "fact_ids": [
+                  "273023786-0001"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 35,
+            "speaker": "Lena",
+            "text": "Fast alle Angehörigen der Verunglückten nahmen eine Schadensersatzzahlung an. Sie lag in einer Gesamthöhe von etwa eins Komma zwei Milliarden Lire. Damit schieden sie aus dem Gerichtsverfahren aus.",
+            "fact_ids": [
+              "273023786-0046"
+            ],
+            "statements": [
+              {
+                "text": "Fast alle Angehörigen der Verunglückten hatten eine Schadensersatzzahlung in einer Gesamthöhe von etwa 1,2 Milliarden Lire angenommen und waren damit aus dem Gerichtsverfahren ausgeschieden.",
+                "fact_ids": [
+                  "273023786-0046"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 36,
+            "speaker": "Felix",
+            "text": "Und wie ging das Gerichtsverfahren für die übrigen Beteiligten aus?",
+            "fact_ids": [
+              "273023786-0046"
+            ],
+            "statements": [
+              {
+                "text": "Fast alle Angehörigen schieden aus dem Gerichtsverfahren aus.",
+                "fact_ids": [
+                  "273023786-0046"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 37,
+            "speaker": "Lena",
+            "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+            "fact_ids": [
+              "273023786-0042"
+            ],
+            "statements": [
+              {
+                "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+                "fact_ids": [
+                  "273023786-0042"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 38,
+            "speaker": "Felix",
+            "text": "Hat das Gericht darüber hinaus noch etwas angemerkt?",
+            "fact_ids": [
+              "273023786-0042"
+            ],
+            "statements": [
+              {
+                "text": "Beamte, die für die behördliche technische Kontrolle zuständig waren, wurden freigesprochen.",
+                "fact_ids": [
+                  "273023786-0042"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 39,
+            "speaker": "Lena",
+            "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe. Auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+            "fact_ids": [
+              "273023786-0043"
+            ],
+            "statements": [
+              {
+                "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+                "fact_ids": [
+                  "273023786-0043"
+                ]
+              },
+              {
+                "text": "Auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+                "fact_ids": [
+                  "273023786-0043"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 40,
+            "speaker": "Felix",
+            "text": "Und wie endete das Verfahren am Ende insgesamt?",
+            "fact_ids": [
+              "273023786-0046"
+            ],
+            "statements": [
+              {
+                "text": "Es gab ein Gerichtsverfahren, aus dem fast alle Angehörigen ausgeschieden waren.",
+                "fact_ids": [
+                  "273023786-0046"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 41,
+            "speaker": "Lena",
+            "text": "Das Verfahren wurde in zweiter Instanz im Jahr neunzehnhundertsechsundachtzig eingestellt. Der Grund war Verjährung.",
+            "fact_ids": [
+              "273023786-0055"
+            ],
+            "statements": [
+              {
+                "text": "In zweiter Instanz wurde das Verfahren 1986 aufgrund von Verjährung eingestellt.",
+                "fact_ids": [
+                  "273023786-0055"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 42,
+            "speaker": "Felix",
+            "text": "Verjährung, das müsstest du mir kurz erklären. Was heißt das genau?",
+            "fact_ids": [
+              "273023786-0055"
+            ],
+            "statements": [
+              {
+                "text": "Das Verfahren wurde aufgrund von Verjährung eingestellt.",
+                "fact_ids": [
+                  "273023786-0055"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 43,
+            "speaker": "Lena",
+            "text": "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar. Das heißt, die Straftat kann nicht mehr verfolgt werden.",
+            "fact_ids": [
+              "272177420-0002"
+            ],
+            "statements": [
+              {
+                "text": "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar, das heißt, die Straftat kann nicht mehr verfolgt werden.",
+                "fact_ids": [
+                  "272177420-0002"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 44,
+            "speaker": "Felix",
+            "text": "Danke dir. Dann wüsste ich gern, was aus dem Seilbahnführer wurde, der das Sicherheitssystem überbrückt hat.",
+            "fact_ids": [
+              "273023786-0013",
+              "273023786-0017"
+            ],
+            "statements": [
+              {
+                "text": "Der Seilbahnführer war an diesem Tag für den unteren Abschnitt bestimmt worden.",
+                "fact_ids": [
+                  "273023786-0013"
+                ]
+              },
+              {
+                "text": "Der Seilbahnführer überbrückte das Sicherheitssystem.",
+                "fact_ids": [
+                  "273023786-0017"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 45,
+            "speaker": "Lena",
+            "text": "Der Seilbahnführer saß in Untersuchungshaft und erhielt eine dreijährige Haftstrafe. Daraus wurde er nach neun Monaten entlassen. Danach war er gesellschaftlich weitgehend isoliert. Nach eigenem Bekunden war er außerdem anhaltender Stigmatisierung ausgesetzt.",
+            "fact_ids": [
+              "273023786-0062"
+            ],
+            "statements": [
+              {
+                "text": "Nach Untersuchungshaft und dreijähriger Haftstrafe, aus der er nach 9 Monaten entlassen wurde, war der Seilbahnführer gesellschaftlich weitgehend isoliert.",
+                "fact_ids": [
+                  "273023786-0062"
+                ]
+              },
+              {
+                "text": "Nach eigenem Bekunden war der Seilbahnführer anhaltender Stigmatisierung ausgesetzt.",
+                "fact_ids": [
+                  "273023786-0062"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 46,
+            "speaker": "Felix",
+            "text": "Das geht unter die Haut. Gibt es Zeitzeugen, die sich später zu dem Unglück geäußert haben?",
+            "fact_ids": [
+              "273023786-0000"
+            ],
+            "statements": [
+              {
+                "text": "Es gab einen Unfall an der Cermisbahn.",
+                "fact_ids": [
+                  "273023786-0000"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 47,
+            "speaker": "Lena",
+            "text": "Ein Zeitzeuge, damals fünfundzwanzig Jahre alt, schilderte fünf Jahrzehnte später die tiefe Betroffenheit. Er fügte hinzu, dass er es nach dem zweiten schweren Unfall an der Cermisbahn, durch den Militärjet im Jahr neunzehnhundertachtundneunzig, so bedrückend empfand, dass er wegziehen wollte.",
+            "fact_ids": [
+              "273023786-0066"
+            ],
+            "statements": [
+              {
+                "text": "Ein damals 25-Jähriger schilderte fünf Jahrzehnte später die tiefe Betroffenheit und fügte hinzu, dass er es nach dem zweiten schweren Unfall an der Cermisbahn durch den Militärjet im Jahr 1998 so bedrückend empfand, dass er wegziehen wollte.",
+                "fact_ids": [
+                  "273023786-0066"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 48,
+            "speaker": "Felix",
+            "text": "Von einem zweiten schweren Unfall war da die Rede. Was ist damals passiert?",
+            "fact_ids": [
+              "273023786-0066"
+            ],
+            "statements": [
+              {
+                "text": "Es gab einen zweiten schweren Unfall an der Cermisbahn durch einen Militärjet im Jahr 1998.",
+                "fact_ids": [
+                  "273023786-0066"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 49,
+            "speaker": "Lena",
+            "text": "Beim Seilbahnunfall von Cavalese am dritten Februar neunzehnhundertachtundneunzig durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der Cermisbahn. Sie führt von Cavalese auf die Alpe Cermis. Zwanzig Menschen starben beim Absturz einer Kabine auf dieser Luftseilbahn.",
+            "fact_ids": [
+              "273066385-0000",
+              "273066385-0001"
+            ],
+            "statements": [
+              {
+                "text": "Beim Seilbahnunfall von Cavalese am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn.",
+                "fact_ids": [
+                  "273066385-0000"
+                ]
+              },
+              {
+                "text": "20 Menschen starben beim Absturz einer auf der Cermisbahn verkehrenden Kabine.",
+                "fact_ids": [
+                  "273066385-0001"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 50,
+            "speaker": "Felix",
+            "text": "Das ist kaum zu fassen. Wie wird der Unfall von neunzehnhundertsechsundsiebzig heute rückblickend betrachtet?",
+            "fact_ids": [
+              "273023786-0000"
+            ],
+            "statements": [
+              {
+                "text": "Der Seilbahnunfall von Cavalese ereignete sich am 9. März 1976.",
+                "fact_ids": [
+                  "273023786-0000"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 51,
+            "speaker": "Lena",
+            "text": "Drei Rückblicke weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone im Jahr zweitausendeinundzwanzig hin. Bei diesem Unfall starben vierzehn Menschen.",
+            "fact_ids": [
+              "273023786-0075"
+            ],
+            "statements": [
+              {
+                "text": "Drei Rückblicke weisen auf Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr 2021 hin, bei dem 14 Menschen starben.",
+                "fact_ids": [
+                  "273023786-0075"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 52,
+            "speaker": "Felix",
+            "text": "Worin besteht diese Ähnlichkeit?",
+            "fact_ids": [
+              "273023786-0075"
+            ],
+            "statements": [
+              {
+                "text": "Rückblicke weisen auf eine Ähnlichkeit zum Unfall am Monte Mottarone hin.",
+                "fact_ids": [
+                  "273023786-0075"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 53,
+            "speaker": "Lena",
+            "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+            "fact_ids": [
+              "273023786-0076"
+            ],
+            "statements": [
+              {
+                "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+                "fact_ids": [
+                  "273023786-0076"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 54,
+            "speaker": "Felix",
+            "text": "Das ist bedrückend. Was ist am Monte Mottarone damals genau geschehen?",
+            "fact_ids": [
+              "273023786-0075"
+            ],
+            "statements": [
+              {
+                "text": "Es gab einen Seilbahnunfall am Monte Mottarone im Jahr 2021.",
+                "fact_ids": [
+                  "273023786-0075"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 55,
+            "speaker": "Lena",
+            "text": "Beim Seilbahnunfall am Monte Mottarone stürzte am dreiundzwanzigsten Mai zweitausendeinundzwanzig, einem Pfingstsonntag, die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone ab. Das geschah nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen.",
+            "fact_ids": [
+              "272016608-0000"
+            ],
+            "statements": [
+              {
+                "text": "Beim Seilbahnunfall am Monte Mottarone stürzte am 23. Mai 2021, einem Pfingstsonntag, nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nr. 3 der Seilbahn Stresa–Monte Mottarone ab.",
+                "fact_ids": [
+                  "272016608-0000"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 56,
+            "speaker": "Felix",
+            "text": "Dann sind wir wohl am Ende angekommen. Lena, magst du das Wichtigste noch einmal kurz zusammenfassen?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 57,
+            "speaker": "Lena",
+            "text": "Gern. Am neunten März neunzehnhundertsechsundsiebzig stürzte bei Cavalese in den italienischen Alpen eine mit dreiundvierzig Personen besetzte Kabine der Cermisbahn ab. Zweiundvierzig Menschen starben, eine Person wurde schwer verletzt. Bis heute ist es der schwerste Unfall einer Luftseilbahn. Das Sicherheitssystem wurde schon zuvor häufig vom Seilbahnführer überbrückt, auch diesmal nach einer telefonischen Anweisung des stellvertretenden Dienstleiters. Die beiden Stahlseile schliffen aufeinander, bis das zunehmend beschädigte Tragseil riss. Bereits im Jahr vor dem Unfall war der Bereich der verlangsamten Fahrt von zweihundertzwanzig auf einhundertvierunddreißig Meter verkürzt worden. Beamte, denen die behördliche technische Kontrolle oblag, wurden freigesprochen. Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe. In zweiter Instanz wurde das Verfahren neunzehnhundertsechsundachtzig aufgrund von Verjährung eingestellt. Der Seilbahnführer war nach Untersuchungshaft und Haftstrafe gesellschaftlich weitgehend isoliert. Im Jahr neunzehnhundertachtundneunzig durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der Cermisbahn, und zwanzig Menschen starben. Und drei Rückblicke weisen auf Ähnlichkeit zum Unfall am Monte Mottarone hin, der ebenfalls aus einer bewusst außer Betrieb genommenen Sicherheitsvorrichtung resultierte.",
+            "fact_ids": [
+              "273023786-0000",
+              "273023786-0001",
+              "273023786-0017",
+              "273023786-0018",
+              "273023786-0011",
+              "273023786-0042",
+              "273023786-0043",
+              "273023786-0055",
+              "273023786-0062",
+              "273066385-0000",
+              "273066385-0001",
+              "273023786-0075",
+              "273023786-0076"
+            ],
+            "statements": [
+              {
+                "text": "Am 9. März 1976 stürzte bei Cavalese in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+                "fact_ids": [
+                  "273023786-0000"
+                ]
+              },
+              {
+                "text": "Es gab 42 Tote und eine Schwerverletzte; bis heute ist es der schwerste Unfall einer Luftseilbahn.",
+                "fact_ids": [
+                  "273023786-0001"
+                ]
+              },
+              {
+                "text": "Das Sicherheitssystem wurde schon zuvor häufig und auch diesmal nach einer telefonischen Anweisung des stellvertretenden Dienstleiters vom Seilbahnführer überbrückt.",
+                "fact_ids": [
+                  "273023786-0017"
+                ]
+              },
+              {
+                "text": "Die beiden Stahlseile schliffen aufeinander, bis das zunehmend beschädigte Tragseil riss.",
+                "fact_ids": [
+                  "273023786-0018"
+                ]
+              },
+              {
+                "text": "Der Bereich der verlangsamten Fahrt wurde bereits im Jahr vor dem Unfall von 220 auf 134 Meter reduziert.",
+                "fact_ids": [
+                  "273023786-0011"
+                ]
+              },
+              {
+                "text": "Beamte, denen die behördliche technische Kontrolle oblag, wurden freigesprochen.",
+                "fact_ids": [
+                  "273023786-0042"
+                ]
+              },
+              {
+                "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+                "fact_ids": [
+                  "273023786-0043"
+                ]
+              },
+              {
+                "text": "In zweiter Instanz wurde das Verfahren 1986 aufgrund von Verjährung eingestellt.",
+                "fact_ids": [
+                  "273023786-0055"
+                ]
+              },
+              {
+                "text": "Nach Untersuchungshaft und Haftstrafe war der Seilbahnführer gesellschaftlich weitgehend isoliert.",
+                "fact_ids": [
+                  "273023786-0062"
+                ]
+              },
+              {
+                "text": "1998 durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der Cermisbahn.",
+                "fact_ids": [
+                  "273066385-0000"
+                ]
+              },
+              {
+                "text": "20 Menschen starben beim Absturz der Kabine.",
+                "fact_ids": [
+                  "273066385-0001"
+                ]
+              },
+              {
+                "text": "Drei Rückblicke weisen auf Ähnlichkeit zum Seilbahnunfall am Monte Mottarone hin.",
+                "fact_ids": [
+                  "273023786-0075"
+                ]
+              },
+              {
+                "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst außer Betrieb genommenen Sicherheitsvorrichtung.",
+                "fact_ids": [
+                  "273023786-0076"
+                ]
+              }
+            ]
+          }
+        ],
+        "problems": [
+          {
+            "turn_index": 32,
+            "reason": "Der Fakt 273023786-0035 wurde schon in Redebeitrag 13 und 14 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 40,
+            "reason": "Der Fakt 273023786-0046 wurde schon in Redebeitrag 35 und 36 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 44,
+            "reason": "Der Fakt 273023786-0013 wurde schon in Redebeitrag 17 und 18 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 44,
+            "reason": "Der Fakt 273023786-0017 wurde schon in Redebeitrag 15, 16 und 20 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 54,
+            "reason": "Der Fakt 273023786-0075 wurde schon in Redebeitrag 51 und 52 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          }
+        ],
+        "used_fact_ids": [
+          "273023786-0011",
+          "273023786-0035",
+          "273023786-0037",
+          "273023786-0001",
+          "273023786-0046",
+          "273023786-0042",
+          "273023786-0043",
+          "273023786-0055",
+          "272177420-0002",
+          "273023786-0013",
+          "273023786-0017",
+          "273023786-0062",
+          "273023786-0000",
+          "273023786-0066",
+          "273066385-0000",
+          "273066385-0001",
+          "273023786-0075",
+          "273023786-0076",
+          "272016608-0000",
+          "273023786-0018"
+        ]
+      },
+      "judgements": [
+        {
+          "turn_index": 30,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.52
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag enthält keine Behauptung. \"Interessant\" und die Überleitung \"Jetzt würde ich gern die Hintergründe verstehen\" sind Reaktionen. Die Frage \"Gab es vor dem Unfall etwas an der Bahn, das verändert wurde?\" ist eine offene Nachfrage und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Dass es einen Unfall gab, hat Lena im vorherigen Redebeitrag gesagt. Fakt-Sätze sind daher nicht nötig."
+        },
+        {
+          "turn_index": 31,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.9
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Änderung im Jahr vor dem Unfall, Ersuchen des Präsidenten der Cermisbahn, Dienstleiter (capo servizio) und technischer Direktor, Kürzung von 220 auf 134 Meter und Ziel der kürzeren Fahrdauer. Der Redebeitrag nennt den Bereich nur als „einen Bereich“ und fügt nichts hinzu. Das Bezugswort „diesen Bereich“ führt hier nicht zu einer falschen Zuordnung. Der Redebeitrag enthält keine Fragen und keine unbelegten Zusätze."
+        },
+        {
+          "turn_index": 32,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0035 wurde schon in Redebeitrag 13 und 14 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 33,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "aussage_2": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 34,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.74
+          },
+          "jev_error": null,
+          "reason": "„Das macht nachdenklich.“ ist ein Gefühl im Moment und damit eine Reaktion. „Wie ging es für die Angehörigen der Verunglückten weiter?“ ist eine Nachfrage oder Überleitungsfrage und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Dass es Verunglückte gab, folgt aus dem zitierten Fakt (42 Tote, eine Schwerverletzte). Der Redebeitrag enthält keine Behauptung, die über die Fakten hinausgeht."
+        },
+        {
+          "turn_index": 35,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 36,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.83
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine Nachfrage bzw. Überleitungsfrage („Wie ging das Gerichtsverfahren für die übrigen Beteiligten aus?“). Sie ist belegfrei, auch wenn sie voraussetzt, dass es dazu etwas zu erzählen gibt. Die Prämisse, dass es ein Gerichtsverfahren gab und dass einige Beteiligte ausschieden, folgt aus dem zitierten Fakt-Satz (Angehörige schieden aus dem Gerichtsverfahren aus) und aus Lenas vorherigem Beitrag. Es wird keine bestimmte Einzelheit oder Wertung vorweggenommen."
+        },
+        {
+          "turn_index": 37,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 38,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.93
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine offene Nachfrage bzw. Überleitungsfrage (\"Hat das Gericht darüber hinaus noch etwas angemerkt?\"). Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es dazu etwas zu erzählen gibt. Dass ein Gericht beteiligt war, ergibt sich aus dem vorherigen Beitrag und dem Fakt (Freispruch). Eine Behauptung enthält der Beitrag nicht, daher ist er belegfrei und zulässig."
+        },
+        {
+          "turn_index": 39,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 40,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0046 wurde schon in Redebeitrag 35 und 36 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 41,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.96
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 42,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.88
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine reine Nachfrage bzw. Bitte um Erklärung zum eben genannten Begriff „Verjährung“. Er enthält keine neue Tatsachenbehauptung und keine Prämisse, die über das zuvor Gesagte hinausgeht. Damit ist er belegfrei und zulässig."
+        },
+        {
+          "turn_index": 43,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 44,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0013 wurde schon in Redebeitrag 17 und 18 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details. Der Fakt 273023786-0017 wurde schon in Redebeitrag 15, 16 und 20 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 45,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.93
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus dem Fakt-Satz: Untersuchungshaft, dreijährige Haftstrafe, Entlassung nach 9 Monaten, gesellschaftliche Isolation und nach eigenem Bekunden anhaltende Stigmatisierung. Der Gegenstand ist eindeutig, denn „er“ im Fakt-Satz ist laut Kontext der Seilbahnführer, den auch Felix nennt. Das Auflösen des Bezugs ist erlaubt. Der Redebeitrag enthält keine zusätzlichen Angaben und keine Fragen."
+        },
+        {
+          "turn_index": 46,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.72
+          },
+          "jev_error": null,
+          "reason": "„Das geht unter die Haut.“ ist eine Reaktion (Gefühl im Moment). „Gibt es Zeitzeugen, die sich später zu dem Unglück geäußert haben?“ ist eine Nachfrage, die nur voraussetzt, dass es dazu etwas zu erzählen gibt, und keine bestimmte Einzelheit vorwegnimmt. „Das Unglück“ meint eindeutig den Seilbahnunfall von Cavalese. Der Redebeitrag enthält keine Behauptung, die belegt werden müsste."
+        },
+        {
+          "turn_index": 47,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 48,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.87
+          },
+          "jev_error": null,
+          "reason": "Felix greift nur das eben Gesagte auf („Von einem zweiten schweren Unfall war da die Rede“), was durch den Fakt-Satz und den vorherigen Redebeitrag gedeckt ist. Die Frage „Was ist damals passiert?“ ist eine Nachfrage und belegfrei. Sie nimmt keine bestimmte Einzelheit oder Wertung vorweg, sondern setzt nur voraus, dass es etwas zu erzählen gibt. Neue Behauptungen enthält der Beitrag nicht."
+        },
+        {
+          "turn_index": 49,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.94
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus den beiden Fakt-Sätzen: Datum, Militärflugzeug, durchtrenntes Tragseil, Strecke von Cavalese auf die Alpe Cermis und zwanzig Tote beim Kabinenabsturz. \"Sie\" bezieht sich eindeutig auf die Cermisbahn, \"dieser Luftseilbahn\" auf dieselbe Bahn. Der Redebeitrag enthält keine zusätzlichen Angaben und keine Fragen, die eine Prämisse voraussetzen würden. Er beantwortet Felix' Frage zum Unfall passend."
+        },
+        {
+          "turn_index": 50,
+          "accepted": false,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.8
+          },
+          "jev_error": null,
+          "reason": "Felix' Frage setzt einen „Unfall von neunzehnhundertsechsundsiebzig“ voraus. Der Fakt-Satz belegt zwar einen Seilbahnunfall von Cavalese am 9. März 1976, aber Lena hat im vorherigen Beitrag den Unfall von 1998 besprochen. Zuhörer würden „der Unfall von 1976“ nicht eindeutig als zweiten, anderen Unfall verstehen, und der Redebeitrag führt ihn nicht ein. Zudem setzt die Frage voraus, dass es eine heutige rückblickende Betrachtung gibt, die aus dem Fakt-Satz nicht folgt. Das ist keine reine Nachfrage, sondern eine Prämisse, die nicht belegt ist."
+        },
+        {
+          "turn_index": 51,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.96
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 52,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.97,
+            "vollstaendig": 0.96
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 53,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.56,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": "Der Fakt-Satz sagt, dass \"dieser\" Unfall aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung resultierte. Laut Kontext ist damit der zuletzt genannte Unfall am Monte Mottarone gemeint. Lena löst das Bezugswort korrekt auf und gibt den Inhalt unverändert wieder. Das \"Auch\" übernimmt sie aus dem Fakt-Satz und fügt keine neue Angabe hinzu. Zuhörer verstehen die Aussage als Antwort auf die Frage nach der Ähnlichkeit."
+        },
+        {
+          "turn_index": 54,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273023786-0075 wurde schon in Redebeitrag 51 und 52 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 55,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 56,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.71
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag enthält nur eine Überleitung (\"Dann sind wir wohl am Ende angekommen\") und eine Bitte um Zusammenfassung. Beides sind belegfreie Reaktionen. Er enthält keine Behauptung und keine Prämisse, die erst eine Antwort liefern würde, daher sind keine Fakt-IDs nötig."
+        },
+        {
+          "turn_index": 57,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 1.0,
+            "aussage_1": 0.99,
+            "aussage_2": 0.99,
+            "aussage_3": 0.99,
+            "aussage_4": 0.99,
+            "aussage_5": 0.99,
+            "aussage_6": 0.99,
+            "aussage_7": 0.99,
+            "aussage_8": 0.99,
+            "aussage_9": 0.99,
+            "aussage_10": 0.97,
+            "aussage_11": 0.98,
+            "aussage_12": 0.98,
+            "vollstaendig": 0.72
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus den zitierten Fakt-Sätzen: Datum, Ort, 43 Personen, 42 Tote, eine Schwerverletzte, die Überbrückung des Sicherheitssystems, das Reißen des Tragseils, die Verkürzung von 220 auf 134 Meter, Freispruch der Beamten, Anmerkung der Richter, Einstellung 1986, Isolation des Seilbahnführers, der Unfall von 1998 und die Ähnlichkeit zu Mottarone. Die Bezugswörter („er“, „diesen Bereich“, „dieser“) werden im Redebeitrag richtig aufgelöst. Der Redebeitrag enthält keine Fragen und keine zusätzlichen unbelegten Angaben."
+        }
+      ],
+      "aliases": {
+        "F1": "273023786-0000",
+        "F2": "273023786-0001",
+        "F3": "273023786-0013",
+        "F4": "273023786-0017",
+        "F5": "273023786-0023",
+        "F6": "273023786-0011",
+        "F7": "273023786-0029",
+        "F8": "273023786-0026",
+        "F9": "273023786-0076",
+        "F10": "273023786-0075",
+        "F11": "273023786-0066",
+        "F12": "273023786-0018",
+        "F13": "273023786-0043",
+        "F14": "273023786-0042",
+        "F15": "273023786-0037",
+        "F16": "273023786-0061",
+        "F17": "273023786-0055",
+        "F18": "273023786-0030",
+        "F19": "273023786-0031",
+        "F20": "273023786-0012",
+        "F21": "273023786-0019",
+        "F22": "273023786-0020",
+        "F23": "273023786-0035",
+        "F24": "273023786-0062",
+        "F25": "273023786-0046",
+        "F26": "273066385-0000",
+        "F27": "273066385-0001",
+        "F28": "272016608-0000",
+        "F29": "272016608-0001",
+        "F30": "270734564-0000",
+        "F31": "272177420-0002"
+      },
+      "regeneration": "continuation",
+      "continued_from": 30,
+      "fresh_reason": null,
+      "continuation_reason": "Die Frage \"Wie wurde die Bahn im Jahr vor dem Unfall betrieben?\" setzt als Tatsache voraus, dass die Bahn im Jahr vor dem Unfall betrieben wurde und dass es dazu etwas Bestimmtes zu berichten gibt. Der Fakt-Satz nennt nur den Unfall am 9. März 1976 mit 43 Personen in der Cermisbahn-Kabine. Zum Betrieb im Vorjahr steht darin nichts. Das ist mehr als eine allgemeine Nachfrage oder Überleitung, die Prämisse ist nicht belegt. Die Reaktion \"Interessant\" und die Bitte, die Hintergründe zu verstehen, sind dagegen belegfrei."
+    }
+  ],
+  "aliases": {
+    "F1": "273023786-0000",
+    "F2": "273023786-0001",
+    "F3": "273023786-0013",
+    "F4": "273023786-0017",
+    "F5": "273023786-0023",
+    "F6": "273023786-0011",
+    "F7": "273023786-0029",
+    "F8": "273023786-0026",
+    "F9": "273023786-0076",
+    "F10": "273023786-0075",
+    "F11": "273023786-0066",
+    "F12": "273023786-0018",
+    "F13": "273023786-0043",
+    "F14": "273023786-0042",
+    "F15": "273023786-0037",
+    "F16": "273023786-0061",
+    "F17": "273023786-0055",
+    "F18": "273023786-0030",
+    "F19": "273023786-0031",
+    "F20": "273023786-0012",
+    "F21": "273023786-0019",
+    "F22": "273023786-0020",
+    "F23": "273023786-0035",
+    "F24": "273023786-0062",
+    "F25": "273023786-0046",
+    "F26": "273066385-0000",
+    "F27": "273066385-0001",
+    "F28": "272016608-0000",
+    "F29": "272016608-0001",
+    "F30": "270734564-0000",
+    "F31": "272177420-0002"
+  }
+}

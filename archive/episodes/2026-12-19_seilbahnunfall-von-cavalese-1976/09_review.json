@@ -1,0 +1,2610 @@
+{
+  "episode_id": "2026-12-19_seilbahnunfall-von-cavalese-1976",
+  "title": "Seilbahnunfall von Cavalese (1976)",
+  "rate": 1.0,
+  "seed": "2026-12-19_seilbahnunfall-von-cavalese-1976",
+  "population": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    33,
+    35,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    59,
+    61
+  ],
+  "draws": [
+    {
+      "turn_index": 1,
+      "u": 0.06977265748344796,
+      "sampled": true
+    },
+    {
+      "turn_index": 2,
+      "u": 0.9933957695630502,
+      "sampled": true
+    },
+    {
+      "turn_index": 3,
+      "u": 0.511025492184098,
+      "sampled": true
+    },
+    {
+      "turn_index": 4,
+      "u": 0.02229002063550012,
+      "sampled": true
+    },
+    {
+      "turn_index": 5,
+      "u": 0.2891095037601995,
+      "sampled": true
+    },
+    {
+      "turn_index": 7,
+      "u": 0.3397743777612192,
+      "sampled": true
+    },
+    {
+      "turn_index": 8,
+      "u": 0.8414295097699677,
+      "sampled": true
+    },
+    {
+      "turn_index": 9,
+      "u": 0.35977104850267305,
+      "sampled": true
+    },
+    {
+      "turn_index": 11,
+      "u": 0.31696408322159253,
+      "sampled": true
+    },
+    {
+      "turn_index": 12,
+      "u": 0.212807912809852,
+      "sampled": true
+    },
+    {
+      "turn_index": 13,
+      "u": 0.061751542438795104,
+      "sampled": true
+    },
+    {
+      "turn_index": 14,
+      "u": 0.9547785633437321,
+      "sampled": true
+    },
+    {
+      "turn_index": 15,
+      "u": 0.5496992413586259,
+      "sampled": true
+    },
+    {
+      "turn_index": 16,
+      "u": 0.17362260891617565,
+      "sampled": true
+    },
+    {
+      "turn_index": 17,
+      "u": 0.5328947139828083,
+      "sampled": true
+    },
+    {
+      "turn_index": 18,
+      "u": 0.15883511910420978,
+      "sampled": true
+    },
+    {
+      "turn_index": 19,
+      "u": 0.6027152364254603,
+      "sampled": true
+    },
+    {
+      "turn_index": 21,
+      "u": 0.8157852180289283,
+      "sampled": true
+    },
+    {
+      "turn_index": 22,
+      "u": 0.7168148972197393,
+      "sampled": true
+    },
+    {
+      "turn_index": 23,
+      "u": 0.262816715514692,
+      "sampled": true
+    },
+    {
+      "turn_index": 24,
+      "u": 0.03997295759679964,
+      "sampled": true
+    },
+    {
+      "turn_index": 25,
+      "u": 0.9083221602150463,
+      "sampled": true
+    },
+    {
+      "turn_index": 26,
+      "u": 0.43215195718565746,
+      "sampled": true
+    },
+    {
+      "turn_index": 27,
+      "u": 0.9635183957094029,
+      "sampled": true
+    },
+    {
+      "turn_index": 28,
+      "u": 0.9094082824845403,
+      "sampled": true
+    },
+    {
+      "turn_index": 29,
+      "u": 0.42119713247648427,
+      "sampled": true
+    },
+    {
+      "turn_index": 31,
+      "u": 0.8397325009784455,
+      "sampled": true
+    },
+    {
+      "turn_index": 33,
+      "u": 0.41487374709678915,
+      "sampled": true
+    },
+    {
+      "turn_index": 35,
+      "u": 0.82729633685673,
+      "sampled": true
+    },
+    {
+      "turn_index": 37,
+      "u": 0.4663107901419471,
+      "sampled": true
+    },
+    {
+      "turn_index": 38,
+      "u": 0.892516500431516,
+      "sampled": true
+    },
+    {
+      "turn_index": 39,
+      "u": 0.5988103712222914,
+      "sampled": true
+    },
+    {
+      "turn_index": 40,
+      "u": 0.7842919947189858,
+      "sampled": true
+    },
+    {
+      "turn_index": 41,
+      "u": 0.2743400349692413,
+      "sampled": true
+    },
+    {
+      "turn_index": 42,
+      "u": 0.0926458900047814,
+      "sampled": true
+    },
+    {
+      "turn_index": 43,
+      "u": 0.13355560152907542,
+      "sampled": true
+    },
+    {
+      "turn_index": 44,
+      "u": 0.6106114358322655,
+      "sampled": true
+    },
+    {
+      "turn_index": 45,
+      "u": 0.24845102265185826,
+      "sampled": true
+    },
+    {
+      "turn_index": 47,
+      "u": 0.23341137773744292,
+      "sampled": true
+    },
+    {
+      "turn_index": 48,
+      "u": 0.2104444769109156,
+      "sampled": true
+    },
+    {
+      "turn_index": 49,
+      "u": 0.9227149478258596,
+      "sampled": true
+    },
+    {
+      "turn_index": 50,
+      "u": 0.06940277746038925,
+      "sampled": true
+    },
+    {
+      "turn_index": 51,
+      "u": 0.7530199562317589,
+      "sampled": true
+    },
+    {
+      "turn_index": 52,
+      "u": 0.47752783845575497,
+      "sampled": true
+    },
+    {
+      "turn_index": 53,
+      "u": 0.5658640270036198,
+      "sampled": true
+    },
+    {
+      "turn_index": 54,
+      "u": 0.1234087887091907,
+      "sampled": true
+    },
+    {
+      "turn_index": 55,
+      "u": 0.6708512158154847,
+      "sampled": true
+    },
+    {
+      "turn_index": 56,
+      "u": 0.6869978609939195,
+      "sampled": true
+    },
+    {
+      "turn_index": 57,
+      "u": 0.006457823225061721,
+      "sampled": true
+    },
+    {
+      "turn_index": 59,
+      "u": 0.872042309342481,
+      "sampled": true
+    },
+    {
+      "turn_index": 61,
+      "u": 0.11894715317822013,
+      "sampled": true
+    }
+  ],
+  "status": "pending",
+  "outcome": null,
+  "rate_applied": [],
+  "issue": 45,
+  "issue_url": "https://github.com/FOURTEEN-AI/gut-zu-wissen/issues/45",
+  "explicit": {
+    "model": "claude-sonnet-5-5",
+    "predicted": false,
+    "verdict": "clean",
+    "findings": [],
+    "reason": "Das Skript schildert sachlich und historisch den Seilbahnunfall von Cavalese samt Ursachen und Gerichtsverfahren sowie zwei weitere Unfälle. Tote und Verletzte werden nur knapp genannt, ohne blutige oder ausgemalte Einzelheiten. Sexualität, Drogen und derbe Ausdrücke kommen nicht vor.",
+    "label": null,
+    "reviewer_flag": null,
+    "note": null,
+    "comment_id": null
+  },
+  "turns": [
+    {
+      "turn_index": 1,
+      "speaker": "Lena",
+      "text": "Heute geht es um den Seilbahnunfall von Cavalese am neunten März neunzehnhundertsechsundsiebzig. In den italienischen Alpen stürzte damals eine Kabine der Cermisbahn ab. Sie war mit dreiundvierzig Personen besetzt. Zweiundvierzig Menschen starben, eine Person wurde schwer verletzt. Bis heute ist das der schwerste Unfall einer Luftseilbahn.",
+      "previous_text": "Lena, bevor wir tief einsteigen: Worum geht es bei unserem Thema heute eigentlich?",
+      "fact_ids": [
+        "273023786-0000",
+        "273023786-0001"
+      ],
+      "statements": [
+        {
+          "text": "Beim Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        },
+        {
+          "text": "Es gab 42 Tote und eine Schwerverletzte.",
+          "fact_ids": [
+            "273023786-0001"
+          ]
+        },
+        {
+          "text": "Bis heute ist dies der schwerste Unfall einer Luftseilbahn.",
+          "fact_ids": [
+            "273023786-0001"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0000",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "context": []
+        },
+        {
+          "id": "273023786-0001",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Mit 42 Toten und einer Schwerverletzten ist dies der bis heute schwerste Unfall einer Luftseilbahn.",
+          "context": [
+            "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "vollstaendig": 0.91
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus den beiden Fakt-Sätzen: Datum (9. März 1976), italienische Alpen, Absturz einer Kabine der Cermisbahn, 43 Personen, 42 Tote, eine Schwerverletzte und der bis heute schwerste Luftseilbahnunfall. „Eine Person wurde schwer verletzt“ gibt „eine Schwerverletzte“ sinngemäß wieder. Die Einleitung „Heute geht es um…“ ist eine Überleitung als Antwort auf Felix' Frage. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Felix",
+      "text": "Das ist erschütternd. Wie voll war diese Kabine an dem Tag eigentlich?",
+      "previous_text": "Heute geht es um den Seilbahnunfall von Cavalese am neunten März neunzehnhundertsechsundsiebzig. In den italienischen Alpen stürzte damals eine Kabine der Cermisbahn ab. Sie war mit dreiundvierzig Personen besetzt. Zweiundvierzig Menschen starben, eine Person wurde schwer verletzt. Bis heute ist das der schwerste Unfall einer Luftseilbahn.",
+      "fact_ids": [
+        "273023786-0000"
+      ],
+      "statements": [
+        {
+          "text": "Eine Kabine der Cermisbahn stürzte ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0000",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.84
+        },
+        "jev_error": null,
+        "reason": "„Das ist erschütternd.“ ist eine belegfreie Reaktion, ein Gefühl im Moment. Die Frage „Wie voll war diese Kabine an dem Tag eigentlich?“ ist eine Nachfrage, die nichts vorwegnimmt. „Diese Kabine“ meint eindeutig die im vorherigen Beitrag genannte Kabine der Cermisbahn. Der zitierte Fakt (43 Personen) beantwortet die Frage und passt zum Gegenstand. Es gibt keine neue Behauptung und keine Prämisse, die nicht gedeckt wäre."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Lena",
+      "text": "Am Unfalltag fuhr um siebzehn Uhr zwanzig eine Kabine talwärts. Sie war für insgesamt einundvierzig Personen zugelassen. Besetzt war sie mit zweiundvierzig Fahrgästen und dem Kabinenführer.",
+      "previous_text": "Das ist erschütternd. Wie voll war diese Kabine an dem Tag eigentlich?",
+      "fact_ids": [
+        "273023786-0012"
+      ],
+      "statements": [
+        {
+          "text": "Am Unfalltag fuhr um 17:20 Uhr eine Kabine talwärts.",
+          "fact_ids": [
+            "273023786-0012"
+          ]
+        },
+        {
+          "text": "Die Kabine war für insgesamt 41 Personen zugelassen.",
+          "fact_ids": [
+            "273023786-0012"
+          ]
+        },
+        {
+          "text": "Besetzt war die Kabine mit 42 Fahrgästen und dem Kabinenführer.",
+          "fact_ids": [
+            "273023786-0012"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0012",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Eine für insgesamt 41 Personen zugelassene und mit 42 Fahrgästen und dem Kabinenführer besetzte Kabine fuhr am Unfalltag um 17:20 Uhr auf diesem Abschnitt talwärts.",
+          "context": [
+            "Um auf Ersuchen des Präsidenten der Cermisbahn mehr Personen transportieren zu können, reduzierten der Dienstleiter („capo servizio“) und der technische Direktor diesen Bereich zur Verkürzung der Fahrdauer bereits im Jahr vor dem Unfall von 220 auf 134 Meter."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "vollstaendig": 0.8
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen direkt aus dem Fakt-Satz: Abfahrt talwärts um 17:20 Uhr am Unfalltag, Zulassung für 41 Personen, Besetzung mit 42 Fahrgästen und dem Kabinenführer. Der Gegenstand \"diese Kabine\" aus Felix' Frage passt zum Fakt, und der Artikel behandelt den Unfall von Cavalese. Es gibt keine Zusatzangaben, keine Fragen mit Prämissen und keine unzulässige Verbindung von Fakten."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Felix",
+      "text": "Hat diese Besetzung den Absturz verursacht, oder war etwas anderes im Spiel?",
+      "previous_text": "Am Unfalltag fuhr um siebzehn Uhr zwanzig eine Kabine talwärts. Sie war für insgesamt einundvierzig Personen zugelassen. Besetzt war sie mit zweiundvierzig Fahrgästen und dem Kabinenführer.",
+      "fact_ids": [
+        "273023786-0012"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine war mit 42 Fahrgästen und dem Kabinenführer besetzt.",
+          "fact_ids": [
+            "273023786-0012"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0012",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Eine für insgesamt 41 Personen zugelassene und mit 42 Fahrgästen und dem Kabinenführer besetzte Kabine fuhr am Unfalltag um 17:20 Uhr auf diesem Abschnitt talwärts.",
+          "context": [
+            "Um auf Ersuchen des Präsidenten der Cermisbahn mehr Personen transportieren zu können, reduzierten der Dienstleiter („capo servizio“) und der technische Direktor diesen Bereich zur Verkürzung der Fahrdauer bereits im Jahr vor dem Unfall von 220 auf 134 Meter."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.69
+        },
+        "jev_error": null,
+        "reason": "Felix stellt eine Nachfrage, die keine konkrete Einzelheit vorwegnimmt. Dass die Besetzung den Absturz verursacht haben könnte, ist eine offene Vermutung, die der vorherige Beitrag mit der Überbelegung nahelegt. Sie behauptet nichts und ist als Nachfrage belegfrei. Der Absturz ist der Gegenstand des Artikels und wurde im Gespräch vorausgesetzt, die Frage setzt also keine ungesagte Tatsache voraus."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Lena",
+      "text": "Eine Überlastung durch die überbesetzte Kabine galt als ausgeschlossen. Der Grund war, dass viele der Passagiere Jugendliche oder Kinder waren.",
+      "previous_text": "Hat diese Besetzung den Absturz verursacht, oder war etwas anderes im Spiel?",
+      "fact_ids": [
+        "273023786-0031"
+      ],
+      "statements": [
+        {
+          "text": "Eine Überlastung durch die überbesetzte Kabine galt als ausgeschlossen, da viele der Passagiere Jugendliche oder Kinder waren.",
+          "fact_ids": [
+            "273023786-0031"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0031",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Eine Überlastung durch die überbesetzte Kabine galt als ausgeschlossen, da viele der Passagiere Jugendliche oder Kinder waren.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Lena",
+      "text": "Das Tragseil der Bahn muss eine dreieinhalbfache Sicherheit gegenüber seiner maximalen Betriebslast aufweisen. Es war mit dreißig Jahren Garantie versehen. Außerdem wurde es zwei Wochen vor dem Unfall behördlich kontrolliert. Dabei wurde es für in Ordnung befunden.",
+      "previous_text": "Verstehe. Dann schauen wir auf die Technik. Wie gut war die Bahn in Schuss?",
+      "fact_ids": [
+        "273023786-0030"
+      ],
+      "statements": [
+        {
+          "text": "Das Tragseil der Bahn muss eine 3,5-fache Sicherheit gegenüber seiner maximalen Betriebslast aufweisen.",
+          "fact_ids": [
+            "273023786-0030"
+          ]
+        },
+        {
+          "text": "Das Tragseil war mit 30 Jahren Garantie versehen.",
+          "fact_ids": [
+            "273023786-0030"
+          ]
+        },
+        {
+          "text": "Das Tragseil war zwei Wochen vor dem Unfall behördlich kontrolliert und für in Ordnung befunden worden.",
+          "fact_ids": [
+            "273023786-0030"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0030",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Das Tragseil der Bahn, das eine 3,5-fache Sicherheit gegenüber seiner maximalen Betriebslast aufweisen muss, war mit 30 Jahren Garantie versehen und zwei Wochen zuvor behördlich kontrolliert und für in Ordnung befunden worden.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Felix",
+      "text": "Was bedeutet diese Sicherheit beim Tragseil technisch genau?",
+      "previous_text": "Das Tragseil der Bahn muss eine dreieinhalbfache Sicherheit gegenüber seiner maximalen Betriebslast aufweisen. Es war mit dreißig Jahren Garantie versehen. Außerdem wurde es zwei Wochen vor dem Unfall behördlich kontrolliert. Dabei wurde es für in Ordnung befunden.",
+      "fact_ids": [
+        "273023786-0030"
+      ],
+      "statements": [
+        {
+          "text": "Das Tragseil muss eine Sicherheit gegenüber seiner maximalen Betriebslast aufweisen.",
+          "fact_ids": [
+            "273023786-0030"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0030",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Das Tragseil der Bahn, das eine 3,5-fache Sicherheit gegenüber seiner maximalen Betriebslast aufweisen muss, war mit 30 Jahren Garantie versehen und zwei Wochen zuvor behördlich kontrolliert und für in Ordnung befunden worden.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.95
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Lena",
+      "text": "Man spricht vom Sicherheitsfaktor in der technischen Mechanik. Er wird auch Sicherheitszahl oder Sicherheitskoeffizient genannt. Er gibt an, um welchen Faktor die Versagensgrenze eines Bauwerks, Bauteils oder Materials höher ausgelegt wird. Und zwar höher, als sie aufgrund einer theoretischen Ermittlung sein müsste. Eine solche Ermittlung ist zum Beispiel eine statische Berechnung.",
+      "previous_text": "Was bedeutet diese Sicherheit beim Tragseil technisch genau?",
+      "fact_ids": [
+        "270734564-0000"
+      ],
+      "statements": [
+        {
+          "text": "Der Sicherheitsfaktor in der technischen Mechanik wird auch Sicherheitszahl oder Sicherheitskoeffizient genannt.",
+          "fact_ids": [
+            "270734564-0000"
+          ]
+        },
+        {
+          "text": "Er gibt an, um welchen Faktor die Versagensgrenze eines Bauwerks, Bauteils oder Materials höher ausgelegt wird, als sie aufgrund theoretischer Ermittlung, zum Beispiel einer statischen Berechnung, sein müsste.",
+          "fact_ids": [
+            "270734564-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "270734564-0000",
+          "article": "Sicherheitsfaktor",
+          "revid": 270734564,
+          "sentence": "Der Sicherheitsfaktor in der technischen Mechanik, auch Sicherheitszahl bzw. Sicherheitskoeffizient genannt, gibt an, um welchen Faktor die Versagensgrenze eines Bauwerks, Bauteils oder Materials höher ausgelegt wird, als sie aufgrund theoretischer Ermittlung, z. B. aufgrund einer statischen Berechnung, sein müsste.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.94
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen (Sicherheitsfaktor in der technischen Mechanik, die Synonyme Sicherheitszahl und Sicherheitskoeffizient, die höher ausgelegte Versagensgrenze von Bauwerk, Bauteil oder Material, die theoretische Ermittlung, z. B. statische Berechnung) stehen im Fakt-Satz. Der Gegenstand ist eindeutig, das Thema des Artikels ist der Sicherheitsfaktor. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Lena",
+      "text": "Anfangs war unklar, wie es zu einem Riss des Tragseils kommen konnte. Ein solcher Riss war zuvor in Europa noch nie vorgekommen.",
+      "previous_text": "Danke für die Erklärung. Und was ist dann an dem Tag passiert?",
+      "fact_ids": [
+        "273023786-0029"
+      ],
+      "statements": [
+        {
+          "text": "Anfangs war unklar, wie es zu einem Riss des Tragseils kommen konnte.",
+          "fact_ids": [
+            "273023786-0029"
+          ]
+        },
+        {
+          "text": "Ein solcher Riss des Tragseils war zuvor in Europa noch nie vorgekommen.",
+          "fact_ids": [
+            "273023786-0029"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0029",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Anfangs war zudem unklar, wie es zu einem zuvor in Europa noch nie vorgekommenen Riss des Tragseils kommen konnte.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "aussage_1": 0.98,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Felix",
+      "text": "Spannend. Wie ist man dem Rätsel dann auf die Spur gekommen?",
+      "previous_text": "Anfangs war unklar, wie es zu einem Riss des Tragseils kommen konnte. Ein solcher Riss war zuvor in Europa noch nie vorgekommen.",
+      "fact_ids": [
+        "273023786-0029"
+      ],
+      "statements": [
+        {
+          "text": "Anfangs war unklar, wie es zum Riss des Tragseils kommen konnte.",
+          "fact_ids": [
+            "273023786-0029"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0029",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Anfangs war zudem unklar, wie es zu einem zuvor in Europa noch nie vorgekommenen Riss des Tragseils kommen konnte.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.95
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Lena",
+      "text": "Wichtige erste Hinweise auf die Unfallursache waren Beschädigungen am Tragseil, die als Kerben erkennbar waren. Außerdem gab es Funken, die davonsprühten. Ein Mitarbeiter hatte sie unmittelbar vor dem Absturz an den Seilen beobachtet.",
+      "previous_text": "Spannend. Wie ist man dem Rätsel dann auf die Spur gekommen?",
+      "fact_ids": [
+        "273023786-0035"
+      ],
+      "statements": [
+        {
+          "text": "Wichtige erste Hinweise auf die Unfallursache waren als Kerben erkennbare Beschädigungen am Tragseil.",
+          "fact_ids": [
+            "273023786-0035"
+          ]
+        },
+        {
+          "text": "Ebenfalls wichtige erste Hinweise waren davonsprühende Funken, die ein Mitarbeiter unmittelbar vor dem Absturz an den Seilen beobachtet hatte.",
+          "fact_ids": [
+            "273023786-0035"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0035",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Wichtige erste Hinweise auf die Unfallursache waren als Kerben erkennbare Beschädigungen am Tragseil, ebenso davonsprühende Funken, die ein Mitarbeiter unmittelbar vor dem Absturz an den Seilen beobachtet hatte.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.98,
+          "vollstaendig": 0.93
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen (Kerben als Beschädigungen am Tragseil, davonsprühende Funken, Beobachtung durch einen Mitarbeiter unmittelbar vor dem Absturz an den Seilen) folgen direkt aus dem Fakt-Satz. Der Gegenstand ist durch das Artikelthema (Seilbahnunfall von Cavalese) eindeutig und passt zur Frage nach dem Weg zur Ursache. Es gibt keine zusätzlichen Angaben und keine Fragen mit Prämissen."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Felix",
+      "text": "Das sind erste Spuren. Wie war die Bahn an diesem Tag eigentlich abgesichert?",
+      "previous_text": "Wichtige erste Hinweise auf die Unfallursache waren Beschädigungen am Tragseil, die als Kerben erkennbar waren. Außerdem gab es Funken, die davonsprühten. Ein Mitarbeiter hatte sie unmittelbar vor dem Absturz an den Seilen beobachtet.",
+      "fact_ids": [
+        "273023786-0035"
+      ],
+      "statements": [
+        {
+          "text": "Kerben am Tragseil und Funken an den Seilen waren wichtige erste Hinweise auf die Unfallursache.",
+          "fact_ids": [
+            "273023786-0035"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0035",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Wichtige erste Hinweise auf die Unfallursache waren als Kerben erkennbare Beschädigungen am Tragseil, ebenso davonsprühende Funken, die ein Mitarbeiter unmittelbar vor dem Absturz an den Seilen beobachtet hatte.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.79
+        },
+        "jev_error": null,
+        "reason": "Der Satz \"Das sind erste Spuren.\" greift Lenas Aussage zu den ersten Hinweisen auf die Unfallursache auf; das deckt der Fakt-Satz (\"Wichtige erste Hinweise\") ab und enthält keine neue Information. Die Frage \"Wie war die Bahn an diesem Tag eigentlich abgesichert?\" ist eine offene Nachfrage und Überleitung. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es zur Absicherung etwas zu erzählen gibt. Damit ist der Redebeitrag belegt bzw. belegfrei."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 15,
+      "speaker": "Lena",
+      "text": "Das Sicherheitssystem wurde schon zuvor häufig vom Seilbahnführer überbrückt. Auch diesmal geschah das, und zwar nach einer telefonischen Anweisung des stellvertretenden Dienstleiters. Danach wurde die Bahn wieder angefahren.",
+      "previous_text": "Das sind erste Spuren. Wie war die Bahn an diesem Tag eigentlich abgesichert?",
+      "fact_ids": [
+        "273023786-0017"
+      ],
+      "statements": [
+        {
+          "text": "Das Sicherheitssystem wurde schon zuvor häufig von dem Seilbahnführer überbrückt.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        },
+        {
+          "text": "Auch diesmal wurde es nach einer telefonischen Anweisung des stellvertretenden Dienstleiters von dem Seilbahnführer überbrückt.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        },
+        {
+          "text": "Die Bahn wurde wieder angefahren.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0017",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Das Sicherheitssystem wurde jedoch schon zuvor häufig – und nach einer telefonischen Anweisung des stellvertretenden Dienstleiters auch diesmal – von dem Seilbahnführer überbrückt und die Bahn wieder angefahren.",
+          "context": [
+            "Ein Sicherheitssystem, das in solchen Fällen bereits bei einer Berührung der beiden Seile wirksam wird, löste eine Zwangsbremsung aus, die die Seilbahn sofort und automatisch stoppte."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 16,
+      "speaker": "Felix",
+      "text": "Das lässt mich nicht los. Wer war eigentlich dieser Seilbahnführer, der das Sicherheitssystem überbrückt hat?",
+      "previous_text": "Das Sicherheitssystem wurde schon zuvor häufig vom Seilbahnführer überbrückt. Auch diesmal geschah das, und zwar nach einer telefonischen Anweisung des stellvertretenden Dienstleiters. Danach wurde die Bahn wieder angefahren.",
+      "fact_ids": [
+        "273023786-0017"
+      ],
+      "statements": [
+        {
+          "text": "Der Seilbahnführer überbrückte das Sicherheitssystem.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0017",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Das Sicherheitssystem wurde jedoch schon zuvor häufig – und nach einer telefonischen Anweisung des stellvertretenden Dienstleiters auch diesmal – von dem Seilbahnführer überbrückt und die Bahn wieder angefahren.",
+          "context": [
+            "Ein Sicherheitssystem, das in solchen Fällen bereits bei einer Berührung der beiden Seile wirksam wird, löste eine Zwangsbremsung aus, die die Seilbahn sofort und automatisch stoppte."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.25
+        },
+        "jev_error": null,
+        "reason": "Felix' Redebeitrag besteht aus einer Reaktion (\"Das lässt mich nicht los\", ein Gefühl im Moment) und einer Nachfrage nach der Person des Seilbahnführers. Die Frage setzt nur voraus, dass der Seilbahnführer das Sicherheitssystem überbrückt hat. Das steht im Fakt-Satz 273023786-0017 und wurde im vorherigen Redebeitrag genannt. Die Frage nimmt keine Einzelheit vorweg und macht keine neue Behauptung."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 17,
+      "speaker": "Lena",
+      "text": "Für den unteren Abschnitt hatte der Dienstleiter an diesem Tag einen Seilbahnführer bestimmt. Es war ein sechsunddreißigjähriger Elektriker der Post aus Bozen. Er hatte sich für Hilfstätigkeiten für die Cermisbahn bei seinem eigentlichen Arbeitgeber krankgemeldet. Die Führung der oberen Seilbahn hatte der stellvertretende Dienstleiter übernommen.",
+      "previous_text": "Das lässt mich nicht los. Wer war eigentlich dieser Seilbahnführer, der das Sicherheitssystem überbrückt hat?",
+      "fact_ids": [
+        "273023786-0013"
+      ],
+      "statements": [
+        {
+          "text": "Für den unteren Abschnitt war als Seilbahnführer durch den Dienstleiter ein 36-jähriger Elektriker der Post aus Bozen bestimmt worden.",
+          "fact_ids": [
+            "273023786-0013"
+          ]
+        },
+        {
+          "text": "Dieser Elektriker hatte sich für Hilfstätigkeiten für die Cermisbahn bei seinem eigentlichen Arbeitgeber krankgemeldet.",
+          "fact_ids": [
+            "273023786-0013"
+          ]
+        },
+        {
+          "text": "Die Führung der oberen Seilbahn hatte der stellvertretende Dienstleiter übernommen.",
+          "fact_ids": [
+            "273023786-0013"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0013",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Während die Führung der oberen Seilbahn der stellvertretende Dienstleiter übernommen hatte, war für den unteren Abschnitt als Seilbahnführer an diesem Tag durch den Dienstleiter ein 36-jähriger Elektriker der Post aus Bozen bestimmt worden – dieser hatte sich für Hilfstätigkeiten für die Cermisbahn bei seinem eigentlichen Arbeitgeber krankgemeldet.",
+          "context": [
+            "Eine für insgesamt 41 Personen zugelassene und mit 42 Fahrgästen und dem Kabinenführer besetzte Kabine fuhr am Unfalltag um 17:20 Uhr auf diesem Abschnitt talwärts."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 18,
+      "speaker": "Felix",
+      "text": "Hatte er für diese Aufgabe eine Ausbildung?",
+      "previous_text": "Für den unteren Abschnitt hatte der Dienstleiter an diesem Tag einen Seilbahnführer bestimmt. Es war ein sechsunddreißigjähriger Elektriker der Post aus Bozen. Er hatte sich für Hilfstätigkeiten für die Cermisbahn bei seinem eigentlichen Arbeitgeber krankgemeldet. Die Führung der oberen Seilbahn hatte der stellvertretende Dienstleiter übernommen.",
+      "fact_ids": [
+        "273023786-0013"
+      ],
+      "statements": [
+        {
+          "text": "Ein Elektriker der Post aus Bozen wurde als Seilbahnführer für den unteren Abschnitt bestimmt.",
+          "fact_ids": [
+            "273023786-0013"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0013",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Während die Führung der oberen Seilbahn der stellvertretende Dienstleiter übernommen hatte, war für den unteren Abschnitt als Seilbahnführer an diesem Tag durch den Dienstleiter ein 36-jähriger Elektriker der Post aus Bozen bestimmt worden – dieser hatte sich für Hilfstätigkeiten für die Cermisbahn bei seinem eigentlichen Arbeitgeber krankgemeldet.",
+          "context": [
+            "Eine für insgesamt 41 Personen zugelassene und mit 42 Fahrgästen und dem Kabinenführer besetzte Kabine fuhr am Unfalltag um 17:20 Uhr auf diesem Abschnitt talwärts."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.75
+        },
+        "jev_error": null,
+        "reason": "Felix' Redebeitrag ist eine Nachfrage nach einer Ausbildung des zuvor genannten Elektrikers. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern setzt nur voraus, dass es dazu etwas zu erzählen gibt. „Er“ bezieht sich eindeutig auf den Seilbahnführer aus Lenas vorherigem Beitrag. Der Redebeitrag enthält keine Behauptung, daher ist er belegfrei und in Ordnung."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 19,
+      "speaker": "Lena",
+      "text": "Der Seilbahnführer versuchte dreizehn Tage nach dem Unfall, die für die Seilbahnführung erforderlich werdende Zertifizierung zu erlangen. Das tat er auf Veranlassung der Betreibergesellschaft der Cermisbahn. Die Prüfung bestand er jedoch nicht.",
+      "previous_text": "Hatte er für diese Aufgabe eine Ausbildung?",
+      "fact_ids": [
+        "273023786-0061"
+      ],
+      "statements": [
+        {
+          "text": "Der Seilbahnführer versuchte 13 Tage nach dem Unfall auf Veranlassung der Betreibergesellschaft der Cermisbahn, die erforderlich werdende Zertifizierung für die Seilbahnführung zu erlangen, bestand die Prüfung jedoch nicht.",
+          "fact_ids": [
+            "273023786-0061"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0061",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Der Seilbahnführer versuchte 13 Tage nach dem Unfall auf Veranlassung der Cermisbahn-Betreibergesellschaft, die für die Seilbahnführung erforderlich werdende Zertifizierung zu erlangen, bestand die Prüfung jedoch nicht.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.97
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 21,
+      "speaker": "Lena",
+      "text": "Dann schliffen die beiden Stahlseile aufeinander. Dadurch wurde das Tragseil zunehmend beschädigt. Etwa eine Minute später riss es.",
+      "previous_text": "Hm, verstehe. Gehen wir noch einmal zurück zum Unglückstag selbst. Wie ging es dort weiter?",
+      "fact_ids": [
+        "273023786-0018"
+      ],
+      "statements": [
+        {
+          "text": "Die beiden Stahlseile schliffen aufeinander, bis etwa eine Minute später das dadurch zunehmend beschädigte Tragseil riss.",
+          "fact_ids": [
+            "273023786-0018"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0018",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Damit schliffen die beiden Stahlseile aufeinander, bis etwa eine Minute später das dadurch zunehmend beschädigte Tragseil riss.",
+          "context": [
+            "Das Sicherheitssystem wurde jedoch schon zuvor häufig – und nach einer telefonischen Anweisung des stellvertretenden Dienstleiters auch diesmal – von dem Seilbahnführer überbrückt und die Bahn wieder angefahren."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 22,
+      "speaker": "Felix",
+      "text": "Wahnsinn. Und was geschah dann mit der Kabine selbst?",
+      "previous_text": "Dann schliffen die beiden Stahlseile aufeinander. Dadurch wurde das Tragseil zunehmend beschädigt. Etwa eine Minute später riss es.",
+      "fact_ids": [
+        "273023786-0000",
+        "273023786-0018"
+      ],
+      "statements": [
+        {
+          "text": "Eine Kabine der Cermisbahn stürzte ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        },
+        {
+          "text": "Das Tragseil riss.",
+          "fact_ids": [
+            "273023786-0018"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0000",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "context": []
+        },
+        {
+          "id": "273023786-0018",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Damit schliffen die beiden Stahlseile aufeinander, bis etwa eine Minute später das dadurch zunehmend beschädigte Tragseil riss.",
+          "context": [
+            "Das Sicherheitssystem wurde jedoch schon zuvor häufig – und nach einer telefonischen Anweisung des stellvertretenden Dienstleiters auch diesmal – von dem Seilbahnführer überbrückt und die Bahn wieder angefahren."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.94
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag besteht aus einer Reaktion („Wahnsinn.“, ein Gefühl im Moment) und einer Nachfrage/Überleitungsfrage („Was geschah dann mit der Kabine selbst?“). Die Frage setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Die Kabine ist im Artikelthema (Cermisbahn-Unglück) eindeutig. Es werden keine Behauptungen aufgestellt, die belegt werden müssten."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 23,
+      "speaker": "Lena",
+      "text": "Die Kabine stürzte je nach Bericht dreißig Meter oder mehr in die Tiefe. Beim Aufprall auf einem Steilhang wurde sie von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+      "previous_text": "Wahnsinn. Und was geschah dann mit der Kabine selbst?",
+      "fact_ids": [
+        "273023786-0019"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine stürzte je nach Bericht 30 Meter oder mehr in die Tiefe und wurde beim Aufprall auf einem Steilhang von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+          "fact_ids": [
+            "273023786-0019"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0019",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Die Kabine stürzte je nach Bericht 30 Meter oder mehr in die Tiefe und wurde beim Aufprall auf einem Steilhang von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+          "context": [
+            "Damit schliffen die beiden Stahlseile aufeinander, bis etwa eine Minute später das dadurch zunehmend beschädigte Tragseil riss."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 24,
+      "speaker": "Felix",
+      "text": "Furchtbar. Und wie ging es nach diesem Aufprall weiter?",
+      "previous_text": "Die Kabine stürzte je nach Bericht dreißig Meter oder mehr in die Tiefe. Beim Aufprall auf einem Steilhang wurde sie von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+      "fact_ids": [
+        "273023786-0019"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine prallte auf einen Steilhang auf.",
+          "fact_ids": [
+            "273023786-0019"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0019",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Die Kabine stürzte je nach Bericht 30 Meter oder mehr in die Tiefe und wurde beim Aufprall auf einem Steilhang von ihrem drei Tonnen schweren Tragwerk zerdrückt.",
+          "context": [
+            "Damit schliffen die beiden Stahlseile aufeinander, bis etwa eine Minute später das dadurch zunehmend beschädigte Tragseil riss."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.88
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag besteht aus einer Reaktion (\"Furchtbar.\", ein Gefühl im Moment) und einer Nachfrage (\"Wie ging es nach diesem Aufprall weiter?\"). Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Der Aufprall wurde im vorherigen Redebeitrag genannt und steht im Fakt-Satz. Es wird keine unbelegte Behauptung aufgestellt."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 25,
+      "speaker": "Lena",
+      "text": "Die Kabine überschlug sich auf dem Hang mehrmals. Durch das Zugseil wurde sie noch etwa hundert Meter weitergeschleift.",
+      "previous_text": "Furchtbar. Und wie ging es nach diesem Aufprall weiter?",
+      "fact_ids": [
+        "273023786-0020"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine überschlug sich auf dem Hang mehrmals und wurde durch das Zugseil noch etwa 100 Meter weitergeschleift.",
+          "fact_ids": [
+            "273023786-0020"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0020",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Sie überschlug sich auf dem Hang mehrmals und wurde durch das Zugseil noch etwa 100 Meter weitergeschleift.",
+          "context": [
+            "Die Kabine stürzte je nach Bericht 30 Meter oder mehr in die Tiefe und wurde beim Aufprall auf einem Steilhang von ihrem drei Tonnen schweren Tragwerk zerdrückt."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 26,
+      "speaker": "Felix",
+      "text": "Mir stockt der Atem. Was geschah mit den Menschen, die in dieser Kabine waren?",
+      "previous_text": "Die Kabine überschlug sich auf dem Hang mehrmals. Durch das Zugseil wurde sie noch etwa hundert Meter weitergeschleift.",
+      "fact_ids": [
+        "273023786-0000"
+      ],
+      "statements": [
+        {
+          "text": "In der abgestürzten Kabine der Cermisbahn befanden sich Personen.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0000",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.24
+        },
+        "jev_error": null,
+        "reason": "„Mir stockt der Atem“ ist eine Reaktion (Gefühl im Moment). Die Frage „Was geschah mit den Menschen, die in dieser Kabine waren?“ ist eine Nachfrage ohne vorweggenommene Einzelheit. Sie setzt nur voraus, dass Menschen in der Kabine waren, und das belegt der Fakt (43 Personen besetzt). „Diese Kabine“ meint die Kabine aus Lenas Beitrag, also die der Cermisbahn im Artikel zum Unglück von Cavalese. Der Bezug ist eindeutig, es wird keine unbelegte Behauptung aufgestellt."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 27,
+      "speaker": "Lena",
+      "text": "Die Einsatzkräfte konnten zweiundvierzig Personen nur noch tot oder sterbend bergen. Eine vierzehnjährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+      "previous_text": "Mir stockt der Atem. Was geschah mit den Menschen, die in dieser Kabine waren?",
+      "fact_ids": [
+        "273023786-0023"
+      ],
+      "statements": [
+        {
+          "text": "Die Einsatzkräfte konnten 42 Personen nur noch tot oder sterbend bergen; eine 14-jährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+          "fact_ids": [
+            "273023786-0023"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0023",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Dennoch konnten sie 42 Personen nur noch tot oder sterbend bergen; eine 14-jährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+          "context": [
+            "Wenig später trafen Feuerwehr, Rotes Kreuz und Carabinieri ein, zudem Hilfskräfte aus den umliegenden Orten sowie Hubschrauber der Armee."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 28,
+      "speaker": "Felix",
+      "text": "Das ist schwer auszuhalten. Gab es nach dem Absturz noch etwas Ungewöhnliches?",
+      "previous_text": "Die Einsatzkräfte konnten zweiundvierzig Personen nur noch tot oder sterbend bergen. Eine vierzehnjährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+      "fact_ids": [
+        "273023786-0000"
+      ],
+      "statements": [
+        {
+          "text": "Eine Kabine der Cermisbahn stürzte ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0000",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.56
+        },
+        "jev_error": null,
+        "reason": "„Das ist schwer auszuhalten.“ ist ein Gefühl im Moment, also eine belegfreie Reaktion. „Gab es nach dem Absturz noch etwas Ungewöhnliches?“ ist eine offene Nachfrage ohne bestimmte Einzelheit, Wertung oder Vermutung. Sie setzt nur voraus, dass es einen Absturz gab, und das nennt der Fakt-Satz (Seilbahnunfall von Cavalese, Kabine der Cermisbahn stürzte ab). Der Redebeitrag enthält keine unbelegte Behauptung."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 29,
+      "speaker": "Lena",
+      "text": "Eine Verwechslung bei der Identifizierung der Verunglückten führte zu einer groß angelegten Suche. Gesucht wurde ein zunächst vermisster Venezianer. Bei dieser Suche wurden auch Hubschrauber eingesetzt.",
+      "previous_text": "Das ist schwer auszuhalten. Gab es nach dem Absturz noch etwas Ungewöhnliches?",
+      "fact_ids": [
+        "273023786-0026"
+      ],
+      "statements": [
+        {
+          "text": "Eine Verwechslung bei der Identifizierung der Verunglückten führte zu einer groß angelegten Suche nach einem zunächst vermissten Venezianer, bei der auch Hubschrauber eingesetzt wurden.",
+          "fact_ids": [
+            "273023786-0026"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0026",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Eine Verwechslung bei der Identifizierung der Verunglückten führte zu einer groß angelegten Suche nach einem zunächst vermissten Venezianer, bei der auch die Hubschrauber eingesetzt wurden.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 31,
+      "speaker": "Lena",
+      "text": "Der Dienstleiter, auf Italienisch capo servizio, und der technische Direktor reduzierten schon im Jahr vor dem Unfall einen Bereich der Strecke. Es ist der Bereich, in dem die Kabine langsamer fahren musste. Sie kürzten ihn von zweihundertzwanzig auf einhundertvierunddreißig Meter. Das sollte die Fahrdauer verkürzen. Der Präsident der Cermisbahn hatte darum ersucht, damit mehr Personen transportiert werden konnten.",
+      "previous_text": "Danke dir. Was weiß man noch über die Bahn selbst?",
+      "fact_ids": [
+        "273023786-0011"
+      ],
+      "statements": [
+        {
+          "text": "Auf Ersuchen des Präsidenten der Cermisbahn reduzierten der Dienstleiter (capo servizio) und der technische Direktor schon im Jahr vor dem Unfall den Bereich der verlangsamten Fahrt von zweihundertzwanzig auf einhundertvierunddreißig Meter, um mehr Personen transportieren zu können und die Fahrdauer zu verkürzen.",
+          "fact_ids": [
+            "273023786-0011"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0011",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Um auf Ersuchen des Präsidenten der Cermisbahn mehr Personen transportieren zu können, reduzierten der Dienstleiter („capo servizio“) und der technische Direktor diesen Bereich zur Verkürzung der Fahrdauer bereits im Jahr vor dem Unfall von 220 auf 134 Meter.",
+          "context": [
+            "Im unteren, 2590 Meter langen Abschnitt verlief die Seilbahn über zwei Stützen, in deren Bereich eine verlangsamte Fahrt der Kabine vorgeschrieben war."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 33,
+      "speaker": "Lena",
+      "text": "Am Schlüssel der Sicherheitseinrichtung gab es Abnutzungsspuren. Sie zeugten unmittelbar von dessen sehr häufigem Missbrauch. Eine überhöhte Fahrgeschwindigkeit der Kabine hätte den Seilüberschlag verursacht. Und Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+      "previous_text": "Hm, interessant. Und was weiß man sonst noch zu den Hintergründen?",
+      "fact_ids": [
+        "273023786-0037"
+      ],
+      "statements": [
+        {
+          "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch.",
+          "fact_ids": [
+            "273023786-0037"
+          ]
+        },
+        {
+          "text": "Eine überhöhte Fahrgeschwindigkeit der Kabine hätte den Seilüberschlag verursacht.",
+          "fact_ids": [
+            "273023786-0037"
+          ]
+        },
+        {
+          "text": "Verantwortliche der Seilbahn hatten dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+          "fact_ids": [
+            "273023786-0037"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0037",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Während Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung unmittelbar von dessen sehr häufigem Missbrauch zeugten und eine überhöhte Fahrgeschwindigkeit der Kabine den Seilüberschlag verursacht hätte, hatten Verantwortliche der Seilbahn dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+          "context": [
+            "Wichtige erste Hinweise auf die Unfallursache waren als Kerben erkennbare Beschädigungen am Tragseil, ebenso davonsprühende Funken, die ein Mitarbeiter unmittelbar vor dem Absturz an den Seilen beobachtet hatte.",
+            "Mit Unterstützung von Experten rekonstruierten die Staatsanwaltschaft und das Gericht den Unfallverlauf in den nachfolgenden Monaten; mehrere Personen wurden dabei in Untersuchungshaft genommen."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 35,
+      "speaker": "Lena",
+      "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe. Auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+      "previous_text": "Das macht sprachlos. Gab es später ein Gerichtsverfahren?",
+      "fact_ids": [
+        "273023786-0043"
+      ],
+      "statements": [
+        {
+          "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+          "fact_ids": [
+            "273023786-0043"
+          ]
+        },
+        {
+          "text": "Die Richter merkten außerdem an, dass Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers keine Straftat seien.",
+          "fact_ids": [
+            "273023786-0043"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0043",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe; auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 37,
+      "speaker": "Lena",
+      "text": "Es gab Beamte, denen die behördliche technische Kontrolle der Anlage oblag. Sie wurden freigesprochen.",
+      "previous_text": "Und wurde dabei auch jemand von den Behörden belangt?",
+      "fact_ids": [
+        "273023786-0042"
+      ],
+      "statements": [
+        {
+          "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+          "fact_ids": [
+            "273023786-0042"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0042",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 38,
+      "speaker": "Felix",
+      "text": "Wie ging das Verfahren am Ende aus?",
+      "previous_text": "Es gab Beamte, denen die behördliche technische Kontrolle der Anlage oblag. Sie wurden freigesprochen.",
+      "fact_ids": [
+        "273023786-0043"
+      ],
+      "statements": [
+        {
+          "text": "Es gab ein Verfahren vor Gericht.",
+          "fact_ids": [
+            "273023786-0043"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0043",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe; auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.68,
+          "vollstaendig": 0.86
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag ist eine reine Nachfrage („Wie ging das Verfahren am Ende aus?“) und setzt nur voraus, dass es ein Verfahren gab, was Lena zuvor mit dem Freispruch der Beamten angedeutet hat. Er nimmt keine Einzelheit, Wertung oder Vermutung vorweg und enthält keine Behauptung, die belegt werden müsste. Der zitierte Fakt wird nicht inhaltlich verwendet, deshalb schadet er nicht."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 39,
+      "speaker": "Lena",
+      "text": "In zweiter Instanz wurde das Verfahren im Jahr neunzehnhundertsechsundachtzig eingestellt. Der Grund war Verjährung.",
+      "previous_text": "Wie ging das Verfahren am Ende aus?",
+      "fact_ids": [
+        "273023786-0055"
+      ],
+      "statements": [
+        {
+          "text": "In zweiter Instanz wurde das Verfahren im Jahr neunzehnhundertsechsundachtzig aufgrund von Verjährung eingestellt.",
+          "fact_ids": [
+            "273023786-0055"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0055",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "In zweiter Instanz wurde das Verfahren 1986 aufgrund von Verjährung eingestellt.",
+          "context": [
+            "Dieses Verfahren endete in erster Instanz 1985 ebenfalls mit einer Verurteilung zu einer Haftstrafe aufgrund fahrlässiger Tötung."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.97
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 40,
+      "speaker": "Felix",
+      "text": "Was bedeutet Verjährung bei einer Straftat eigentlich?",
+      "previous_text": "In zweiter Instanz wurde das Verfahren im Jahr neunzehnhundertsechsundachtzig eingestellt. Der Grund war Verjährung.",
+      "fact_ids": [
+        "273023786-0055"
+      ],
+      "statements": [
+        {
+          "text": "Das Verfahren wurde wegen Verjährung eingestellt.",
+          "fact_ids": [
+            "273023786-0055"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0055",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "In zweiter Instanz wurde das Verfahren 1986 aufgrund von Verjährung eingestellt.",
+          "context": [
+            "Dieses Verfahren endete in erster Instanz 1985 ebenfalls mit einer Verurteilung zu einer Haftstrafe aufgrund fahrlässiger Tötung."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.93
+        },
+        "jev_error": null,
+        "reason": "Felix' Redebeitrag ist eine reine Nachfrage bzw. Bitte um Erklärung des eben genannten Begriffs „Verjährung“. Er enthält keine Behauptung und keine Prämisse, die eine bestimmte Einzelheit oder Wertung vorwegnimmt, und ist daher belegfrei."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 41,
+      "speaker": "Lena",
+      "text": "Die strafrechtliche Verfolgungsverjährung ist ein Verfahrenshindernis. Das heißt: Die Straftat kann nicht mehr verfolgt werden.",
+      "previous_text": "Was bedeutet Verjährung bei einer Straftat eigentlich?",
+      "fact_ids": [
+        "272177420-0002"
+      ],
+      "statements": [
+        {
+          "text": "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar, das heißt, die Straftat kann nicht mehr verfolgt werden.",
+          "fact_ids": [
+            "272177420-0002"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272177420-0002",
+          "article": "Verjährung",
+          "revid": 272177420,
+          "sentence": "Die strafrechtliche Verfolgungsverjährung stellt ein Verfahrenshindernis dar, das heißt, die Straftat kann nicht mehr verfolgt werden.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 42,
+      "speaker": "Felix",
+      "text": "Und die Angehörigen der Verunglückten? Wie ging es für sie weiter?",
+      "previous_text": "Die strafrechtliche Verfolgungsverjährung ist ein Verfahrenshindernis. Das heißt: Die Straftat kann nicht mehr verfolgt werden.",
+      "fact_ids": [
+        "273023786-0023"
+      ],
+      "statements": [
+        {
+          "text": "Es gab Verunglückte, die tot oder sterbend geborgen wurden, und damit Angehörige.",
+          "fact_ids": [
+            "273023786-0023"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0023",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Dennoch konnten sie 42 Personen nur noch tot oder sterbend bergen; eine 14-jährige Mailänderin mit lebensgefährlichen inneren Verletzungen konnte als einzige gerettet werden.",
+          "context": [
+            "Wenig später trafen Feuerwehr, Rotes Kreuz und Carabinieri ein, zudem Hilfskräfte aus den umliegenden Orten sowie Hubschrauber der Armee."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.65,
+          "vollstaendig": 0.83
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage („Wie ging es für sie weiter?“) und damit belegfrei. „Die Angehörigen der Verunglückten“ und „Wie ging es weiter?“ nehmen keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, die erst die Antwort liefern würde. Eine Tatsachenbehauptung steckt nicht darin. Der zitierte Fakt wird nicht für eine Aussage gebraucht; er stört nicht, weil der Beitrag nichts daraus behauptet."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 43,
+      "speaker": "Lena",
+      "text": "Fast alle Angehörigen der Verunglückten nahmen eine Schadensersatzzahlung an. Sie lag insgesamt bei etwa einer Komma zwei Milliarden Lire. Damit schieden sie aus dem Gerichtsverfahren aus.",
+      "previous_text": "Und die Angehörigen der Verunglückten? Wie ging es für sie weiter?",
+      "fact_ids": [
+        "273023786-0046"
+      ],
+      "statements": [
+        {
+          "text": "Fast alle Angehörigen der Verunglückten hatten eine Schadensersatzzahlung in einer Gesamthöhe von etwa einer Komma zwei Milliarden Lire angenommen und waren damit aus dem Gerichtsverfahren ausgeschieden.",
+          "fact_ids": [
+            "273023786-0046"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0046",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Fast alle Angehörigen der Verunglückten hatten eine Schadensersatzzahlung in einer Gesamthöhe von etwa 1,2 Milliarden Lire angenommen und waren damit aus dem Gerichtsverfahren ausgeschieden.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 44,
+      "speaker": "Felix",
+      "text": "Und wie ging es nach dem Gerichtsverfahren für die Beteiligten weiter?",
+      "previous_text": "Fast alle Angehörigen der Verunglückten nahmen eine Schadensersatzzahlung an. Sie lag insgesamt bei etwa einer Komma zwei Milliarden Lire. Damit schieden sie aus dem Gerichtsverfahren aus.",
+      "fact_ids": [
+        "273023786-0046"
+      ],
+      "statements": [
+        {
+          "text": "Es gab ein Gerichtsverfahren, aus dem fast alle Angehörigen der Verunglückten nach einer Schadensersatzzahlung ausgeschieden sind.",
+          "fact_ids": [
+            "273023786-0046"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0046",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Fast alle Angehörigen der Verunglückten hatten eine Schadensersatzzahlung in einer Gesamthöhe von etwa 1,2 Milliarden Lire angenommen und waren damit aus dem Gerichtsverfahren ausgeschieden.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.89
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage („Wie ging es weiter?“). Sie setzt nur voraus, dass es nach dem Gerichtsverfahren etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Das Gerichtsverfahren wurde im vorherigen Redebeitrag genannt. Damit ist der Beitrag belegfrei und enthält keine unbelegte Behauptung."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 45,
+      "speaker": "Lena",
+      "text": "Der Seilbahnführer war zunächst in Untersuchungshaft. Dann folgte eine dreijährige Haftstrafe, aus der er nach neun Monaten entlassen wurde. Danach war er gesellschaftlich weitgehend isoliert. Nach eigenem Bekunden war er anhaltender Stigmatisierung ausgesetzt.",
+      "previous_text": "Und wie ging es nach dem Gerichtsverfahren für die Beteiligten weiter?",
+      "fact_ids": [
+        "273023786-0062"
+      ],
+      "statements": [
+        {
+          "text": "Der Seilbahnführer war in Untersuchungshaft und erhielt eine dreijährige Haftstrafe, aus der er nach neun Monaten entlassen wurde.",
+          "fact_ids": [
+            "273023786-0062"
+          ]
+        },
+        {
+          "text": "Danach war der Seilbahnführer gesellschaftlich weitgehend isoliert.",
+          "fact_ids": [
+            "273023786-0062"
+          ]
+        },
+        {
+          "text": "Nach eigenem Bekunden war der Seilbahnführer anhaltender Stigmatisierung ausgesetzt.",
+          "fact_ids": [
+            "273023786-0062"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0062",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Nach Untersuchungshaft und dreijähriger Haftstrafe, aus der er nach 9 Monaten entlassen wurde, war er gesellschaftlich weitgehend isoliert und nach eigenem Bekunden anhaltender Stigmatisierung ausgesetzt.",
+          "context": [
+            "Der Seilbahnführer versuchte 13 Tage nach dem Unfall auf Veranlassung der Cermisbahn-Betreibergesellschaft, die für die Seilbahnführung erforderlich werdende Zertifizierung zu erlangen, bestand die Prüfung jedoch nicht."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.99,
+          "vollstaendig": 0.92
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen direkt aus dem Fakt-Satz: Untersuchungshaft, dreijährige Haftstrafe, Entlassung nach neun Monaten, gesellschaftliche Isolation und nach eigenem Bekunden anhaltende Stigmatisierung. Der Fakt-Satz bezieht sich mit „er“ auf den Seilbahnführer, den der Kontext eindeutig nennt, und das Auflösen des Bezugs ist erlaubt. Die Reihenfolge „zunächst … dann … danach“ entspricht dem Fakt-Satz. Der Redebeitrag enthält keine Frage und keine zusätzliche Angabe."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 47,
+      "speaker": "Lena",
+      "text": "Ein damals Fünfundzwanzigjähriger schilderte fünf Jahrzehnte später seine tiefe Betroffenheit. Er fügte hinzu, dass er einen zweiten schweren Unfall an der Cermisbahn so bedrückend empfand, dass er wegziehen wollte. Dieser zweite Unfall geschah durch einen Militärjet im Jahr neunzehnhundertachtundneunzig.",
+      "previous_text": "Das stimmt nachdenklich. Gibt es Berichte darüber, wie Menschen das Unglück selbst erlebt haben?",
+      "fact_ids": [
+        "273023786-0066"
+      ],
+      "statements": [
+        {
+          "text": "Ein damals Fünfundzwanzigjähriger schilderte fünf Jahrzehnte später die tiefe Betroffenheit.",
+          "fact_ids": [
+            "273023786-0066"
+          ]
+        },
+        {
+          "text": "Er fügte hinzu, dass er es nach dem zweiten schweren Unfall an der Cermisbahn, durch den Militärjet im Jahr neunzehnhundertachtundneunzig, so bedrückend empfand, dass er wegziehen wollte.",
+          "fact_ids": [
+            "273023786-0066"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0066",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "So schilderte ein damals 25-Jähriger fünf Jahrzehnte später die tiefe Betroffenheit und fügte hinzu, dass er nach dem zweiten schweren Unfall an der Cermisbahn (durch den Militärjet im Jahr 1998) es so bedrückend empfand, dass er wegziehen wollte.",
+          "context": [
+            "In zwei Rückblicken geben Zeitzeugen Eindrücke und Einflüsse des Unfalls wieder."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.67,
+          "vollstaendig": 0.83
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus dem Fakt-Satz: der damals 25-Jährige, fünf Jahrzehnte später, tiefe Betroffenheit, der zweite schwere Unfall an der Cermisbahn, der als so bedrückend empfunden wurde, dass er wegziehen wollte, und der Militärjet 1998. Der Bezug passt zum Artikelthema (Seilbahnunfall von Cavalese) und zur Frage nach Erlebnisberichten. Es kommt keine zusätzliche Angabe hinzu und keine neue Beziehung zwischen Fakten."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 48,
+      "speaker": "Felix",
+      "text": "Ein zweiter schwerer Unfall an der Cermisbahn? Was ist damals passiert?",
+      "previous_text": "Ein damals Fünfundzwanzigjähriger schilderte fünf Jahrzehnte später seine tiefe Betroffenheit. Er fügte hinzu, dass er einen zweiten schweren Unfall an der Cermisbahn so bedrückend empfand, dass er wegziehen wollte. Dieser zweite Unfall geschah durch einen Militärjet im Jahr neunzehnhundertachtundneunzig.",
+      "fact_ids": [
+        "273023786-0066"
+      ],
+      "statements": [
+        {
+          "text": "Es gab an der Cermisbahn einen zweiten schweren Unfall durch einen Militärjet im Jahr neunzehnhundertachtundneunzig.",
+          "fact_ids": [
+            "273023786-0066"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0066",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "So schilderte ein damals 25-Jähriger fünf Jahrzehnte später die tiefe Betroffenheit und fügte hinzu, dass er nach dem zweiten schweren Unfall an der Cermisbahn (durch den Militärjet im Jahr 1998) es so bedrückend empfand, dass er wegziehen wollte.",
+          "context": [
+            "In zwei Rückblicken geben Zeitzeugen Eindrücke und Einflüsse des Unfalls wieder."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.97,
+          "vollstaendig": 0.88
+        },
+        "jev_error": null,
+        "reason": "Felix greift die Aussage aus Lenas Beitrag („zweiter schwerer Unfall an der Cermisbahn“) auf, die vom Fakt-Satz gedeckt ist. Die Frage „Was ist damals passiert?“ ist eine reine Nachfrage und bittet um Erklärung. Sie nimmt keine Einzelheit vorweg, die erst die Antwort liefern würde. Der Redebeitrag enthält also nur belegfreie Reaktionen und eine belegte Wiederholung."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 49,
+      "speaker": "Lena",
+      "text": "Beim Seilbahnunfall von Cavalese am dritten Februar neunzehnhundertachtundneunzig durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil. Es war das Tragseil der Cermisbahn, die von Cavalese auf die Alpe Cermis führt.",
+      "previous_text": "Ein zweiter schwerer Unfall an der Cermisbahn? Was ist damals passiert?",
+      "fact_ids": [
+        "273066385-0000"
+      ],
+      "statements": [
+        {
+          "text": "Beim Seilbahnunfall von Cavalese am dritten Februar neunzehnhundertachtundneunzig durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn.",
+          "fact_ids": [
+            "273066385-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273066385-0000",
+          "article": "Seilbahnunfall von Cavalese (1998)",
+          "revid": 273066385,
+          "sentence": "Beim Seilbahnunfall von Cavalese am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 50,
+      "speaker": "Felix",
+      "text": "Mir stockt schon wieder der Atem. Wie viele Menschen sind bei diesem Unfall gestorben?",
+      "previous_text": "Beim Seilbahnunfall von Cavalese am dritten Februar neunzehnhundertachtundneunzig durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil. Es war das Tragseil der Cermisbahn, die von Cavalese auf die Alpe Cermis führt.",
+      "fact_ids": [
+        "273066385-0000"
+      ],
+      "statements": [
+        {
+          "text": "Bei dem Unfall von neunzehnhundertachtundneunzig durchtrennte ein Militärflugzeug das Tragseil der Cermisbahn.",
+          "fact_ids": [
+            "273066385-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273066385-0000",
+          "article": "Seilbahnunfall von Cavalese (1998)",
+          "revid": 273066385,
+          "sentence": "Beim Seilbahnunfall von Cavalese am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.97,
+          "vollstaendig": 0.31
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag besteht aus einer Reaktion (\"Mir stockt schon wieder der Atem\") und einer Nachfrage (\"Wie viele Menschen sind bei diesem Unfall gestorben?\"). Die Reaktion ist ein Gefühl im Moment und damit belegfrei. Die Frage ist eine Nachfrage nach etwas Neuem. Sie nimmt keine bestimmte Einzelheit vorweg. Dass Menschen gestorben sind, setzt sie zwar voraus, aber nur in der Art einer Überleitungsfrage, bei der es etwas zu erzählen gibt. \"Dieser Unfall\" bezieht sich eindeutig auf den Seilbahnunfall von Cavalese aus dem vorherigen Redebeitrag. Es gibt keine neue Behauptung, die einen Beleg brauchte."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 51,
+      "speaker": "Lena",
+      "text": "Zwanzig Menschen starben. Sie waren in einer Kabine, die auf der Luftseilbahn der Cermisbahn verkehrte. Diese Kabine stürzte ab.",
+      "previous_text": "Mir stockt schon wieder der Atem. Wie viele Menschen sind bei diesem Unfall gestorben?",
+      "fact_ids": [
+        "273066385-0001"
+      ],
+      "statements": [
+        {
+          "text": "Zwanzig Menschen starben beim Absturz einer auf der Luftseilbahn der Cermisbahn verkehrenden Kabine.",
+          "fact_ids": [
+            "273066385-0001"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273066385-0001",
+          "article": "Seilbahnunfall von Cavalese (1998)",
+          "revid": 273066385,
+          "sentence": "20 Menschen starben beim Absturz einer auf dieser Luftseilbahn verkehrenden Kabine.",
+          "context": [
+            "Beim Seilbahnunfall von Cavalese am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.93
+        },
+        "jev_error": null,
+        "reason": "Der Fakt-Satz nennt 20 Tote beim Absturz einer Kabine, die auf dieser Luftseilbahn verkehrte. Das Thema des Artikels (Seilbahnunfall von Cavalese, Cermisbahn) macht den Bezug \"dieser Luftseilbahn\" eindeutig, und der Redebeitrag löst ihn korrekt als Luftseilbahn der Cermisbahn auf. Die Antwort passt zu Felix' Frage nach der Zahl der Toten. Es gibt keine zusätzlichen Angaben und keine unbelegten Fragen oder Prämissen."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 52,
+      "speaker": "Felix",
+      "text": "Wird der Unfall von neunzehnhundertsechsundsiebzig heute noch mit anderen Unfällen in Verbindung gebracht?",
+      "previous_text": "Zwanzig Menschen starben. Sie waren in einer Kabine, die auf der Luftseilbahn der Cermisbahn verkehrte. Diese Kabine stürzte ab.",
+      "fact_ids": [
+        "273023786-0000"
+      ],
+      "statements": [
+        {
+          "text": "Es gab im Jahr neunzehnhundertsechsundsiebzig einen Seilbahnunfall bei Cavalese.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0000",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.64
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag ist eine Nachfrage. Sie setzt nur voraus, dass es einen Unfall von 1976 gibt; das folgt aus dem Fakt-Satz (Seilbahnunfall von Cavalese am 9. März 1976, Cermisbahn). Eine Einzelheit, Wertung oder Vermutung nimmt die Frage nicht vorweg, auch keine bestimmte Verbindung zu anderen Unfällen, sie fragt nur offen danach. Der Gegenstand ist durch Lenas Beitrag und den Artikel eindeutig."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 53,
+      "speaker": "Lena",
+      "text": "Ja. Rückblicke auf den Unfall von Cavalese weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone hin. Er geschah im Jahr zweitausendeinundzwanzig. Dabei starben vierzehn Menschen.",
+      "previous_text": "Wird der Unfall von neunzehnhundertsechsundsiebzig heute noch mit anderen Unfällen in Verbindung gebracht?",
+      "fact_ids": [
+        "273023786-0075"
+      ],
+      "statements": [
+        {
+          "text": "Rückblicke weisen auf eine Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr zweitausendeinundzwanzig hin, bei dem vierzehn Menschen starben.",
+          "fact_ids": [
+            "273023786-0075"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0075",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Drei andere Rückblicke weisen auf Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr 2021 hin, bei dem 14 Menschen starben.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.69,
+          "vollstaendig": 0.81
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus [273023786-0075]: Rückblicke weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone hin, der 2021 geschah und bei dem 14 Menschen starben. Der Gegenstand ist eindeutig, denn der Artikel handelt vom Unfall von Cavalese, den auch Felix nennt. Das „Ja“ beantwortet Felix' Frage passend. Das Wort „andere“ und die Zahl „drei“ im Fakt-Satz werden weggelassen, das ist unproblematisch. Es kommt keine zusätzliche Angabe hinzu."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 54,
+      "speaker": "Felix",
+      "text": "Was ist am Monte Mottarone passiert?",
+      "previous_text": "Ja. Rückblicke auf den Unfall von Cavalese weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone hin. Er geschah im Jahr zweitausendeinundzwanzig. Dabei starben vierzehn Menschen.",
+      "fact_ids": [
+        "273023786-0075"
+      ],
+      "statements": [
+        {
+          "text": "Es gab einen Seilbahnunfall am Monte Mottarone.",
+          "fact_ids": [
+            "273023786-0075"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0075",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Drei andere Rückblicke weisen auf Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr 2021 hin, bei dem 14 Menschen starben.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.91
+        },
+        "jev_error": null,
+        "reason": "Felix' Redebeitrag ist eine reine Nachfrage (Bitte um Erklärung) zu dem von Lena genannten Seilbahnunfall am Monte Mottarone. Sie enthält keine Behauptung und keine Prämisse, die erst die Antwort liefern würde; dass es am Monte Mottarone einen Vorfall gab, wurde im vorherigen Beitrag gesagt und steht im Fakt-Satz. Damit ist sie belegfrei."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 55,
+      "speaker": "Lena",
+      "text": "Am dreiundzwanzigsten Mai zweitausendeinundzwanzig, einem Pfingstsonntag, stürzte die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone ab. Zuvor war ein Zugseil gerissen. Außerdem waren die Fangbremsen deaktiviert.",
+      "previous_text": "Was ist am Monte Mottarone passiert?",
+      "fact_ids": [
+        "272016608-0000"
+      ],
+      "statements": [
+        {
+          "text": "Am dreiundzwanzigsten Mai zweitausendeinundzwanzig, einem Pfingstsonntag, stürzte nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone ab.",
+          "fact_ids": [
+            "272016608-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272016608-0000",
+          "article": "Seilbahnunfall am Monte Mottarone",
+          "revid": 272016608,
+          "sentence": "Beim Seilbahnunfall am Monte Mottarone stürzte am 23. Mai 2021, einem Pfingstsonntag, nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nr. 3 der Seilbahn Stresa–Monte Mottarone ab.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 56,
+      "speaker": "Felix",
+      "text": "Hat bei diesem Absturz jemand überlebt?",
+      "previous_text": "Am dreiundzwanzigsten Mai zweitausendeinundzwanzig, einem Pfingstsonntag, stürzte die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone ab. Zuvor war ein Zugseil gerissen. Außerdem waren die Fangbremsen deaktiviert.",
+      "fact_ids": [
+        "272016608-0000"
+      ],
+      "statements": [
+        {
+          "text": "Die Kabine Nummer drei der Seilbahn Stresa–Monte Mottarone stürzte ab.",
+          "fact_ids": [
+            "272016608-0000"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272016608-0000",
+          "article": "Seilbahnunfall am Monte Mottarone",
+          "revid": 272016608,
+          "sentence": "Beim Seilbahnunfall am Monte Mottarone stürzte am 23. Mai 2021, einem Pfingstsonntag, nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nr. 3 der Seilbahn Stresa–Monte Mottarone ab.",
+          "context": []
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 1.0,
+          "vollstaendig": 0.8
+        },
+        "jev_error": null,
+        "reason": "Felix' Redebeitrag ist eine Nachfrage, ob jemand überlebt hat. Sie setzt nur voraus, dass es einen Absturz gab, und der wurde im vorherigen Beitrag genannt und steht im Fakt-Satz. Sie nimmt keine Einzelheit, Wertung oder Vermutung vorweg, die erst die Antwort liefert. Der Beitrag ist damit eine belegfreie Reaktion und enthält keine unbelegte Behauptung."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 57,
+      "speaker": "Lena",
+      "text": "Vierzehn Menschen starben bei diesem Unglück. Ein Kind überlebte schwer verletzt.",
+      "previous_text": "Hat bei diesem Absturz jemand überlebt?",
+      "fact_ids": [
+        "272016608-0001"
+      ],
+      "statements": [
+        {
+          "text": "Vierzehn Menschen starben beim Unglück am Monte Mottarone, ein Kind überlebte schwer verletzt.",
+          "fact_ids": [
+            "272016608-0001"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "272016608-0001",
+          "article": "Seilbahnunfall am Monte Mottarone",
+          "revid": 272016608,
+          "sentence": "14 Menschen starben bei diesem Unglück, ein Kind überlebte schwer verletzt.",
+          "context": [
+            "Beim Seilbahnunfall am Monte Mottarone stürzte am 23. Mai 2021, einem Pfingstsonntag, nach dem Riss eines Zugseils sowie deaktivierten Fangbremsen die Kabine Nr. 3 der Seilbahn Stresa–Monte Mottarone ab."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "vollstaendig": 0.97
+        },
+        "jev_error": null,
+        "reason": null
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 59,
+      "speaker": "Lena",
+      "text": "Auch der Unfall am Monte Mottarone resultierte aus einer Sicherheitsvorrichtung. Sie war bewusst und häufig außer Betrieb genommen worden.",
+      "previous_text": "Das ist erschütternd. Was steckt denn dahinter?",
+      "fact_ids": [
+        "273023786-0076"
+      ],
+      "statements": [
+        {
+          "text": "Auch der Seilbahnunfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+          "fact_ids": [
+            "273023786-0076"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0076",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Auch dieser resultierte aus einer bewusst (und häufig) außer Betrieb genommenen Sicherheitsvorrichtung.",
+          "context": [
+            "Drei andere Rückblicke weisen auf Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr 2021 hin, bei dem 14 Menschen starben."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.43,
+          "vollstaendig": 0.85
+        },
+        "jev_error": null,
+        "reason": "Der Fakt-Satz \"Auch dieser resultierte aus einer bewusst (und häufig) außer Betrieb genommenen Sicherheitsvorrichtung\" steht im Artikel zum Unfall von Cavalese 1976. \"Dieser\" meint dort laut Kontext den Unfall am Monte Mottarone von 2021, auf den die Rückblicke hinweisen. Lena löst den Bezug auf, indem sie \"Monte Mottarone\" nennt, und das ist erlaubt. Aussage und Fakt meinen denselben Gegenstand, und \"Sie war bewusst und häufig außer Betrieb genommen worden\" gibt den Fakt wieder. Das einleitende \"Auch\" ist durch den Fakt gedeckt, weil \"auch dieser\" eine Parallele zu einem anderen Unfall nennt. Zusätzliche Angaben macht der Redebeitrag nicht."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    },
+    {
+      "turn_index": 61,
+      "speaker": "Lena",
+      "text": "Gern. Am neunten März neunzehnhundertsechsundsiebzig stürzte bei Cavalese in den italienischen Alpen eine Kabine der Cermisbahn ab. Es ist bis heute der schwerste Unfall einer Luftseilbahn. Das Sicherheitssystem wurde schon zuvor häufig überbrückt, auch diesmal. Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch. Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe. Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen. Der Seilbahnführer war nach Untersuchungshaft und Haftstrafe gesellschaftlich weitgehend isoliert. Und Rückblicke weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone im Jahr zweitausendeinundzwanzig hin. Auch dieser Unfall resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+      "previous_text": "Das gibt mir zu denken. Kannst du das Ganze zum Schluss einmal kurz zusammenfassen, Lena?",
+      "fact_ids": [
+        "273023786-0000",
+        "273023786-0001",
+        "273023786-0017",
+        "273023786-0037",
+        "273023786-0043",
+        "273023786-0042",
+        "273023786-0062",
+        "273023786-0075",
+        "273023786-0076"
+      ],
+      "statements": [
+        {
+          "text": "Am 9. März 1976 stürzte beim Seilbahnunfall von Cavalese in den italienischen Alpen eine Kabine der Cermisbahn ab.",
+          "fact_ids": [
+            "273023786-0000"
+          ]
+        },
+        {
+          "text": "Es ist bis heute der schwerste Unfall einer Luftseilbahn.",
+          "fact_ids": [
+            "273023786-0001"
+          ]
+        },
+        {
+          "text": "Das Sicherheitssystem wurde schon zuvor häufig und auch diesmal vom Seilbahnführer überbrückt.",
+          "fact_ids": [
+            "273023786-0017"
+          ]
+        },
+        {
+          "text": "Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung zeugten unmittelbar von dessen sehr häufigem Missbrauch.",
+          "fact_ids": [
+            "273023786-0037"
+          ]
+        },
+        {
+          "text": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe.",
+          "fact_ids": [
+            "273023786-0043"
+          ]
+        },
+        {
+          "text": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+          "fact_ids": [
+            "273023786-0042"
+          ]
+        },
+        {
+          "text": "Der Seilbahnführer war nach Untersuchungshaft und Haftstrafe gesellschaftlich weitgehend isoliert.",
+          "fact_ids": [
+            "273023786-0062"
+          ]
+        },
+        {
+          "text": "Rückblicke weisen auf eine Ähnlichkeit zum Seilbahnunfall am Monte Mottarone im Jahr 2021 hin.",
+          "fact_ids": [
+            "273023786-0075"
+          ]
+        },
+        {
+          "text": "Auch der Unfall am Monte Mottarone resultierte aus einer bewusst und häufig außer Betrieb genommenen Sicherheitsvorrichtung.",
+          "fact_ids": [
+            "273023786-0076",
+            "273023786-0075"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "273023786-0000",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab.",
+          "context": []
+        },
+        {
+          "id": "273023786-0001",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Mit 42 Toten und einer Schwerverletzten ist dies der bis heute schwerste Unfall einer Luftseilbahn.",
+          "context": [
+            "Bei dem Seilbahnunfall von Cavalese am 9. März 1976 stürzte in den italienischen Alpen eine mit 43 Personen besetzte Kabine der Cermisbahn ab."
+          ]
+        },
+        {
+          "id": "273023786-0017",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Das Sicherheitssystem wurde jedoch schon zuvor häufig – und nach einer telefonischen Anweisung des stellvertretenden Dienstleiters auch diesmal – von dem Seilbahnführer überbrückt und die Bahn wieder angefahren.",
+          "context": [
+            "Ein Sicherheitssystem, das in solchen Fällen bereits bei einer Berührung der beiden Seile wirksam wird, löste eine Zwangsbremsung aus, die die Seilbahn sofort und automatisch stoppte."
+          ]
+        },
+        {
+          "id": "273023786-0037",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Während Abnutzungsspuren am Schlüssel der Sicherheitseinrichtung unmittelbar von dessen sehr häufigem Missbrauch zeugten und eine überhöhte Fahrgeschwindigkeit der Kabine den Seilüberschlag verursacht hätte, hatten Verantwortliche der Seilbahn dem Seilbahnführer nahegelegt, die Überbrückung und das Telefonat zu verheimlichen.",
+          "context": [
+            "Wichtige erste Hinweise auf die Unfallursache waren als Kerben erkennbare Beschädigungen am Tragseil, ebenso davonsprühende Funken, die ein Mitarbeiter unmittelbar vor dem Absturz an den Seilen beobachtet hatte.",
+            "Mit Unterstützung von Experten rekonstruierten die Staatsanwaltschaft und das Gericht den Unfallverlauf in den nachfolgenden Monaten; mehrere Personen wurden dabei in Untersuchungshaft genommen."
+          ]
+        },
+        {
+          "id": "273023786-0043",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Die Richter merkten an, dass es keine Gesetze zur Sicherstellung der Kompetenz der Seilbahn-Betreiber gegeben habe; auch Unregelmäßigkeiten bei der späteren Prüfung des Seilbahnführers seien keine Straftat.",
+          "context": []
+        },
+        {
+          "id": "273023786-0042",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Beamte, denen die behördliche technische Kontrolle der Anlage oblag, wurden freigesprochen.",
+          "context": []
+        },
+        {
+          "id": "273023786-0062",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Nach Untersuchungshaft und dreijähriger Haftstrafe, aus der er nach 9 Monaten entlassen wurde, war er gesellschaftlich weitgehend isoliert und nach eigenem Bekunden anhaltender Stigmatisierung ausgesetzt.",
+          "context": [
+            "Der Seilbahnführer versuchte 13 Tage nach dem Unfall auf Veranlassung der Cermisbahn-Betreibergesellschaft, die für die Seilbahnführung erforderlich werdende Zertifizierung zu erlangen, bestand die Prüfung jedoch nicht."
+          ]
+        },
+        {
+          "id": "273023786-0075",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Drei andere Rückblicke weisen auf Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr 2021 hin, bei dem 14 Menschen starben.",
+          "context": []
+        },
+        {
+          "id": "273023786-0076",
+          "article": "Seilbahnunfall von Cavalese (1976)",
+          "revid": 273023786,
+          "sentence": "Auch dieser resultierte aus einer bewusst (und häufig) außer Betrieb genommenen Sicherheitsvorrichtung.",
+          "context": [
+            "Drei andere Rückblicke weisen auf Ähnlichkeit zu dem Seilbahnunfall am Monte Mottarone im Jahr 2021 hin, bei dem 14 Menschen starben."
+          ]
+        }
+      ],
+      "judgement": {
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "aussage_2": 0.98,
+          "aussage_3": 0.99,
+          "aussage_4": 0.99,
+          "aussage_5": 0.99,
+          "aussage_6": 0.99,
+          "aussage_7": 0.98,
+          "aussage_8": 0.97,
+          "vollstaendig": 0.52
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Datum, Ort und Absturz der Cermisbahn-Kabine (0000), schwerster Luftseilbahnunfall (0001), häufige Überbrückung des Sicherheitssystems auch diesmal (0017), Abnutzungsspuren am Schlüssel (0037), Anmerkung der Richter (0043), Freispruch der Beamten (0042), gesellschaftliche Isolation des Seilbahnführers nach Untersuchungshaft und Haftstrafe (0062), Ähnlichkeit zum Monte-Mottarone-Unglück 2021 und die bewusst und häufig außer Betrieb genommene Sicherheitsvorrichtung (0075, 0076). „Rückblicke\" und „dieser Unfall\" sind eindeutig aufgelöst. Die Einleitung „Gern.\" ist eine belegfreie Reaktion. Es gibt keine Fragen und keine zusätzlichen Angaben."
+      },
+      "label": null,
+      "note": null,
+      "comment_id": null
+    }
+  ],
+  "comments": []
+}

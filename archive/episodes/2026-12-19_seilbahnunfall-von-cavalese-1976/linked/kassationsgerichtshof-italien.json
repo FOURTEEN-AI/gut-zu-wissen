@@ -1,0 +1,120 @@
+{
+  "title": "Kassationsgerichtshof (Italien)",
+  "revid": 268512588,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-07-04T22:45:27Z",
+  "fetched_at": "2026-12-19T09:14:19Z",
+  "categories": [
+    "Kategorie:Gericht (Italien)",
+    "Kategorie:Gerichtsgründung 1848",
+    "Kategorie:Oberstes Gericht",
+    "Kategorie:Organisation (Rom)"
+  ],
+  "intro_wikitext": "{{Infobox Behörde\n| Staat                = ITA\n| Behörden-Bezeichnung = Kassationsgerichtshof\n| Behörden-Abkürzung   = C.S.C.\n| Behörden-Logo        = [[Datei:Italian Supreme Court logo.png|250px]]\n| Staatliche-Ebene     = [[Nationalstaat|nationalstaatlich]]\n| Stellung             = höchstes Gericht der ordentlichen Gerichtsbarkeit Italiens\n| Rechtsform           =\n| Aufsicht             = [[Oberster Rat für das Gerichtswesen]]\n| Periode              = seit 24. März 1923\n| Hauptsitz            = [[Rom]]\n| Behördenleiter       = Pasquale D'Ascola, Präsident\n| Anzahl-Mitarbeiter   =\n| Homepage             = [https://www.cortedicassazione.it/ www.cortedicassazione.it]\n| Keine-Behörde        = ja\n}}\n[[Datei:Courthouse facade, Rome, Italy.jpg|mini|Der römische Justizpalast, gelegen am Tiberufer, unweit der [[Engelsburg]]]]\nDer '''Kassationsgerichtshof'''<ref>{{Internetquelle |url=http://bistrosearch.eurac.edu/Trmdtlsaspx.aspx?value=55190&value1=Italian |titel=Corte Suprema di Cassazione |werk=BISTRO |hrsg=EURAC |abruf=2021-01-30}}</ref> ({{itS|'''Corte Suprema di Cassazione'''}}<ref>Im allgemeinen italienischen Sprachgebrauch wird das Gericht kurz als ''Corte di Cassazione'' bezeichnet. Diese Kurzbezeichnung ist auch auf dem Justizpalast in Rom zu sehen.</ref>) ist das höchste Gericht der [[Ordentliche Gerichtsbarkeit (Italien)|ordentlichen Gerichtsbarkeit]] [[Italien]]s. Es hat seinen Sitz im ''[[Palazzo di Giustizia (Rom)|Palazzo di Giustizia]]'' in [[Rom]].",
+  "segments": [
+    {
+      "id": "268512588-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Behörde | Staatliche-Ebene     = [[Nationalstaat|nationalstaatlich]]",
+      "plain": "Infobox Behörde – Staatliche Ebene: nationalstaatlich"
+    },
+    {
+      "id": "268512588-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Behörde | Stellung             = höchstes Gericht der ordentlichen Gerichtsbarkeit Italiens",
+      "plain": "Infobox Behörde – Stellung: höchstes Gericht der ordentlichen Gerichtsbarkeit Italiens"
+    },
+    {
+      "id": "268512588-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Behörde | Aufsicht             = [[Oberster Rat für das Gerichtswesen]]",
+      "plain": "Infobox Behörde – Aufsichtsorgan(e): Oberster Rat für das Gerichtswesen"
+    },
+    {
+      "id": "268512588-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Behörde | Periode              = seit 24. März 1923",
+      "plain": "Infobox Behörde – Bestehen: seit 24. März 1923"
+    },
+    {
+      "id": "268512588-0004",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Behörde | Hauptsitz            = [[Rom]]",
+      "plain": "Infobox Behörde – Hauptsitz: Rom"
+    },
+    {
+      "id": "268512588-0005",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Behörde | Behördenleiter       = Pasquale D'Ascola, Präsident",
+      "plain": "Infobox Behörde – Leitung: Pasquale D'Ascola, Präsident"
+    },
+    {
+      "id": "268512588-0006",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Behörde | Homepage             = [https://www.cortedicassazione.it/ www.cortedicassazione.it]",
+      "plain": "Infobox Behörde – Website: www.cortedicassazione.it"
+    },
+    {
+      "id": "268512588-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der '''Kassationsgerichtshof'''<ref>{{Internetquelle |url=http://bistrosearch.eurac.edu/Trmdtlsaspx.aspx?value=55190&value1=Italian |titel=Corte Suprema di Cassazione |werk=BISTRO |hrsg=EURAC |abruf=2021-01-30}}</ref> ({{itS|'''Corte Suprema di Cassazione'''}}<ref>Im allgemeinen italienischen Sprachgebrauch wird das Gericht kurz als ''Corte di Cassazione'' bezeichnet. Diese Kurzbezeichnung ist auch auf dem Justizpalast in Rom zu sehen.</ref>) ist das höchste Gericht der [[Ordentliche Gerichtsbarkeit (Italien)|ordentlichen Gerichtsbarkeit]] [[Italien]]s.",
+      "plain": null
+    },
+    {
+      "id": "268512588-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "Es hat seinen Sitz im ''[[Palazzo di Giustizia (Rom)|Palazzo di Giustizia]]'' in [[Rom]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 268512588,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "268512588-0003",
+        "type": "infobox_row",
+        "section": "",
+        "context_ids": [
+          "268512588-0001",
+          "268512588-0002"
+        ],
+        "plain": "Infobox Behörde – Bestehen: seit 24. März 1923",
+        "context_plain": [
+          "Infobox Behörde – Stellung: höchstes Gericht der ordentlichen Gerichtsbarkeit Italiens",
+          "Infobox Behörde – Aufsichtsorgan(e): Oberster Rat für das Gerichtswesen"
+        ]
+      },
+      {
+        "segment_id": "268512588-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Der Kassationsgerichtshof (italienisch Corte Suprema di Cassazione) ist das höchste Gericht der ordentlichen Gerichtsbarkeit Italiens.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268512588-0008",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "268512588-0007"
+        ],
+        "plain": "Es hat seinen Sitz im Palazzo di Giustizia in Rom.",
+        "context_plain": [
+          "Der Kassationsgerichtshof (italienisch Corte Suprema di Cassazione) ist das höchste Gericht der ordentlichen Gerichtsbarkeit Italiens."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

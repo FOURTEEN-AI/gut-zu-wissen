@@ -1,0 +1,53 @@
+{
+  "title": "Tonne (Einheit)",
+  "revid": 272795007,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-05T23:18:28Z",
+  "fetched_at": "2026-12-19T09:14:19Z",
+  "categories": [
+    "Kategorie:Altes Maß oder Gewicht",
+    "Kategorie:Angloamerikanische Einheit",
+    "Kategorie:MTS-Einheit",
+    "Kategorie:Masseneinheit",
+    "Kategorie:Wikipedia:Seite mit ref-Parameter details"
+  ],
+  "intro_wikitext": "Mit '''Tonne''' werden unter anderem verschiedene [[Maßeinheit]]en bezeichnet, insbesondere für [[Masse (Physik)|Massen]]. Während im deutschsprachigen Bereich mit der Masseneinheit „Tonne“ stets die „metrische Tonne“, also 1000&nbsp;[[Kilogramm]], gemeint ist, ist in Ländern vor allem des [[Englische Sprache#Die englischsprachige Welt|englischen Sprachraums]] die Unterscheidung von ''metrischer Tonne'', ''Long ton'' und ''Short ton'' wichtig. Zum Volumenmaß siehe [[Registertonne]], zum nordeuropäischen Flächenmaß [[Tonne (Flächenmaß)]].",
+  "segments": [
+    {
+      "id": "272795007-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Mit '''Tonne''' werden unter anderem verschiedene [[Maßeinheit]]en bezeichnet, insbesondere für [[Masse (Physik)|Massen]].",
+      "plain": null
+    },
+    {
+      "id": "272795007-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Während im deutschsprachigen Bereich mit der Masseneinheit „Tonne“ stets die „metrische Tonne“, also 1000&nbsp;[[Kilogramm]], gemeint ist, ist in Ländern vor allem des [[Englische Sprache#Die englischsprachige Welt|englischen Sprachraums]] die Unterscheidung von ''metrischer Tonne'', ''Long ton'' und ''Short ton'' wichtig.",
+      "plain": null
+    },
+    {
+      "id": "272795007-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Zum Volumenmaß siehe [[Registertonne]], zum nordeuropäischen Flächenmaß [[Tonne (Flächenmaß)]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272795007,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272795007-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Während im deutschsprachigen Bereich mit der Masseneinheit „Tonne“ stets die „metrische Tonne“, also 1000 Kilogramm, gemeint ist, ist in Ländern vor allem des englischen Sprachraums die Unterscheidung von metrischer Tonne, Long ton und Short ton wichtig.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

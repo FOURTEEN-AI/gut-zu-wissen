@@ -1,0 +1,65 @@
+{
+  "title": "Seilbahnunfall von Cavalese (1998)",
+  "revid": 273066385,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-15T05:03:52Z",
+  "fetched_at": "2026-12-19T09:14:19Z",
+  "categories": [
+    "Kategorie:Beziehungen zwischen Italien und den Vereinigten Staaten",
+    "Kategorie:Cavalese",
+    "Kategorie:Flugunfall 1998",
+    "Kategorie:Flugunfall in Italien",
+    "Kategorie:Geschichte des Trentino",
+    "Kategorie:Grumman EA-6",
+    "Kategorie:Italienische Geschichte (20. Jahrhundert)",
+    "Kategorie:Seilbahnunfall",
+    "Kategorie:United States Air Force",
+    "Kategorie:Verkehr (Trentino)",
+    "Kategorie:Verkehrsunglück 1998",
+    "Kategorie:Verkehrsunglück in Italien"
+  ],
+  "intro_wikitext": "Beim '''Seilbahnunfall von Cavalese''' am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das [[Tragseil]] der von [[Cavalese]] auf die [[Alpe Cermis]] führenden [[Cermisbahn]]. 20 Menschen starben beim Absturz einer auf dieser [[Luftseilbahn]] verkehrenden [[Kabine]].",
+  "segments": [
+    {
+      "id": "273066385-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Beim '''Seilbahnunfall von Cavalese''' am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das [[Tragseil]] der von [[Cavalese]] auf die [[Alpe Cermis]] führenden [[Cermisbahn]].",
+      "plain": null
+    },
+    {
+      "id": "273066385-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "20 Menschen starben beim Absturz einer auf dieser [[Luftseilbahn]] verkehrenden [[Kabine]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 273066385,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "273066385-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Beim Seilbahnunfall von Cavalese am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "273066385-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "273066385-0000"
+        ],
+        "plain": "20 Menschen starben beim Absturz einer auf dieser Luftseilbahn verkehrenden Kabine.",
+        "context_plain": [
+          "Beim Seilbahnunfall von Cavalese am 3. Februar 1998 durchtrennte ein US-amerikanisches Militärflugzeug das Tragseil der von Cavalese auf die Alpe Cermis führenden Cermisbahn."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

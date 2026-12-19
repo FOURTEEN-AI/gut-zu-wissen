@@ -1,0 +1,47 @@
+{
+  "title": "Sicherheitsfaktor",
+  "revid": 270734564,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-09-23T10:19:30Z",
+  "fetched_at": "2026-12-19T09:14:19Z",
+  "categories": [
+    "Kategorie:Baustatik",
+    "Kategorie:Festigkeitslehre",
+    "Kategorie:Referenzgröße",
+    "Kategorie:Technische Sicherheit",
+    "Kategorie:Werkstoffprüfung",
+    "Kategorie:Wikipedia:Belege fehlen"
+  ],
+  "intro_wikitext": "{{Belege fehlen}}\n\n[[Datei:Sicherheit im E-Modul.png|mini|Veranschaulichung des Sicherheits&shy;faktors&nbsp;3 im [[Spannungs-Dehnungs-Diagramm]]]]\n\nDer '''Sicherheitsfaktor''' in der [[Technische Mechanik|technischen Mechanik]], auch '''Sicherheitszahl''' bzw. '''Sicherheitskoeffizient''' genannt, gibt an, um welchen [[Multiplikation|Faktor]] die [[Mechanisches Versagen|Versagens]]&shy;grenze eines [[Bauwerk]]s, [[Bauteil (Bauwesen)|Bauteils]] oder [[Werkstoff|Materials]] höher [[Auslegung (Technik)|ausgelegt]] wird, als sie aufgrund theoretischer Ermittlung, z.&nbsp;B. aufgrund einer [[Statische Berechnung|statischen Berechnung]], sein müsste.\n\nStatt von ''Sicherheitsfaktor x'' spricht man oft auch von der ''x'''-fachen Sicherheit'''''.",
+  "segments": [
+    {
+      "id": "270734564-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der '''Sicherheitsfaktor''' in der [[Technische Mechanik|technischen Mechanik]], auch '''Sicherheitszahl''' bzw. '''Sicherheitskoeffizient''' genannt, gibt an, um welchen [[Multiplikation|Faktor]] die [[Mechanisches Versagen|Versagens]]&shy;grenze eines [[Bauwerk]]s, [[Bauteil (Bauwesen)|Bauteils]] oder [[Werkstoff|Materials]] höher [[Auslegung (Technik)|ausgelegt]] wird, als sie aufgrund theoretischer Ermittlung, z.&nbsp;B. aufgrund einer [[Statische Berechnung|statischen Berechnung]], sein müsste.",
+      "plain": null
+    },
+    {
+      "id": "270734564-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Statt von ''Sicherheitsfaktor x'' spricht man oft auch von der ''x'''-fachen Sicherheit'''''.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 270734564,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "270734564-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Der Sicherheitsfaktor in der technischen Mechanik, auch Sicherheitszahl bzw. Sicherheitskoeffizient genannt, gibt an, um welchen Faktor die Versagensgrenze eines Bauwerks, Bauteils oder Materials höher ausgelegt wird, als sie aufgrund theoretischer Ermittlung, z. B. aufgrund einer statischen Berechnung, sein müsste.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}
