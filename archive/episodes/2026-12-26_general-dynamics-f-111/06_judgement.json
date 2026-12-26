@@ -1,0 +1,1922 @@
+{
+  "judgements": [
+    {
+      "turn_index": 0,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: zweistrahliges Kampfflugzeug, US-amerikanische Produktion und Zeit des Kalten Krieges stehen in 0007, das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln in 0008. „Sie“ bezieht sich eindeutig auf die F-111, das Thema des Artikels. Die Einleitung „Heute geht es um…“ ist eine Überleitung und belegfrei. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 1,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Felix' Beitrag besteht aus einer Überleitung und einer Nachfrage zur Bezeichnung F-111, die Lena bereits genannt hat. Er stellt keine Behauptung auf und nimmt in der Frage keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Er ist belegfrei und braucht keine Fakt-IDs."
+    },
+    {
+      "turn_index": 2,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz sagt, dass F für Fighter (Jagdflugzeug) steht und die F-111 trotz dieser Bezeichnung tatsächlich ein Bomber war. Beide Aussagen von Lena folgen daraus direkt. Der Gegenstand F-111 ist eindeutig, da Felix ihn nennt und er das Thema des Artikels ist. Es gibt keine zusätzlichen Behauptungen und keine Fragen mit Prämissen."
+    },
+    {
+      "turn_index": 3,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.43
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht nur aus einer Reaktion (Staunen: \"Das überrascht mich!\") und einer Nachfrage zur Herkunft des Zusatzes Aardvark. Die Frage nimmt keine bestimmte Einzelheit vorweg; dass die F-111 den Namen Aardvark trägt, folgt aus dem zitierten Fakt-Satz. Es gibt keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 4,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 5,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.42
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Reaktion („Wow.“) und einer Nachfrage, ob die F-111 weitere Spitznamen hatte. Das ist eine Überleitungsfrage, die voraussetzt, dass es dazu etwas zu erzählen gibt, aber keine bestimmte Einzelheit, Wertung oder Vermutung vorwegnimmt. Sie ist belegfrei, und der Redebeitrag enthält keine eigene Behauptung, die belegt werden müsste."
+    },
+    {
+      "turn_index": 6,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 7,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 8,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Bestellung durch die britische Regierung nach dem Abbruch des BAC TSR.2, 1967, 50 F-111K, Stornierung knapp ein Jahr später, Grund aus dem Ruder laufende Kosten. Der Einstieg \"hatte tatsächlich bestellt\" beantwortet Felix' Frage und passt zum Gegenstand (F-111 im Artikel). Keine zusätzlichen Angaben, keine Fragen mit Prämissen."
+    },
+    {
+      "turn_index": 9,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 10,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.98,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 11,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 12,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 13,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 14,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 15,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage („Und wer machte daraus ein Programm?“). Sie nennt keine bestimmte Einzelheit, Wertung oder Vermutung, die erst die Antwort liefern müsste. Die Voraussetzung, dass aus dem Bedarfspapier ein Programm wurde, ist bloß ein Weiterfragen und keine belegpflichtige Prämisse. Ohne Fakt-IDs enthält der Beitrag keine Behauptung, daher ist er belegfrei."
+    },
+    {
+      "turn_index": 16,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: McNamara als neuer Verteidigungsminister der Kennedy-Regierung, der Einspar-Gedanke durch ein gemeinsames Flugzeugmuster für Navy und Air Force (0019) sowie der Startschuss am 7. Juni 1961 trotz der Bemühungen von Air Force und Navy, ihn davon abzubringen (0023). Der Gegenstand TFX ist durch den Fakt selbst genannt. Der Redebeitrag enthält keine zusätzlichen Angaben und keine Fragen."
+    },
+    {
+      "turn_index": 17,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 18,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 19,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.95,
+        "vollstaendig": 0.85
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine Nachfrage zum eben Gesagten. Er fragt nach den Verhandlungen zwischen Air Force und Navy und nimmt dabei keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Dass es Verhandlungen gab, ist nur die übliche Voraussetzung einer Nachfrage. Air Force und Navy sind als Teilstreitkräfte aus dem Gespräch ableitbar. Der Redebeitrag ist belegfrei und enthält keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 20,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.35
+      },
+      "jev_error": null,
+      "reason": "Alle drei Aussagen folgen aus dem Fakt-Satz: keine Einigung auf passende Anforderungen, McNamara legte im September 1961 die Konstruktionsdaten fest und startete im Oktober 1961 die Entwurfsabfrage. „Sie“ wird zu „Air Force und Navy“ aufgelöst, was der Kontext und die Frage eindeutig stützen. Es gibt keine zusätzlichen Angaben und keine unbelegten Prämissen."
+    },
+    {
+      "turn_index": 21,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Der erste Satz greift das eben Gesagte wieder auf und ist durch den Fakt-Satz gedeckt (Air Force und Navy konnten sich nicht einigen; „Sie“ wird im Vorredebeitrag eindeutig aufgelöst). Die Frage „Wie sah die Lage bei der Navy aus?“ ist eine offene Nachfrage ohne vorweggenommene Einzelheit, Wertung oder Vermutung und daher belegfrei."
+    },
+    {
+      "turn_index": 22,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 23,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage („Und wie sah es dann mit der Navy-Variante selbst aus?“). Er enthält keine Behauptung und keine Prämisse, die erst die Antwort liefert; die Navy-Variante wurde im vorherigen Beitrag bereits thematisiert. Ohne Fakt-IDs ist das zulässig."
+    },
+    {
+      "turn_index": 24,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 25,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 26,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 1.0,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 27,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage zum eben genannten Abbruch des F-111B-Programms. Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Das Programm wurde im vorherigen Beitrag genannt, der Bezug ist also eindeutig. Der Beitrag ist belegfrei und enthält keine Behauptung."
+    },
+    {
+      "turn_index": 28,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 29,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.84
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage („Hat die F-14 einen eigenen Namen?“). Sie nimmt keine bestimmte Einzelheit oder Wertung vorweg, sondern fragt nach etwas Neuem, und die F-14 wurde im vorherigen Redebeitrag genannt. Sie ist daher belegfrei, und es werden keine Behauptungen aufgestellt."
+    },
+    {
+      "turn_index": 30,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.96,
+        "vollstaendig": 0.68
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag folgt dem Fakt-Satz: Die F-14 heißt Tomcat, und der Kommentar kostete ihn die Chance auf einen vierten Stern, machte ihn aber zum Namensgeber. Dass mit „ihn“ Thomas Connolly gemeint ist, bestimmt der Kontext; diesen Bezug aufzulösen ist erlaubt. Es gibt keine zusätzlichen Angaben und keine unbelegten Fragen."
+    },
+    {
+      "turn_index": 31,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 32,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.84
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt die Tradition der Navy, Grumman-Flugzeuge mit felinen Namen zu belegen, und dass der Spitzname dazu passte. Der Redebeitrag gibt das mit „katzenartig“ sinngemäß wieder. Das Bezugswort „dieser Spitzname“ löst er korrekt zu „Tomcat“ auf, so wie der Kontext es bestimmt (F-14, Tomcat). Zusätzliche Angaben gibt es nicht, und der Redebeitrag enthält keine Frage mit Prämisse. „Zudem“ im Fakt passt als Antwort auf die Frage nach einem weiteren Grund."
+    },
+    {
+      "turn_index": 33,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.79
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage ohne Fakt-IDs. „Fliegt die F-14 heute noch?“ nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Die F-14 ist im vorherigen Beitrag mit dem Spitzname Tomcat bereits Thema. Die Frage ist belegfrei und enthält keine Behauptung."
+    },
+    {
+      "turn_index": 34,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 35,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine Überleitung mit einer offenen Nachfrage zur Erprobung der F-111. Er enthält keine Behauptung und keine Prämisse, die erst die Antwort liefern würde. Dass es eine Erprobung gab, ist selbstverständlich und keine bestimmte Einzelheit. Ohne Fakt-IDs ist das zulässig."
+    },
+    {
+      "turn_index": 36,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.87
+      },
+      "jev_error": null,
+      "reason": "Beide Aussagen (nach kaum mehr als einem Monat drei Flugzeuge verloren, Tests gestoppt) stehen wörtlich im Fakt-Satz. Der Artikel handelt von der F-111, also ist der Gegenstand eindeutig und passt zur Frage nach der Erprobung. Der Redebeitrag enthält keine Zusatzangaben und keine Fragen mit Prämissen."
+    },
+    {
+      "turn_index": 37,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.87
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage („Was passierte nach diesem Stopp?“). Sie greift den vorherigen Redebeitrag auf, nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur den gesagten Teststopp voraus, der im Fakt-Satz belegt ist. Damit ist sie belegfrei und enthält keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 38,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 39,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage („Gab es auch Probleme bei der Herstellung?“). Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Tatsache vorweg. Damit ist sie belegfrei, und Fakt-IDs sind nicht nötig."
+    },
+    {
+      "turn_index": 40,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 41,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.81
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine kurze Nachfrage bzw. Überleitungsfrage ohne Tatsachenbehauptung. „Wie lief es später über Vietnam?“ nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es zu Vietnam etwas zu erzählen gibt. Das ist belegfrei und damit zulässig."
+    },
+    {
+      "turn_index": 42,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 43,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 44,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 45,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht aus einer Überleitung („Jetzt zur Technik.“) und einer Nachfrage nach einer Erklärung („Wie funktionierten die Schwenkflügel?“). Beides ist belegfrei. Die Frage setzt nur voraus, dass es Schwenkflügel gibt. Das folgt aus dem Fakt-Satz, nach dem die F-111 das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln war. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg."
+    },
+    {
+      "turn_index": 46,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.93
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen direkt aus dem Fakt-Satz: zwei große Drehlager, 16 Grad für maximalen Auftrieb und minimale Start- und Landegeschwindigkeiten, 35 Grad für hohe Unterschall-Marschgeschwindigkeit, 72,5 Grad für Mach 2,4. Der Gegenstand (Flugzeug, F-111) ist durch das Artikelthema und die Frage zu den Schwenkflügeln eindeutig. Der Redebeitrag enthält keine Frage und keine zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 47,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.9
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage nach Größe und Gewicht der Maschine. Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Es gibt keine Behauptung, daher sind keine Fakt-IDs nötig."
+    },
+    {
+      "turn_index": 48,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 49,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.79
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag besteht nur aus Nachfragen und einer Überleitung („Was kam danach?“, „Gab es nach der F-111 noch weitere Flugzeuge?“). Er enthält keine Behauptung und keine Prämisse, die erst die Antwort liefern würde. Dass es eine F-111 gibt, ergibt sich aus dem Gesprächskontext, und die Frage nach weiteren Flugzeugen setzt nur voraus, dass es etwas zu erzählen gibt. Fakt-IDs sind daher nicht nötig."
+    },
+    {
+      "turn_index": 50,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.95,
+        "aussage_2": 0.98,
+        "vollstaendig": 0.69
+      },
+      "jev_error": null,
+      "reason": "Alle Angaben stammen aus dem Fakt-Satz: Su-17 (1966), MiG-23 (1967), F-14 (1970), B-1 (1974), Tornado (1974) und Tu-160 (1981) mit den richtigen Herkunftsangaben. Der Redebeitrag enthält keine Frage und keine zusätzliche Behauptung. Der Bezug \"nach der F-111\" passt zum Artikelthema und zur vorherigen Frage."
+    },
+    {
+      "turn_index": 51,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage („Gab es noch weitere Besonderheiten an der F-111?“). Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Die F-111 wurde im vorherigen Redebeitrag genannt, der Gegenstand ist also eindeutig. Behauptungen enthält der Beitrag nicht, daher sind keine Fakten nötig."
+    },
+    {
+      "turn_index": 52,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.93,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der erste Satz (Auslass des Fuel-Dump-Systems zwischen den Triebwerken) folgt direkt aus [273338018-0039]. Der zweite Satz (über dieses System wurde Treibstoff abgelassen) folgt aus [273338018-0040] („Wurde hierüber Treibstoff abgelassen…“) und aus dem Namen des Systems; „hierüber“ bezieht sich eindeutig auf den Auslass des Fuel-Dump-Systems der F-111, das der Redebeitrag selbst nennt. Es kommen keine zusätzlichen Angaben hinzu, und der Redebeitrag enthält keine Fragen oder unbelegten Behauptungen."
+    },
+    {
+      "turn_index": 53,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.97
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 54,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Beide Sätze folgen aus dem Fakt-Satz: Treibstoff ablassen bei gleichzeitigem Nachbrenner, Entzünden des ausgetretenen Treibstoffs und eine mehrere Meter lange Flamme. Das Bezugswort „darüber“ meint das Fuel-Dump-System bzw. dessen Auslass aus dem Kontext; der Artikel zur F-111 und die Frage nach der Praxis lassen den Gegenstand eindeutig erscheinen. Es gibt keine zusätzlichen Angaben und keine Fragen oder Prämissen, die unbelegt wären."
+    },
+    {
+      "turn_index": 55,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 56,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 57,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.84
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist nur eine Nachfrage („Wie war die F-111 bewaffnet?“) und enthält keine Behauptung. Die Frage setzt keine bestimmte Einzelheit, Wertung oder Vermutung voraus, die erst die Antwort liefern würde, und sie gilt daher als belegfrei. Dass die F-111 bewaffnet war, ist selbstverständlich und keine Prämisse im Sinne der Rubrik. Fakt-IDs sind nicht nötig."
+    },
+    {
+      "turn_index": 58,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 59,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage („Gab es beim Mitführen dieser Raketen etwas Besonderes?“). Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. „Diese Raketen“ bezieht sich eindeutig auf die AIM-9 Sidewinder aus dem vorherigen Redebeitrag. Der Redebeitrag enthält keine Behauptung, die belegt werden müsste, und gilt daher als belegfrei."
+    },
+    {
+      "turn_index": 60,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 61,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.9
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine Nachfrage nach dem Zweck des Waffenschachts. Der vorherige Beitrag nennt den internen Waffenschacht bereits, die Frage setzt also nichts Neues als Tatsache voraus und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Dass es eine Nutzung gibt, ist bloß die übliche Voraussetzung einer Nachfrage. Der Redebeitrag enthält keine eigene Behauptung und ist damit belegfrei."
+    },
+    {
+      "turn_index": 62,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.94,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": "Beide Aussagen stehen im Fakt-Satz: Die Phoenix kam auf der F-111 nie zum Einsatz, und der Waffenschacht wurde stattdessen primär für Zusatzbehälter und Treibstofftanks verwendet. Der Gegenstand (Waffenschacht der F-111) ist eindeutig, und die Antwort passt zur Frage. Es kommt nichts hinzu."
+    },
+    {
+      "turn_index": 63,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.8
+      },
+      "jev_error": null,
+      "reason": "Felix stellt nur eine Nachfrage, ob die F-111 eine Bordkanone hatte. Das ist eine Überleitungsfrage zum Thema des vorherigen Beitrags (Bewaffnung der F-111). Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nichts als Tatsache voraus, das nicht gesagt wurde. Der Beitrag enthält keine Behauptung und braucht daher keine Fakt-IDs."
+    },
+    {
+      "turn_index": 64,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.87,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt \"Dieses\" nur als Bezugswort; laut Kontext ist das das M61-Vulcan-Geschütz, und der Redebeitrag löst den Bezug korrekt auf. Das Geschütz ist zudem die Bordkanone, nach der Felix fragt, und der Artikel handelt von der F-111. Beide Aussagen (nicht fest installiert wie bei vielen anderen Modellen, optional im Waffenschacht mitgeführt) folgen direkt aus dem Fakt-Satz. Zusätzliche Behauptungen oder Fragen enthält der Beitrag nicht."
+    },
+    {
+      "turn_index": 65,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Behauptung. „Spannend.“ ist eine Reaktion, „Kommen wir zur Elektronik.“ eine Überleitung. „Welche Radargeräte gab es an Bord?“ ist eine Überleitungsfrage, die nur voraussetzt, dass es dazu etwas zu erzählen gibt, und keine Einzelheit, Wertung oder Vermutung vorwegnimmt. Fakt-IDs sind deshalb nicht nötig."
+    },
+    {
+      "turn_index": 66,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 67,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage nach einer Erklärung zum AN/APQ-113, das im vorherigen Redebeitrag genannt wurde. Er enthält keine Behauptung und keine Prämisse, die über das Gesagte hinausgeht, und ist daher belegfrei."
+    },
+    {
+      "turn_index": 68,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.95,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 69,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion („Spannend!“) und eine allgemeine Überleitungsfrage nach weiteren Besonderheiten der F-111. Diese Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern setzt nur voraus, dass es etwas zu erzählen gibt. Behauptungen oder Prämissen, die Belege bräuchten, kommen nicht vor."
+    },
+    {
+      "turn_index": 70,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 71,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 72,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.62,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag gibt den Fakt-Satz inhaltlich getreu wieder (Avionik-Probleme nie ganz behoben, deshalb geringste Einsatzbereitschaft der D-Variante). „Das D-Modell“ in der Frage und „die D-Variante“ meinen denselben Gegenstand (F-111D), das Thema des Artikels. Es kommt keine zusätzliche Angabe hinzu."
+    },
+    {
+      "turn_index": 73,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.82
+      },
+      "jev_error": null,
+      "reason": "Felix' Beitrag ist eine reine Nachfrage zur Radaranlage der D-Version. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern setzt nur voraus, dass es dazu etwas zu erzählen gibt. Die Frage ist daher belegfrei und enthält keine Behauptung, die aus den Fakt-Sätzen folgen müsste."
+    },
+    {
+      "turn_index": 74,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 75,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 76,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.97,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 77,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.9,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "„Das ist wirklich paradox.“ greift nur das eben von Lena Gesagte als Reaktion auf, ohne neue Information, und ist belegfrei (zudem deckt der Fakt das Paradoxe ab). „Wo kam die F-111F zum Einsatz?“ ist eine offene Nachfrage ohne vorweggenommene Einzelheit, Wertung oder Vermutung und damit belegfrei. Der Redebeitrag enthält keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 78,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 79,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage nach dem Ergebnis des zuvor genannten Einsatzes. Er nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und setzt nur voraus, dass es etwas zu erzählen gibt. Das ist belegfrei. Der Bezug „diesem Einsatz“ meint eindeutig den Einsatz aus Lenas vorherigem Beitrag, der durch den zitierten Fakt gedeckt ist."
+    },
+    {
+      "turn_index": 80,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.97,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 81,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.88
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage („Wurden noch andere Flugzeuge getroffen?“). Sie setzt nur voraus, dass es dazu mehr zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Damit ist sie belegfrei und enthält keine unbelegte Behauptung."
+    },
+    {
+      "turn_index": 82,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 83,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine offene Nachfrage ohne Fakt-IDs. Sie fragt nur nach weiteren Ereignissen beim Angriff und setzt dabei lediglich voraus, dass es dazu etwas zu erzählen gibt. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und enthält keine Behauptung. Damit ist sie belegfrei."
+    },
+    {
+      "turn_index": 84,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 0.99,
+        "aussage_2": 0.98,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 85,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.87
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage („Gab es weitere Einschläge?“). Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Er enthält keine Behauptung und ist daher belegfrei."
+    },
+    {
+      "turn_index": 86,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 87,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.95,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage („Gab es dabei noch weitere Opfer?“). Sie greift das von Lena Gesagte auf und fragt nach weiteren Informationen. Sie enthält keine bestimmte Einzelheit, Wertung oder Vermutung, die erst die Antwort liefern würde, und ist damit belegfrei. Die Voraussetzung, dass es Opfer gab, ergibt sich aus dem vorherigen Beitrag und dem Fakt-Satz (Verletzte)."
+    },
+    {
+      "turn_index": 88,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.84,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag gibt den Fakt-Satz inhaltlich unverändert wieder: angeblich getötete, 15 Monate alte Adoptiv-Tochter Gaddafis namens Hanna. Gaddafi wird namentlich genannt. Der Angriff ist der, auf den sich Felix' Nachfrage „dabei“ bezieht und den der Artikel behandelt. Es kommt keine zusätzliche Angabe hinzu, und die Einschränkung „angeblich“ bleibt erhalten."
+    },
+    {
+      "turn_index": 89,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.7
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion („Das ist erschütternd.“ als Gefühl im Moment) und eine offene Nachfrage („Was ist bei diesem Einsatz noch passiert?“), die lediglich voraussetzt, dass es mehr zu erzählen gibt. Es werden keine Tatsachenbehauptungen und keine konkreten Prämissen aufgestellt; der Bezug auf „diesen Einsatz“ greift den vorherigen Redebeitrag auf. Fakt-Sätze sind daher nicht nötig."
+    },
+    {
+      "turn_index": 90,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.94,
+        "vollstaendig": 0.98
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag gibt den Fakt-Satz wörtlich wieder. Der Gegenstand ist eindeutig, denn der Pilot Ribas-Dominicci ist namentlich genannt, und es gibt keine Bezugswörter. Die Aussage antwortet passend auf die Nachfrage, was bei dem Einsatz noch passiert ist, und fügt nichts hinzu."
+    },
+    {
+      "turn_index": 91,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.95,
+        "vollstaendig": 0.89
+      },
+      "jev_error": null,
+      "reason": "Felix' Beitrag ist eine Nachfrage zum eben Gesagten („Was geschah danach mit seinen sterblichen Überresten?“). Sie setzt nur voraus, dass es zu den Überresten etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. „Seinen“ bezieht sich eindeutig auf den Piloten Ribas-Dominicci aus Lenas vorherigem Beitrag. Der Beitrag enthält also keine Behauptung, die belegt werden müsste, und ist belegfrei."
+    },
+    {
+      "turn_index": 92,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.94,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": "Der Fakt-Satz nennt nur „Die sterblichen Überreste“, doch der Kontext bestimmt sie als die des Piloten Ribas-Dominicci. Der Redebeitrag löst diesen Bezug mit Namen auf, was erlaubt ist. Die Aussage zu Vatikan, 1989 und USA stimmt mit dem Fakt überein. Auch der vorherige Beitrag („seinen sterblichen Überresten“) meint denselben Piloten, daher passt die Antwort zur Frage. Es kommen keine zusätzlichen Angaben hinzu."
+    },
+    {
+      "turn_index": 93,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.62
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält keine Fakt-IDs und auch keine Tatsachenbehauptung. „Das ist ein ernstes Thema“ ist eine Reaktion auf den vorherigen Beitrag. „Gab es an der F-111 noch etwas Ungewöhnliches?“ ist eine Nachfrage, die nur voraussetzt, dass es etwas zu erzählen gibt, und keine bestimmte Einzelheit vorwegnimmt. Beide Teile sind belegfrei."
+    },
+    {
+      "turn_index": 94,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Beide Aussagen (Cockpitsektion als Druckkammer konzipiert; Besatzung hätte ohne Druckanzüge oder Sauerstoffmasken überleben können) folgen direkt aus dem Fakt-Satz. Der Gegenstand ist eindeutig, da der Artikel die F-111 behandelt. Das einleitende „Ja“ ist eine Reaktion auf die Nachfrage und enthält keine zusätzliche Behauptung."
+    },
+    {
+      "turn_index": 95,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage („Welchen Vorteil hatte das?“) und bittet um Erklärung des eben Gesagten. Er enthält keine neue Behauptung und keine Prämisse, die eine Einzelheit, Wertung oder Vermutung vorwegnimmt. Dass es einen Vorteil gab, ist eine allgemeine Voraussetzung einer Nachfrage und damit belegfrei."
+    },
+    {
+      "turn_index": 96,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Beide Aussagen folgen direkt aus dem Fakt-Satz: Der Vorteil war der bessere Komfort für die Besatzung im Flug, und das Cockpit war geräumig mit bequemeren Sitzen als normale Schleudersitze. \"Dieser Lösung\" stammt aus dem Fakt selbst und passt zum Artikelthema (F-111, Cockpitsektion als Druckkammer); Felix' Frage \"Welchen Vorteil hatte das?\" bezieht sich darauf. Der Redebeitrag enthält keine zusätzlichen Angaben und keine unbelegten Prämissen."
+    },
+    {
+      "turn_index": 97,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage zum eben Gesagten (Cockpit, Sitze) und enthält keine Behauptung oder Prämisse. Dass es eine Antwort gibt, setzt er nur als Gesprächsfortführung voraus, ohne eine bestimmte Einzelheit vorwegzunehmen. Daher ist er belegfrei zulässig."
+    },
+    {
+      "turn_index": 98,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Beide Aussagen (Auslösung bei 0 m Höhe und 0 Knoten, Fallschirm mit 21 m Durchmesser) folgen direkt aus dem Fakt-Satz. Das Bezugswort „Diese Rettungskapsel“ wird im Redebeitrag mit „der F-111“ aufgelöst, was dem Artikelthema entspricht und zur vorherigen Frage nach dem Verlassen des Flugzeugs passt. Es gibt keine zusätzlichen Angaben und keine Fragen mit Prämissen."
+    },
+    {
+      "turn_index": 99,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.91
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage zum eben Gesagten (Landung der Kapsel). Sie setzt nur voraus, dass es zur Landung etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Die Frage ist daher belegfrei und enthält keine Behauptung."
+    },
+    {
+      "turn_index": 100,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.91,
+        "vollstaendig": 0.96
+      },
+      "jev_error": null,
+      "reason": "Die Aussage entspricht dem Fakt-Satz: sechs Luftkissen unter und zwei über der Kanzel dämpften den Aufprall. \"Rettungskapsel\" löst den Bezug auf die Kapsel aus dem Kontext und der vorherigen Frage korrekt auf, und das Thema des Artikels (F-111) ist eindeutig. Es kommt keine zusätzliche Angabe hinzu."
+    },
+    {
+      "turn_index": 101,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage („Gab es noch weitere Vorrichtungen?“). Sie ist belegfrei, weil sie nur nach weiteren Informationen fragt und keine bestimmte Einzelheit, Wertung oder Vermutung vorwegnimmt. Die Voraussetzung, dass es weitere Vorrichtungen gibt, ist eine bloße Erzählerwartung und keine Prämisse. Es gibt keine Behauptung, die belegt werden müsste."
+    },
+    {
+      "turn_index": 102,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.9,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag gibt den Fakt-Satz fast wörtlich wieder: Bei einer Wasserlandung konnten weitere Luftkissen aktiviert werden, wodurch aus der Cockpitsektion ein Rettungsboot wurde. Der Gegenstand ist eindeutig, denn der Artikel behandelt die F-111 und die vorherige Frage nach weiteren Vorrichtungen passt dazu. Es kommt keine zusätzliche Angabe hinzu."
+    },
+    {
+      "turn_index": 103,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion („Das ist beeindruckend“), eine Überleitung und eine Nachfrage, ob die F-111 auch in der Kultur auftaucht. Die Frage nimmt keine bestimmte Einzelheit vorweg, sondern setzt nur voraus, dass es dazu etwas zu erzählen gibt. Behauptungen ohne Beleg gibt es nicht."
+    },
+    {
+      "turn_index": 104,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 105,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.92
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine reine Nachfrage ohne Fakt-IDs. \"Taucht sie noch an anderer Stelle auf?\" fragt offen nach weiteren Informationen und setzt nur voraus, dass es dazu etwas zu erzählen geben könnte. Er nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg und enthält keine Behauptung, daher ist keine Belegpflicht verletzt."
+    },
+    {
+      "turn_index": 106,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 107,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.87
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag enthält nur eine Reaktion (\"Das ist verblüffend!\", Staunen) und eine Nachfrage/Überleitungsfrage nach weiteren Flugzeugentwürfen für die Navy. Die Frage nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern fragt offen nach Neuem. Behauptungen ohne Beleg gibt es nicht, daher sind keine Fakt-IDs nötig."
+    },
+    {
+      "turn_index": 108,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "aussage_1": 0.99,
+        "aussage_2": 0.99,
+        "vollstaendig": 0.86
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Entwurf aufgrund der Ausschreibung der US Navy von 1959 und nie gebaut (Fakt 1, Gegenstand ist der Artikel „Douglas F6D“, also eindeutig die F6D Missileer); Entwicklung durch Douglas für die US Navy als Luftverteidigungsjäger und Aufgabe mit dem Ende der Eisenhower-Regierung im Dezember 1960 (Fakt 2). Das einleitende „Ja“ beantwortet Felix' Nachfrage, die Zeitangaben stimmen, und es gibt keine zusätzlichen Angaben oder neu verknüpften Beziehungen."
+    },
+    {
+      "turn_index": 109,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.87
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag „Wie wurde die F6D gesehen?“ ist eine offene Nachfrage ohne Behauptung. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern bittet nur um weitere Erklärung. Damit ist sie belegfrei und die Rubrik ist erfüllt."
+    },
+    {
+      "turn_index": 110,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.98,
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Beide Aussagen stehen im Fakt-Satz: Die F6D wurde eher als Schritt rückwärts gegenüber der F-4 gesehen, und sie sollte die F-4 eigentlich ersetzen. Der Gegenstand F6D wird im Redebeitrag und im vorherigen Redebeitrag genannt, es gibt keine Bezugsprobleme. Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben."
+    },
+    {
+      "turn_index": 111,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Der Redebeitrag ist eine offene Nachfrage bzw. Überleitungsfrage („Und wie ging es bei der Navy danach weiter?“). Sie enthält keine Behauptung und keine konkrete Prämisse, die erst die Antwort liefern würde; dass es bei der Navy weiterging, ergibt sich aus dem vorherigen Beitrag. Sie ist daher belegfrei und braucht keine Fakt-IDs."
+    },
+    {
+      "turn_index": 112,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.95
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 113,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.9
+      },
+      "jev_error": null,
+      "reason": "Die Aussage, die F-111 sei ein Kampfflugzeug aus dem Kalten Krieg, folgt aus dem Fakt-Satz (zweistrahliges Kampfflugzeug in der Zeit des Kalten Krieges). Der Gegenstand ist eindeutig, da der Redebeitrag \"F-111\" nennt und der Artikel von ihr handelt. Die Frage nach der Einsatzdauer ist eine Nachfrage ohne vorweggenommene Einzelheit und daher belegfrei."
+    },
+    {
+      "turn_index": 114,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 115,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.82
+      },
+      "jev_error": null,
+      "reason": "Felix' Redebeitrag ist eine reine Nachfrage nach neuen Informationen (Gesamtzahl der gebauten Maschinen). Sie enthält keine Behauptung und keine Prämisse, die erst die Antwort liefern würde; dass Maschinen gebaut wurden, ergibt sich aus dem Gesprächsthema. Damit ist sie belegfrei und braucht keine Fakt-IDs."
+    },
+    {
+      "turn_index": 116,
+      "accepted": true,
+      "decided_by": "jev",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "vollstaendig": 0.99
+      },
+      "jev_error": null,
+      "reason": null
+    },
+    {
+      "turn_index": 117,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "vollstaendig": 0.94
+      },
+      "jev_error": null,
+      "reason": "Felix bittet nur um eine Zusammenfassung. Das ist eine Nachfrage bzw. Überleitung ohne eigene Behauptung und ohne Prämisse, die eine bestimmte Einzelheit, Wertung oder Vermutung vorwegnimmt. Ohne Fakt-IDs ist das zulässig."
+    },
+    {
+      "turn_index": 118,
+      "accepted": true,
+      "decided_by": "llm_judge",
+      "jev_p": {
+        "aussage_0": 0.99,
+        "aussage_1": 1.0,
+        "aussage_2": 0.99,
+        "aussage_3": 0.99,
+        "aussage_4": 1.0,
+        "aussage_5": 0.99,
+        "aussage_6": 0.99,
+        "aussage_7": 0.99,
+        "vollstaendig": 0.82
+      },
+      "jev_error": null,
+      "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: F/Bomber (0035), erstes in Serie produziertes Kampfflugzeug mit Schwenkflügeln (0008), Druckkammer (0062), Fallschirm mit 21 m Durchmesser (0058), Rosenquist-Gemälde (0235), Voyager Golden Record (0236), 263 geplant und 76 gebaut (0118), Dienstzeit 1967 bis 1998 (0042). Die Einleitung „Gern.\" ist eine belegfreie Reaktion. Bezüge sind eindeutig, da der Artikel die F-111 behandelt, und es werden keine Fakten in neuer Weise verknüpft."
+    }
+  ],
+  "used_fact_ids": [
+    "273338018-0007",
+    "273338018-0008",
+    "273338018-0035",
+    "273338018-0009",
+    "273338018-0010",
+    "273338018-0161",
+    "273338018-0162",
+    "273338018-0150",
+    "273338018-0013",
+    "273338018-0160",
+    "273338018-0014",
+    "273338018-0015",
+    "273338018-0019",
+    "273338018-0023",
+    "273338018-0022",
+    "273338018-0024",
+    "273338018-0030",
+    "273338018-0086",
+    "273338018-0087",
+    "273338018-0091",
+    "273338018-0089",
+    "273338018-0090",
+    "271134732-0012",
+    "273338018-0068",
+    "273338018-0070",
+    "268241991-0003",
+    "273338018-0073",
+    "273338018-0078",
+    "273338018-0077",
+    "273338018-0034",
+    "273338018-0033",
+    "273338018-0038",
+    "273338018-0039",
+    "273338018-0040",
+    "268243697-0008",
+    "268243697-0005",
+    "273338018-0172",
+    "273338018-0173",
+    "273338018-0170",
+    "273338018-0175",
+    "273338018-0043",
+    "273338018-0044",
+    "273338018-0102",
+    "273338018-0098",
+    "273338018-0171",
+    "273338018-0107",
+    "273338018-0142",
+    "273338018-0148",
+    "273338018-0149",
+    "273338018-0147",
+    "273338018-0145",
+    "273338018-0146",
+    "273338018-0138",
+    "273338018-0139",
+    "273338018-0062",
+    "273338018-0063",
+    "273338018-0058",
+    "273338018-0059",
+    "273338018-0061",
+    "273338018-0235",
+    "273338018-0236",
+    "245440872-0008",
+    "273338018-0017",
+    "273338018-0018",
+    "271134732-0008",
+    "273338018-0042",
+    "273338018-0118"
+  ],
+  "cascade_checks": [
+    {
+      "conversation": 1,
+      "turn_index": 10,
+      "p": 0.9,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung enthält beide Aussagen mit denselben Angaben: Bestellung von 24 F-111 im Jahr 1963 zum Ersatz der vorhandenen taktischen Bomber sowie Nutzung durch die RAAF von 1973 bis 2010. Es gibt nur Umformulierungen (\"Damit wollte sie ... ersetzen\", \"die F-111\" statt \"das Muster\")."
+    },
+    {
+      "conversation": 1,
+      "turn_index": 22,
+      "p": 0.92,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung enthält alle Elemente der Aussage: Die Tendenz zu größeren, stärkeren Jägern war für die US Navy ein Problem, die damalige Generation ließ sich schon nur noch schwer auf einem Flugzeugträgerdeck landen, und ein noch größeres, schnelleres Flugzeug wäre noch schwieriger. Es gibt nur sprachliche Umformulierungen, keine inhaltlichen Änderungen."
+    },
+    {
+      "conversation": 1,
+      "turn_index": 24,
+      "p": 0.9,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung enthält alle drei Aussagen der vorherigen: Die F-111B war für den Trägereinsatz stark übergewichtig, untermotorisiert und hatte zu wenig Reichweite. Es wurde nur der Satzbau geändert, der Inhalt blieb gleich."
+    },
+    {
+      "conversation": 1,
+      "turn_index": 50,
+      "p": 0.57,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ist wortgleich zur vorherigen. Alle Typen und Jahreszahlen sind enthalten: Su-17 (1966), MiG-23 (1967), F-14 (1970), B-1 (1974), Tornado (1974) und Tu-160 (1981)."
+    },
+    {
+      "conversation": 1,
+      "turn_index": 60,
+      "p": 0.94,
+      "confirmed": false,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die ursprüngliche Aussage (Phoenix nie auf der F-111 eingesetzt, Waffenschacht stattdessen primär für Zusatzbehälter und Treibstofftanks) steht zwar auch in der neuen Fassung. Diese fügt aber neue Aussagen hinzu: die AIM-7 Sparrow, die Radaranlage der D-Version, die für diese Lenkwaffe ausgelegt war, und dass die Sparrow nie in eine F-111 eingebaut wurde. Damit vermittelt die neue Fassung nicht nur dieselben Aussagen."
+    },
+    {
+      "conversation": 2,
+      "turn_index": 70,
+      "p": 0.99,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "jev",
+      "reason": null
+    },
+    {
+      "conversation": 2,
+      "turn_index": 76,
+      "p": 0.99,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "jev",
+      "reason": null
+    },
+    {
+      "conversation": 2,
+      "turn_index": 84,
+      "p": 0.85,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ist wortgleich mit der vorherigen. Alle Aussagen stehen unverändert darin: 36 weitere libysche Opfer nach libyschen Angaben, Sachschäden an den Botschaften von Österreich, der Schweiz, Finnland, Frankreich und des Iran, der Flughafen von Tripolis als weiteres Ziel der F-111 sowie der Einsatz von BSU-49-Bomben und CBU Rockeye Mk 20."
+    },
+    {
+      "conversation": 2,
+      "turn_index": 90,
+      "p": 0.99,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "jev",
+      "reason": null
+    },
+    {
+      "conversation": 3,
+      "turn_index": 108,
+      "p": 0.84,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung enthält alle Aussagen der vorherigen Fassung: Entwurf der F6D Missileer auf Grund einer Ausschreibung der US Navy von 1959, nie gebaut, von Douglas für die Navy als Luftverteidigungsjäger entwickelt und mit dem Ende der Eisenhower-Regierung im Dezember 1960 aufgegeben. Die Jahreszahlen sind gleich, nur ausgeschrieben. Der Einstieg „Ja, die Douglas F6D Missileer“ fügt keine inhaltliche Aussage hinzu."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 112,
+      "p": 0.56,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ist wortgleich mit der vorherigen Fassung und enthält die Aussage vollständig: Die primären Aufgaben der F-14 bei der US Navy waren Luftüberlegenheitsjäger, Aufklärer und Flottenverteidigung."
+    },
+    {
+      "conversation": 3,
+      "turn_index": 114,
+      "p": 0.79,
+      "confirmed": true,
+      "error": null,
+      "decided_by": "llm_judge",
+      "reason": "Die neue Fassung ist wortgleich mit der vorherigen und enthält die Aussage vollständig: Die F-111 diente von 1967 bis 1998 in der US Air Force. Die Jahreszahlen sind identisch, nur ausgeschrieben."
+    }
+  ],
+  "conversation": 3,
+  "superseded_judgements": [
+    {
+      "conversation": 1,
+      "turn_index": 9,
+      "version": 0,
+      "replaced_by": 0,
+      "judgement": {
+        "turn_index": 9,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0010 wurde schon in Redebeitrag 6 und 7 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 10,
+      "version": 0,
+      "replaced_by": 1,
+      "judgement": {
+        "turn_index": 10,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 21,
+      "version": 0,
+      "replaced_by": 2,
+      "judgement": {
+        "turn_index": 21,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0022 wurde schon in Redebeitrag 18 und 19 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 22,
+      "version": 0,
+      "replaced_by": 3,
+      "judgement": {
+        "turn_index": 22,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 23,
+      "version": 0,
+      "replaced_by": 4,
+      "judgement": {
+        "turn_index": 23,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0022 wurde schon in Redebeitrag 18, 19 und 21 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 24,
+      "version": 0,
+      "replaced_by": 5,
+      "judgement": {
+        "turn_index": 24,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 49,
+      "version": 0,
+      "replaced_by": 6,
+      "judgement": {
+        "turn_index": 49,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0008 wurde schon in Redebeitrag 0 und 45 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 50,
+      "version": 0,
+      "replaced_by": 7,
+      "judgement": {
+        "turn_index": 50,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.92,
+          "vollstaendig": 0.36
+        },
+        "jev_error": null,
+        "reason": "Alle Angaben stammen aus dem Fakt-Satz: Su-17 (1966), MiG-23 (1967), F-14 (1970), B-1 (1974), Tornado (1974) und Tu-160 (1981). Auch die Herkunftsangaben (sowjetisch, amerikanisch, europäisch) und die Typenbezeichnungen stimmen. „Nach der F-111 folgten“ entspricht „Es folgten“ im Artikel über die F-111, der Gegenstand ist also eindeutig. Der Redebeitrag beantwortet Felix' Frage nach späteren Schwenkflügel-Flugzeugen passend, es kommt nichts Zusätzliches hinzu und er enthält keine Fragen."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 59,
+      "version": 0,
+      "replaced_by": 8,
+      "judgement": {
+        "turn_index": 59,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0091 wurde schon in Redebeitrag 28 und 29 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 60,
+      "version": 0,
+      "replaced_by": 9,
+      "judgement": {
+        "turn_index": 60,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.97,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 1,
+      "turn_index": 61,
+      "version": 0,
+      "replaced_by": 10,
+      "judgement": {
+        "turn_index": 61,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0023 wurde schon in Redebeitrag 16 und 17 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 69,
+      "version": 0,
+      "replaced_by": 11,
+      "judgement": {
+        "turn_index": 69,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0043 wurde schon in Redebeitrag 66 und 67 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 69,
+      "version": 1,
+      "replaced_by": 12,
+      "judgement": {
+        "turn_index": 69,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0043 wurde schon in Redebeitrag 66 und 67 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 70,
+      "version": 0,
+      "replaced_by": 13,
+      "judgement": {
+        "turn_index": 70,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 75,
+      "version": 0,
+      "replaced_by": 14,
+      "judgement": {
+        "turn_index": 75,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0102 wurde schon in Redebeitrag 70 und 71 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 76,
+      "version": 0,
+      "replaced_by": 15,
+      "judgement": {
+        "turn_index": 76,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.97,
+          "vollstaendig": 0.98
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 83,
+      "version": 0,
+      "replaced_by": 16,
+      "judgement": {
+        "turn_index": 83,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0142 wurde schon in Redebeitrag 78 und 79 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 84,
+      "version": 0,
+      "replaced_by": 17,
+      "judgement": {
+        "turn_index": 84,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.96
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 89,
+      "version": 0,
+      "replaced_by": 18,
+      "judgement": {
+        "turn_index": 89,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0142 wurde schon in Redebeitrag 78, 79 und 83 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 90,
+      "version": 0,
+      "replaced_by": 19,
+      "judgement": {
+        "turn_index": 90,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.94,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag gibt den Fakt-Satz wörtlich wieder. Der Gegenstand ist eindeutig: Ribas-Dominicci ist namentlich genannt, und der Artikel behandelt die F-111. Das passt zur Frage nach dem Schicksal der Besatzungen, und es wird keine zusätzliche Beziehung hergestellt."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 93,
+      "version": 0,
+      "replaced_by": 20,
+      "judgement": {
+        "turn_index": 93,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "vollstaendig": 0.67
+        },
+        "jev_error": null,
+        "reason": "Die Frage „Wie konnte sich eine Besatzung in einer Notlage retten?“ setzt als Tatsache voraus, dass eine Besatzung in einer Notlage war und sich retten konnte. Das wurde im vorherigen Redebeitrag nicht gesagt, der nur die Überführung der sterblichen Überreste erwähnt. Ohne Fakt-IDs ist diese Prämisse nicht belegt. „Ein ernstes Thema“ ist dagegen eine reine Reaktion."
+      }
+    },
+    {
+      "conversation": 2,
+      "turn_index": 94,
+      "version": 0,
+      "replaced_by": 21,
+      "judgement": {
+        "turn_index": 94,
+        "accepted": false,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.97,
+          "vollstaendig": 0.86
+        },
+        "jev_error": null,
+        "reason": "Die erste Aussage (Cockpitsektion als Rettungskapsel herausschießbar) folgt aus dem Fakt-Satz. In der zweiten Aussage sagt Lena aber „Crew Module Escape and Survival System“ im Singular, der Fakt nennt „Crew Module Escape and Survival Systems“ im Plural. Das ist ein Namensunterschied und kein bloßer Formulierungsunterschied. Außerdem sagt der Redebeitrag „Sie hieß …“, was die Namensbezeichnung als historische Tatsache behauptet. Der Fakt gibt den Namen nur in Klammern an. Der Redebeitrag enthält keine Fragen, die Vorprüfungsunsicherheit ist also unbegründet. Wegen der abweichenden Namensangabe ist der Beitrag nicht vollständig belegt."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 107,
+      "version": 0,
+      "replaced_by": 22,
+      "judgement": {
+        "turn_index": 107,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0091 wurde schon in Redebeitrag 28 und 29 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 108,
+      "version": 0,
+      "replaced_by": 23,
+      "judgement": {
+        "turn_index": 108,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.98,
+          "aussage_1": 0.99,
+          "vollstaendig": 0.88
+        },
+        "jev_error": null,
+        "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Entwurf aufgrund einer Ausschreibung der US Navy von 1959 und „nie gebaut“ (Fakt 0008, Thema des Artikels Douglas F6D, also eindeutig die Missileer), Entwicklung durch Douglas für die Navy als Luftverteidigungsjäger sowie Aufgabe mit dem Ende der Eisenhower-Regierung im Dezember 1960 (Fakt 0017). Der Redebeitrag enthält keine Fragen und keine zusätzlichen Angaben; der Gegenstand ist durch die vorherige Frage eindeutig."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 111,
+      "version": 0,
+      "replaced_by": 24,
+      "judgement": {
+        "turn_index": 111,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0091 wurde schon in Redebeitrag 28, 29 und 107 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 112,
+      "version": 0,
+      "replaced_by": 25,
+      "judgement": {
+        "turn_index": 112,
+        "accepted": true,
+        "decided_by": "llm_judge",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.9
+        },
+        "jev_error": null,
+        "reason": "Der Redebeitrag gibt den Fakt-Satz inhaltlich korrekt wieder: Luftüberlegenheitsjäger, Aufklärer und Flottenverteidigung als primäre Aufgaben der F-14 bei der US Navy. Gegenstand ist eindeutig (Artikel Grumman F-14, von Felix genannt), keine zusätzlichen Angaben, keine Fragen oder unbelegten Prämissen."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 113,
+      "version": 0,
+      "replaced_by": 26,
+      "judgement": {
+        "turn_index": 113,
+        "accepted": false,
+        "decided_by": "gate",
+        "jev_p": {},
+        "jev_error": null,
+        "reason": "Der Fakt 273338018-0009 wurde schon in Redebeitrag 4 und 5 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+      }
+    },
+    {
+      "conversation": 3,
+      "turn_index": 114,
+      "version": 0,
+      "replaced_by": 27,
+      "judgement": {
+        "turn_index": 114,
+        "accepted": true,
+        "decided_by": "jev",
+        "jev_p": {
+          "aussage_0": 0.99,
+          "vollstaendig": 0.99
+        },
+        "jev_error": null,
+        "reason": null
+      }
+    }
+  ]
+}

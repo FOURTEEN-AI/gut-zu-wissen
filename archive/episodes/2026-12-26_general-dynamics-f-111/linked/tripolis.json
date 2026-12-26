@@ -1,0 +1,111 @@
+{
+  "title": "Tripolis",
+  "revid": 271564086,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-10-23T19:58:21Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Ehemaliger Welterbekandidat in Afrika",
+    "Kategorie:Ehemaliger Welterbekandidat in Libyen",
+    "Kategorie:Hauptort eines Munizips (Libyen)",
+    "Kategorie:Hauptstadt in Afrika",
+    "Kategorie:Hochschul- oder Universitätsstadt",
+    "Kategorie:Millionenstadt",
+    "Kategorie:Ort in Afrika",
+    "Kategorie:Ort in Libyen",
+    "Kategorie:Ort mit Seehafen",
+    "Kategorie:Tripolis"
+  ],
+  "intro_wikitext": "{{Dieser Artikel|behandelt die libysche Hauptstadt. Zu weiteren Bedeutungen siehe [[Tripolis (Begriffsklärung)]].}}\n{{Infobox Ort\n|MAPTYPE       = Libya location map.svg\n|BREITE        = 32/53//N\n|LÄNGE         = 13/10//E\n|AMT-NAME      = {{ar|طرابلس&lrm;}}\n|AMT-NAME2     = Tripoli\n|KARTE         = \n|WAPPEN        = \n|FLAGGE        = \n|VE2-NAME      = \n|VE2-ART       = \n|VE3-NAME      = \n|VE3-ART       = \n|HÖHE          = \n|FLÄCHE        = 250\n|EINWOHNER     = 1.176.000\n|STAND         = 2022\n|GRÜNDUNG      = \n|ISO-CODE      = LY-TB\n|WWW           = \n|WWW-SPRACHE   = \n|BÜRGERMEISTER = \n|PARTEI        = \n|BILD          =\n|BILD-TEXT     = Innenstadt von Tripolis: Central Business District mit den [[Dhat El Emad Towers]].\n}}\n'''Tripolis''' ({{arS|طرابلس&lrm;|d=Ṭarābulus}}, [[tamazight]] ⵟⵔⴰⴱⵍⵙ ''Ṭrabls'', {{elS|Τρίπολις|de=drei Städte}}, {{laS|Oea}}, {{itS|Tripoli}}) ist die Hauptstadt [[Libyen]]s.\n\n[[Datei:Marcus Aurelius Arch Tripoli Libya.jpg|mini|Mark-Aurel-Bogen, Tripolis, Libyen]]\n\nTripolis ist der politische, wirtschaftliche und kulturelle Mittelpunkt sowie Verkehrsknotenpunkt des Landes. Zur Unterscheidung von der im Arabischen gleichlautenden [[Libanon|libanesischen]] Stadt [[Tripoli (Libanon)|Tripoli]] wird Tripolis im Arabischen oft auch {{arF|طرابلس الغرب&lrm;|w=Tarābulus al-Gharb|b=Westliches Tarabulus}} genannt.<ref>{{Internetquelle |url=https://www.collinsdictionary.com/dictionary/english/tarabulus-el-gharb |titel=TARABULUS EL GHARB definition and meaning {{!}} Collins English Dictionary |datum=2026-06-29 |sprache=en |abruf=2026-07-11}}</ref>",
+  "segments": [
+    {
+      "id": "271564086-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Ort | ISO-CODE      = LY-TB",
+      "plain": "Infobox Ort – Basisdaten – Schaʿbiyya: Tripolis"
+    },
+    {
+      "id": "271564086-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Ort | FLÄCHE        = 250",
+      "plain": "Infobox Ort – Basisdaten – Fläche: 250 km²"
+    },
+    {
+      "id": "271564086-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Ort | EINWOHNER     = 1.176.000 | STAND         = 2022",
+      "plain": "Infobox Ort – Basisdaten – Einwohner: 1.176.000 (2022)"
+    },
+    {
+      "id": "271564086-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Tripolis''' ({{arS|طرابلس&lrm;|d=Ṭarābulus}}, [[tamazight]] ⵟⵔⴰⴱⵍⵙ ''Ṭrabls'', {{elS|Τρίπολις|de=drei Städte}}, {{laS|Oea}}, {{itS|Tripoli}}) ist die Hauptstadt [[Libyen]]s.",
+      "plain": null
+    },
+    {
+      "id": "271564086-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Tripolis ist der politische, wirtschaftliche und kulturelle Mittelpunkt sowie Verkehrsknotenpunkt des Landes.",
+      "plain": null
+    },
+    {
+      "id": "271564086-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Zur Unterscheidung von der im Arabischen gleichlautenden [[Libanon|libanesischen]] Stadt [[Tripoli (Libanon)|Tripoli]] wird Tripolis im Arabischen oft auch {{arF|طرابلس الغرب&lrm;|w=Tarābulus al-Gharb|b=Westliches Tarabulus}} genannt.<ref>{{Internetquelle |url=https://www.collinsdictionary.com/dictionary/english/tarabulus-el-gharb |titel=TARABULUS EL GHARB definition and meaning {{!}} Collins English Dictionary |datum=2026-06-29 |sprache=en |abruf=2026-07-11}}</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271564086,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271564086-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Tripolis (arabisch طرابلس, DMG Ṭarābulus, tamazight ⵟⵔⴰⴱⵍⵙ Ṭrabls, griechisch Τρίπολις ‚drei Städte‘, lateinisch Oea, italienisch Tripoli) ist die Hauptstadt Libyens.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271564086-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Tripolis ist der politische, wirtschaftliche und kulturelle Mittelpunkt sowie Verkehrsknotenpunkt des Landes.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271564086-0005",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Zur Unterscheidung von der im Arabischen gleichlautenden libanesischen Stadt Tripoli wird Tripolis im Arabischen oft auch Tarābulus al-Gharb / طرابلس الغرب / ‚Westliches Tarabulus‘ genannt.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271564086-0002",
+        "type": "infobox_row",
+        "section": "",
+        "context_ids": [],
+        "plain": "Infobox Ort – Basisdaten – Einwohner: 1.176.000 (2022)",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271564086-0001",
+        "type": "infobox_row",
+        "section": "",
+        "context_ids": [],
+        "plain": "Infobox Ort – Basisdaten – Fläche: 250 km²",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

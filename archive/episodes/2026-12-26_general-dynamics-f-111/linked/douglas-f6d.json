@@ -1,0 +1,107 @@
+{
+  "title": "Douglas F6D",
+  "revid": 245440872,
+  "revision_status": "sighted",
+  "revision_timestamp": "2024-05-29T11:23:22Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Abfangjäger",
+    "Kategorie:McDonnell Douglas",
+    "Kategorie:Nicht realisiertes Militärflugzeugprojekt (Vereinigte Staaten)",
+    "Kategorie:Trägergestütztes Flugzeug",
+    "Kategorie:Zweistrahliges Flugzeug"
+  ],
+  "intro_wikitext": "{{Infobox Flugzeug\n|Name                = Douglas F6D ''Missileer''\n|Bild                = [[Datei:Douglas F6D Missileer three-view silhouette.png|250px|Dreiseitenriss der Douglas F6D]]\n|Typ                 = [[Jagdflugzeug|Abfangjäger]]\n|Entwicklungsland    = {{USA}}\n|Hersteller          = [[Douglas Aircraft Company]]\n|Erstflug            = Fand nie statt\n|Indienststellung    = Entwicklung 1960 abgebrochen\n|Produktionszeitraum = Wurde nie produziert\n|Stückzahl           = 0\n}}\n\nDie '''Douglas F6D ''Missileer''''' war ein geplanter trägergestützter Abfangjäger. Dieses nie gebaute Flugzeug wurde auf Grund einer Ausschreibung der [[United States Navy]] von 1959 entworfen.\n__TOC__",
+  "segments": [
+    {
+      "id": "245440872-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Typ                 = [[Jagdflugzeug|Abfangjäger]]",
+      "plain": "Infobox Flugzeug – Typ: Abfangjäger"
+    },
+    {
+      "id": "245440872-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Entwicklungsland    = {{USA}}",
+      "plain": "Infobox Flugzeug – Entwurfsland: Vereinigte Staaten"
+    },
+    {
+      "id": "245440872-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Hersteller          = [[Douglas Aircraft Company]]",
+      "plain": "Infobox Flugzeug – Hersteller: Douglas Aircraft Company"
+    },
+    {
+      "id": "245440872-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Erstflug            = Fand nie statt",
+      "plain": "Infobox Flugzeug – Erstflug: Fand nie statt"
+    },
+    {
+      "id": "245440872-0004",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Indienststellung    = Entwicklung 1960 abgebrochen",
+      "plain": "Infobox Flugzeug – Indienststellung: Entwicklung 1960 abgebrochen"
+    },
+    {
+      "id": "245440872-0005",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Produktionszeitraum = Wurde nie produziert",
+      "plain": "Infobox Flugzeug – Produktionszeit: Wurde nie produziert"
+    },
+    {
+      "id": "245440872-0006",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Stückzahl           = 0",
+      "plain": "Infobox Flugzeug – Stückzahl: 0"
+    },
+    {
+      "id": "245440872-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Douglas F6D ''Missileer''''' war ein geplanter trägergestützter Abfangjäger.",
+      "plain": null
+    },
+    {
+      "id": "245440872-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "Dieses nie gebaute Flugzeug wurde auf Grund einer Ausschreibung der [[United States Navy]] von 1959 entworfen.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 245440872,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "245440872-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Douglas F6D Missileer war ein geplanter trägergestützter Abfangjäger.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "245440872-0008",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "245440872-0007"
+        ],
+        "plain": "Dieses nie gebaute Flugzeug wurde auf Grund einer Ausschreibung der United States Navy von 1959 entworfen.",
+        "context_plain": [
+          "Die Douglas F6D Missileer war ein geplanter trägergestützter Abfangjäger."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

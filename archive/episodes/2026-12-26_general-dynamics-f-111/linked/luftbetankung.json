@@ -1,0 +1,91 @@
+{
+  "title": "Luftbetankung",
+  "revid": 268331587,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-06-29T12:55:53Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Liste (militärische Luftfahrt)",
+    "Kategorie:Militärlogistik",
+    "Kategorie:Tankflugzeug",
+    "Kategorie:Wikipedia:Artikel mit Video",
+    "Kategorie:Wikipedia:Defekte Weblinks/Ungeprüfte Archivlinks 2026-05"
+  ],
+  "intro_wikitext": "[[Datei:Ilyushin Il-78MKI (RK-3452).jpg|mini|hochkant=1.5|Luftbetankung zweier [[Mirage 2000]] durch eine [[Il-78]] der indischen Luftwaffe]]\n\n'''Luftbetankung''' bezeichnet die Übergabe von [[Kraftstoff|Treibstoff]] von einem [[Flugzeug]] zu einem anderen Flugzeug oder Hubschrauber während des Fluges. Dies erlaubt dem betankten Flugzeug, länger in der Luft zu bleiben und damit seine Reichweite zu vergrößern sowie mehr Nutzlast zu tragen. Traditionell ist das Flugzeug, welches den Treibstoff abgibt, ein speziell für diese Aufgabe entwickeltes ''Tankflugzeug''. Mittlerweile können auch manche Transportflugzeuge mit Hilfe eines Rüstsatzes als Tanker genutzt werden. Eine [[Druckbetankung]] ermöglicht einen [[Volumenstrom]] von mehr als 3000 Litern pro Minute.",
+  "segments": [
+    {
+      "id": "268331587-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Luftbetankung''' bezeichnet die Übergabe von [[Kraftstoff|Treibstoff]] von einem [[Flugzeug]] zu einem anderen Flugzeug oder Hubschrauber während des Fluges.",
+      "plain": null
+    },
+    {
+      "id": "268331587-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Dies erlaubt dem betankten Flugzeug, länger in der Luft zu bleiben und damit seine Reichweite zu vergrößern sowie mehr Nutzlast zu tragen.",
+      "plain": null
+    },
+    {
+      "id": "268331587-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Traditionell ist das Flugzeug, welches den Treibstoff abgibt, ein speziell für diese Aufgabe entwickeltes ''Tankflugzeug''.",
+      "plain": null
+    },
+    {
+      "id": "268331587-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Mittlerweile können auch manche Transportflugzeuge mit Hilfe eines Rüstsatzes als Tanker genutzt werden.",
+      "plain": null
+    },
+    {
+      "id": "268331587-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Eine [[Druckbetankung]] ermöglicht einen [[Volumenstrom]] von mehr als 3000 Litern pro Minute.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 268331587,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "268331587-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "268331587-0000"
+        ],
+        "plain": "Dies erlaubt dem betankten Flugzeug, länger in der Luft zu bleiben und damit seine Reichweite zu vergrößern sowie mehr Nutzlast zu tragen.",
+        "context_plain": [
+          "Luftbetankung bezeichnet die Übergabe von Treibstoff von einem Flugzeug zu einem anderen Flugzeug oder Hubschrauber während des Fluges."
+        ]
+      },
+      {
+        "segment_id": "268331587-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "268331587-0002"
+        ],
+        "plain": "Mittlerweile können auch manche Transportflugzeuge mit Hilfe eines Rüstsatzes als Tanker genutzt werden.",
+        "context_plain": [
+          "Traditionell ist das Flugzeug, welches den Treibstoff abgibt, ein speziell für diese Aufgabe entwickeltes Tankflugzeug."
+        ]
+      },
+      {
+        "segment_id": "268331587-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Eine Druckbetankung ermöglicht einen Volumenstrom von mehr als 3000 Litern pro Minute.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

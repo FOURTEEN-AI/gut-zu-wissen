@@ -1,0 +1,137 @@
+{
+  "title": "Mach-Zahl",
+  "revid": 273248297,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-21T07:13:25Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Ernst Mach als Namensgeber",
+    "Kategorie:Kennzahl (Strömungsmechanik)"
+  ],
+  "intro_wikitext": "{{Infobox Physikalische Kennzahl\n| Name              = Mach-Zahl\n| image             = Onde de choc cone de Mach.gif\n| Formelzeichen     = <math>\\mathit{ Ma }</math>\n| Dimension         = [[Dimensionslose Kennzahl|dimensionslos]]\n| Definition        = <math>\\mathit{ Ma }=\\frac{v }{c }</math>\n| Größentabelle     = <math> v </math>= Strömungsgeschwindigkeit, <math> c </math>= Schallgeschwindigkeit\n| BenanntNach       = [[Ernst Mach]]\n| Anwendungsbereich = kompressible Strömungen\n}}\n[[Datei:Onde de choc cone de Mach.gif|mini|Simulation einer Schallquelle, die von Mach 0,5 auf Mach 2 beschleunigt: Die Wellen stauchen sich vor ihr zusammen (Doppler-Effekt), häufen sich beim Durchbrechen der Schallmauer an und bilden schließlich einen Machschen Kegel.]]\nDie '''Mach-Zahl''' (auch ''Machzahl'', ''machsche Zahl'' oder ''Mach’sche Zahl'', [[Formelzeichen]]: <math>\\mathit{Ma}</math>) ist eine [[dimensionslose Kennzahl]] der [[Strömungslehre]] für das Verhältnis der [[Geschwindigkeit]] <math>v</math> (bspw. eines Körpers) zur [[Schallgeschwindigkeit]] <math>c</math> eines umgebenden [[Fluid]]s. Ist beispielsweise ein Flugzeug genauso schnell wie der Schall, ist es mit „Mach 1“ unterwegs, was 1.234,8 km/h entspricht. Benannt ist die Mach-Zahl nach dem österreichischen Physiker und Philosophen [[Ernst Mach]]. Die Bezeichnung wurde 1929 von dem Schweizer Aerodynamiker [[Jakob Ackeret]] eingeführt.<ref>Jakob Ackeret: ''Der Luftwiderstand bei sehr großen Geschwindigkeiten.'' In: Schweizerische Bauzeitung 94 (Oktober 1929), {{ISSN|0036-7524}}, S. 179–183. Siehe auch: N. Rott: ''Jakob Ackeret and the History of the Mach Number.'' In: Annual Review of Fluid Mechanics 17 (1985), {{ISSN|1545-4479}}, S. 1–9; N. Rott: ''J. Ackeret und die Geschichte der Machschen Zahl.'' In: Schweizer Ingenieur und Architekt 21 (1983), {{ISSN|0251-0960}}, S. 591–594.</ref>",
+  "segments": [
+    {
+      "id": "273248297-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Physikalische Kennzahl | Name              = Mach-Zahl",
+      "plain": "Infobox Physikalische Kennzahl – Name: Mach-Zahl"
+    },
+    {
+      "id": "273248297-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Physikalische Kennzahl | Formelzeichen     = <math>\\mathit{ Ma }</math>",
+      "plain": "Infobox Physikalische Kennzahl – Formelzeichen: 𝑀𝑎"
+    },
+    {
+      "id": "273248297-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Physikalische Kennzahl | Dimension         = [[Dimensionslose Kennzahl|dimensionslos]]",
+      "plain": "Infobox Physikalische Kennzahl – Dimension: dimensionslos"
+    },
+    {
+      "id": "273248297-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Physikalische Kennzahl | Definition        = <math>\\mathit{ Ma }=\\frac{v }{c }</math>",
+      "plain": "Infobox Physikalische Kennzahl – Definition: 𝑀𝑎=vc"
+    },
+    {
+      "id": "273248297-0004",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Physikalische Kennzahl | BenanntNach       = [[Ernst Mach]]",
+      "plain": "Infobox Physikalische Kennzahl – Benannt nach: Ernst Mach"
+    },
+    {
+      "id": "273248297-0005",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Physikalische Kennzahl | Anwendungsbereich = kompressible Strömungen",
+      "plain": "Infobox Physikalische Kennzahl – Anwendungsbereich: kompressible Strömungen"
+    },
+    {
+      "id": "273248297-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Mach-Zahl''' (auch ''Machzahl'', ''machsche Zahl'' oder ''Mach’sche Zahl'', [[Formelzeichen]]: <math>\\mathit{Ma}</math>) ist eine [[dimensionslose Kennzahl]] der [[Strömungslehre]] für das Verhältnis der [[Geschwindigkeit]] <math>v</math> (bspw. eines Körpers) zur [[Schallgeschwindigkeit]] <math>c</math> eines umgebenden [[Fluid]]s.",
+      "plain": null
+    },
+    {
+      "id": "273248297-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Ist beispielsweise ein Flugzeug genauso schnell wie der Schall, ist es mit „Mach 1“ unterwegs, was 1.234,8 km/h entspricht.",
+      "plain": null
+    },
+    {
+      "id": "273248297-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "Benannt ist die Mach-Zahl nach dem österreichischen Physiker und Philosophen [[Ernst Mach]].",
+      "plain": null
+    },
+    {
+      "id": "273248297-0009",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Bezeichnung wurde 1929 von dem Schweizer Aerodynamiker [[Jakob Ackeret]] eingeführt.<ref>Jakob Ackeret: ''Der Luftwiderstand bei sehr großen Geschwindigkeiten.'' In: Schweizerische Bauzeitung 94 (Oktober 1929), {{ISSN|0036-7524}}, S. 179–183. Siehe auch: N. Rott: ''Jakob Ackeret and the History of the Mach Number.'' In: Annual Review of Fluid Mechanics 17 (1985), {{ISSN|1545-4479}}, S. 1–9; N. Rott: ''J. Ackeret und die Geschichte der Machschen Zahl.'' In: Schweizer Ingenieur und Architekt 21 (1983), {{ISSN|0251-0960}}, S. 591–594.</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 273248297,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "273248297-0006",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Mach-Zahl (auch Machzahl, machsche Zahl oder Mach’sche Zahl, Formelzeichen: 𝑀𝑎) ist eine dimensionslose Kennzahl der Strömungslehre für das Verhältnis der Geschwindigkeit v (bspw. eines Körpers) zur Schallgeschwindigkeit c eines umgebenden Fluids.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "273248297-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "273248297-0006"
+        ],
+        "plain": "Ist beispielsweise ein Flugzeug genauso schnell wie der Schall, ist es mit „Mach 1“ unterwegs, was 1.234,8 km/h entspricht.",
+        "context_plain": [
+          "Die Mach-Zahl (auch Machzahl, machsche Zahl oder Mach’sche Zahl, Formelzeichen: 𝑀𝑎) ist eine dimensionslose Kennzahl der Strömungslehre für das Verhältnis der Geschwindigkeit v (bspw. eines Körpers) zur Schallgeschwindigkeit c eines umgebenden Fluids."
+        ]
+      },
+      {
+        "segment_id": "273248297-0008",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "273248297-0006",
+          "273248297-0007"
+        ],
+        "plain": "Benannt ist die Mach-Zahl nach dem österreichischen Physiker und Philosophen Ernst Mach.",
+        "context_plain": [
+          "Die Mach-Zahl (auch Machzahl, machsche Zahl oder Mach’sche Zahl, Formelzeichen: 𝑀𝑎) ist eine dimensionslose Kennzahl der Strömungslehre für das Verhältnis der Geschwindigkeit v (bspw. eines Körpers) zur Schallgeschwindigkeit c eines umgebenden Fluids.",
+          "Ist beispielsweise ein Flugzeug genauso schnell wie der Schall, ist es mit „Mach 1“ unterwegs, was 1.234,8 km/h entspricht."
+        ]
+      },
+      {
+        "segment_id": "273248297-0009",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "273248297-0008"
+        ],
+        "plain": "Die Bezeichnung wurde 1929 von dem Schweizer Aerodynamiker Jakob Ackeret eingeführt.",
+        "context_plain": [
+          "Benannt ist die Mach-Zahl nach dem österreichischen Physiker und Philosophen Ernst Mach."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

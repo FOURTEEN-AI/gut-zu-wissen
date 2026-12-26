@@ -1,0 +1,118 @@
+{
+  "title": "Aeritalia G.222",
+  "revid": 264355304,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-02-16T18:32:51Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Erstflug 1970",
+    "Kategorie:Fiat-Luftfahrzeug",
+    "Kategorie:Militärluftfahrzeug (Italien)",
+    "Kategorie:Militärluftfahrzeug (Vereinigte Staaten)",
+    "Kategorie:Transportflugzeug",
+    "Kategorie:Zweimotoriges Turbopropflugzeug"
+  ],
+  "intro_wikitext": "{{Infobox Flugzeug\n|Name                =\n|Bild                = [[Datei:Alenia.g222.fairford.arp.jpg|300px]]<br />''Aeritalia G.222''\n|Typ                 = [[Transportflugzeug]]\n|Entwicklungsland    = {{ITA}}\n|Hersteller          = [[Alenia Aeronautica|Aeritalia]]\n|Erstflug            = 18. Juli 1970\n|Indienststellung    =\n|Produktionszeitraum =\n|Stückzahl           = 108\n}}\n\n[[Datei:DF-ST-98-01305.JPEG|mini|C-27A ''Spartan'']]\n[[Datei:Alenia Aeritalia G-222TCM, Italy - Air Force JP6753133.jpg|mini|Laderaum]]\n\nDie '''Aeritalia G.222''' ist ein [[italien]]isches [[Transportflugzeug]] mit zwei [[Turboprop]]-Triebwerken. Der [[Erstflug]] fand am 18. Juli 1970 statt. Besonderheiten dieser Maschine sind ihre [[STOL]]-Eigenschaften sowie das robust ausgelegte [[Fahrwerk]]. Die G.222 wurde auch in weitere Länder exportiert und ist bis heute im Einsatz, darunter auch als weiterentwickelte Version [[Alenia C-27J]].",
+  "segments": [
+    {
+      "id": "264355304-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Typ                 = [[Transportflugzeug]]",
+      "plain": "Infobox Flugzeug – Typ: Transportflugzeug"
+    },
+    {
+      "id": "264355304-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Entwicklungsland    = {{ITA}}",
+      "plain": "Infobox Flugzeug – Entwurfsland: Italien"
+    },
+    {
+      "id": "264355304-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Hersteller          = [[Alenia Aeronautica|Aeritalia]]",
+      "plain": "Infobox Flugzeug – Hersteller: Aeritalia"
+    },
+    {
+      "id": "264355304-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Erstflug            = 18. Juli 1970",
+      "plain": "Infobox Flugzeug – Erstflug: 18. Juli 1970"
+    },
+    {
+      "id": "264355304-0004",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Stückzahl           = 108",
+      "plain": "Infobox Flugzeug – Stückzahl: 108"
+    },
+    {
+      "id": "264355304-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Aeritalia G.222''' ist ein [[italien]]isches [[Transportflugzeug]] mit zwei [[Turboprop]]-Triebwerken.",
+      "plain": null
+    },
+    {
+      "id": "264355304-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der [[Erstflug]] fand am 18. Juli 1970 statt.",
+      "plain": null
+    },
+    {
+      "id": "264355304-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Besonderheiten dieser Maschine sind ihre [[STOL]]-Eigenschaften sowie das robust ausgelegte [[Fahrwerk]].",
+      "plain": null
+    },
+    {
+      "id": "264355304-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die G.222 wurde auch in weitere Länder exportiert und ist bis heute im Einsatz, darunter auch als weiterentwickelte Version [[Alenia C-27J]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 264355304,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "264355304-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "264355304-0005",
+          "264355304-0006"
+        ],
+        "plain": "Besonderheiten dieser Maschine sind ihre STOL-Eigenschaften sowie das robust ausgelegte Fahrwerk.",
+        "context_plain": [
+          "Die Aeritalia G.222 ist ein italienisches Transportflugzeug mit zwei Turboprop-Triebwerken.",
+          "Der Erstflug fand am 18. Juli 1970 statt."
+        ]
+      },
+      {
+        "segment_id": "264355304-0008",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "264355304-0005",
+          "264355304-0006",
+          "264355304-0007"
+        ],
+        "plain": "Die G.222 wurde auch in weitere Länder exportiert und ist bis heute im Einsatz, darunter auch als weiterentwickelte Version Alenia C-27J.",
+        "context_plain": [
+          "Die Aeritalia G.222 ist ein italienisches Transportflugzeug mit zwei Turboprop-Triebwerken.",
+          "Der Erstflug fand am 18. Juli 1970 statt.",
+          "Besonderheiten dieser Maschine sind ihre STOL-Eigenschaften sowie das robust ausgelegte Fahrwerk."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "title": "Robert McNamara",
+  "revid": 268241991,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-06-26T08:50:53Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Absolvent der Harvard University",
+    "Kategorie:Autor",
+    "Kategorie:Essay",
+    "Kategorie:Geboren 1916",
+    "Kategorie:Gestorben 2009",
+    "Kategorie:Korporierter (Alpha Kappa Psi)",
+    "Kategorie:Lyndon B. Johnson",
+    "Kategorie:Mann",
+    "Kategorie:Militärperson (United States Army Air Forces)",
+    "Kategorie:Mitglied der American Academy of Arts and Sciences",
+    "Kategorie:Mitglied der American Philosophical Society",
+    "Kategorie:Mitglied der Republikanischen Partei",
+    "Kategorie:Mitglied einer Fraternity/Sorority",
+    "Kategorie:Person (Ford)",
+    "Kategorie:Person im Vietnamkrieg (Vereinigte Staaten)",
+    "Kategorie:Präsident der Weltbank",
+    "Kategorie:Träger der Distinguished Service Medal (Zivilist)",
+    "Kategorie:Träger der Presidential Medal of Freedom",
+    "Kategorie:Träger des Ordens Legion of Merit",
+    "Kategorie:US-Amerikaner",
+    "Kategorie:Verteidigungsminister (Vereinigte Staaten)"
+  ],
+  "intro_wikitext": "[[Datei:Robert McNamara official portrait.jpg|miniatur|Robert McNamara (1961)\n[[Datei:Robert S McNamara Signature.svg|rahmenlos]]]]\n'''Robert Strange McNamara''' (* [[9. Juni]] [[1916]] in [[San Francisco]], [[Kalifornien]]; † [[6. Juli]] [[2009]] in [[Washington, D.C.]]) war ein [[Vereinigte Staaten|US-amerikanischer]] [[Manager (Wirtschaft)|Manager]] und Politiker. 1960 wurde er der erste Präsident der [[Ford]] Motor Company, der nicht aus der Familie Ford stammte. Er war [[Verteidigungsministerium der Vereinigten Staaten|US-Verteidigungsminister]] von 1961 bis 1968 und Präsident der [[Weltbank]] von 1968 bis 1981.\n\nAls Verteidigungsminister der US-Präsidenten [[John F. Kennedy]] und [[Lyndon B. Johnson]] war McNamara ein wichtiger Funktionsträger in der Intensivierung der US-amerikanischen Verstrickung in den [[Vietnamkrieg]]. Nachdem er sich ab 1967 zunehmend gegen die Fortsetzung des Krieges wandte, trat er im Februar 1968 von seinem Amt zurück.",
+  "segments": [
+    {
+      "id": "268241991-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Robert Strange McNamara''' (* [[9. Juni]] [[1916]] in [[San Francisco]], [[Kalifornien]]; † [[6. Juli]] [[2009]] in [[Washington, D.C.]]) war ein [[Vereinigte Staaten|US-amerikanischer]] [[Manager (Wirtschaft)|Manager]] und Politiker.",
+      "plain": null
+    },
+    {
+      "id": "268241991-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "1960 wurde er der erste Präsident der [[Ford]] Motor Company, der nicht aus der Familie Ford stammte.",
+      "plain": null
+    },
+    {
+      "id": "268241991-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Er war [[Verteidigungsministerium der Vereinigten Staaten|US-Verteidigungsminister]] von 1961 bis 1968 und Präsident der [[Weltbank]] von 1968 bis 1981.",
+      "plain": null
+    },
+    {
+      "id": "268241991-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Als Verteidigungsminister der US-Präsidenten [[John F. Kennedy]] und [[Lyndon B. Johnson]] war McNamara ein wichtiger Funktionsträger in der Intensivierung der US-amerikanischen Verstrickung in den [[Vietnamkrieg]].",
+      "plain": null
+    },
+    {
+      "id": "268241991-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Nachdem er sich ab 1967 zunehmend gegen die Fortsetzung des Krieges wandte, trat er im Februar 1968 von seinem Amt zurück.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 268241991,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "268241991-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "1960 wurde er der erste Präsident der Ford Motor Company, der nicht aus der Familie Ford stammte.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268241991-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Er war US-Verteidigungsminister von 1961 bis 1968 und Präsident der Weltbank von 1968 bis 1981.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268241991-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Als Verteidigungsminister der US-Präsidenten John F. Kennedy und Lyndon B. Johnson war McNamara ein wichtiger Funktionsträger in der Intensivierung der US-amerikanischen Verstrickung in den Vietnamkrieg.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "268241991-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "268241991-0003"
+        ],
+        "plain": "Nachdem er sich ab 1967 zunehmend gegen die Fortsetzung des Krieges wandte, trat er im Februar 1968 von seinem Amt zurück.",
+        "context_plain": [
+          "Als Verteidigungsminister der US-Präsidenten John F. Kennedy und Lyndon B. Johnson war McNamara ein wichtiger Funktionsträger in der Intensivierung der US-amerikanischen Verstrickung in den Vietnamkrieg."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

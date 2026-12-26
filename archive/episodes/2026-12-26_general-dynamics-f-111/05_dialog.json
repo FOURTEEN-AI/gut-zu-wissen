@@ -1,0 +1,4229 @@
+{
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "Lena",
+      "text": "Heute geht es um die General Dynamics F-111 Aardvark. Sie war ein zweistrahliges Kampfflugzeug aus US-amerikanischer Produktion, und zwar aus der Zeit des Kalten Krieges. Außerdem war sie das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln.",
+      "fact_ids": [
+        "273338018-0007",
+        "273338018-0008"
+      ],
+      "statements": [
+        {
+          "text": "Die General Dynamics F-111 Aardvark war ein zweistrahliges Kampfflugzeug in der Zeit des Kalten Krieges aus US-amerikanischer Produktion.",
+          "fact_ids": [
+            "273338018-0007"
+          ]
+        },
+        {
+          "text": "Sie war das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln.",
+          "fact_ids": [
+            "273338018-0008"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "speaker": "Felix",
+      "text": "Fangen wir mit dem Namen an. Was verrät uns die Bezeichnung F-111?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 2,
+      "speaker": "Lena",
+      "text": "Das F steht für Fighter, also Jagdflugzeug. Trotzdem war die F-111 tatsächlich ein Bomber.",
+      "fact_ids": [
+        "273338018-0035"
+      ],
+      "statements": [
+        {
+          "text": "Trotz der Bezeichnung F für Fighter-Jagdflugzeug im Namen war die F-111 tatsächlich ein Bomber.",
+          "fact_ids": [
+            "273338018-0035"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "Felix",
+      "text": "Das überrascht mich! Und woher kommt der Zusatz Aardvark?",
+      "fact_ids": [
+        "273338018-0007"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111 trägt den Namen Aardvark.",
+          "fact_ids": [
+            "273338018-0007"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "Lena",
+      "text": "Aardvark ist englisch für Erdferkel. Während ihrer Dienstzeit war das der inoffizielle Spitzname der F-111. Bei ihrer Außerdienststellungszeremonie übernahm die U.S. Air Force ihn als offiziellen Namen.",
+      "fact_ids": [
+        "273338018-0009"
+      ],
+      "statements": [
+        {
+          "text": "Die Bezeichnung Aardvark, englisch für Erdferkel, war während der Dienstzeit der F-111 der inoffizielle Spitzname, der bei ihrer Außerdienststellungszeremonie als offizieller Name der USAF übernommen wurde.",
+          "fact_ids": [
+            "273338018-0009"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "Felix",
+      "text": "Wow. Hatte die F-111 auch noch andere Spitznamen?",
+      "fact_ids": [
+        "273338018-0009"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111 hatte einen inoffiziellen Spitznamen.",
+          "fact_ids": [
+            "273338018-0009"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "Lena",
+      "text": "Ja. Die F-111 hatte einen einzigen Exportkunden: die Royal Australian Air Force. Dort erhielt sie den Spitznamen Pig.",
+      "fact_ids": [
+        "273338018-0010"
+      ],
+      "statements": [
+        {
+          "text": "Einziger Exportkunde der F-111 war die Royal Australian Air Force, dort erhielt sie den Spitznamen Pig.",
+          "fact_ids": [
+            "273338018-0010"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "Felix",
+      "text": "Einziger Exportkunde? Hat denn sonst kein Land bestellt?",
+      "fact_ids": [
+        "273338018-0010"
+      ],
+      "statements": [
+        {
+          "text": "Die Royal Australian Air Force war der einzige Exportkunde.",
+          "fact_ids": [
+            "273338018-0010"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "Lena",
+      "text": "Die britische Regierung hatte tatsächlich bestellt. Nach dem Abbruch des Projekts BAC TSR.2 orderte sie neunzehnhundertsiebenundsechzig fünfzig Flugzeuge des Typs F-111K. Die Bestellung wurde allerdings knapp ein Jahr später storniert. Als Grund wurden die aus dem Ruder laufenden Kosten angegeben.",
+      "fact_ids": [
+        "273338018-0161",
+        "273338018-0162"
+      ],
+      "statements": [
+        {
+          "text": "Nach dem Abbruch des Projekts BAC TSR.2 bestellte die britische Regierung 1967 50 Flugzeuge des Typs F-111K.",
+          "fact_ids": [
+            "273338018-0161"
+          ]
+        },
+        {
+          "text": "Die Bestellung wurde knapp ein Jahr später storniert; als Grund wurden die aus dem Ruder laufenden Kosten angegeben.",
+          "fact_ids": [
+            "273338018-0162"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "Felix",
+      "text": "Verstehe. Und wie ging es dann weiter?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 10,
+      "speaker": "Lena",
+      "text": "Die australische Regierung bestellte neunzehnhundertdreiundsechzig vierundzwanzig F-111. Damit wollte sie ihre vorhandenen taktischen Bomber ersetzen. Die RAAF flog die F-111 von neunzehnhundertdreiundsiebzig bis zweitausendzehn.",
+      "fact_ids": [
+        "273338018-0150",
+        "273338018-0013"
+      ],
+      "statements": [
+        {
+          "text": "Die australische Regierung bestellte 1963 vierundzwanzig F-111, um damit ihre vorhandenen taktischen Bomber zu ersetzen.",
+          "fact_ids": [
+            "273338018-0150"
+          ]
+        },
+        {
+          "text": "Die RAAF flog die F-111 von 1973 bis 2010.",
+          "fact_ids": [
+            "273338018-0013"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "Felix",
+      "text": "Und wie verlief der Dienst dort?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 12,
+      "speaker": "Lena",
+      "text": "In ihren siebenunddreißig Dienstjahren verlor die RAAF acht Exemplare durch Unfälle. Bei diesen Unfällen kamen fünf Besatzungen ums Leben.",
+      "fact_ids": [
+        "273338018-0160"
+      ],
+      "statements": [
+        {
+          "text": "In ihren 37 Dienstjahren verlor die RAAF acht Exemplare durch Unfälle, bei diesen kamen fünf Besatzungen ums Leben.",
+          "fact_ids": [
+            "273338018-0160"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "speaker": "Felix",
+      "text": "Gehen wir zurück an den Anfang. Wie kam es überhaupt zu dieser Maschine?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 14,
+      "speaker": "Lena",
+      "text": "Am vierzehnten Juni neunzehnhundertsechzig gab die USAF ein Bedarfspapier heraus, genannt SOR 183. Es forderte ein taktisches Jagdflugzeug für nukleare Kampfeinsätze. Das Besondere war die Forderung nach einem Schwenkflügelflugzeug. Es sollte auf den Erfahrungen mit den Testflugzeugen Bell X-5 und dem Prototyp Grumman XF10F aufbauen.",
+      "fact_ids": [
+        "273338018-0014",
+        "273338018-0015"
+      ],
+      "statements": [
+        {
+          "text": "Am 14. Juni 1960 gab die USAF ein Bedarfspapier (SOR 183) heraus, das ein taktisches Jagdflugzeug für nukleare Kampfeinsätze forderte.",
+          "fact_ids": [
+            "273338018-0014"
+          ]
+        },
+        {
+          "text": "Das Besondere war die Forderung nach einem Schwenkflügelflugzeug, das auf den Erfahrungen mit den Testflugzeugen Bell X-5 und dem Prototyp Grumman XF10F aufbauen sollte.",
+          "fact_ids": [
+            "273338018-0015"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "speaker": "Felix",
+      "text": "Und wer machte daraus ein Programm?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 16,
+      "speaker": "Lena",
+      "text": "Der neue Verteidigungsminister der Kennedy-Regierung, Robert McNamara, sah eine Gelegenheit. Er wollte Finanzmittel einsparen, indem Navy und Air Force das gleiche Flugzeugmuster einsetzen. Am siebten Juni neunzehnhunderteinundsechzig gab er den Startschuss für die Entwicklung der TFX. Das tat er trotz der vorhergehenden Bemühungen von Air Force und Navy, ihn davon abzubringen.",
+      "fact_ids": [
+        "273338018-0019",
+        "273338018-0023"
+      ],
+      "statements": [
+        {
+          "text": "Der neue Verteidigungsminister der Kennedy-Regierung Robert McNamara sah eine Gelegenheit, Finanzmittel durch den Einsatz des gleichen Flugzeugmusters bei Navy und Air Force einzusparen.",
+          "fact_ids": [
+            "273338018-0019"
+          ]
+        },
+        {
+          "text": "McNamara gab am 7. Juni 1961 den Startschuss für die Entwicklung der TFX, trotz der vorhergehenden Bemühungen von Air Force und Navy, ihn davon abzubringen.",
+          "fact_ids": [
+            "273338018-0023"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "speaker": "Felix",
+      "text": "Was heißt TFX eigentlich?",
+      "fact_ids": [
+        "273338018-0023"
+      ],
+      "statements": [
+        {
+          "text": "McNamara startete die Entwicklung der TFX.",
+          "fact_ids": [
+            "273338018-0023"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "speaker": "Lena",
+      "text": "Das steht für Tactical Fighter Experimental. Ein einziger Entwurf sollte die verbleibenden Anforderungen für beide Teilstreitkräfte abdecken, unter Führung der Air Force.",
+      "fact_ids": [
+        "273338018-0022"
+      ],
+      "statements": [
+        {
+          "text": "Die verbleibenden Anforderungen sollten durch einen einzigen Entwurf für beide Teilstreitkräfte (unter Führung der Air Force), als Tactical Fighter Experimental (TFX) bezeichnet, abgedeckt werden.",
+          "fact_ids": [
+            "273338018-0022"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "speaker": "Felix",
+      "text": "Wie liefen die Verhandlungen zwischen Air Force und Navy?",
+      "fact_ids": [
+        "273338018-0022"
+      ],
+      "statements": [
+        {
+          "text": "Ein einziger Entwurf sollte für beide Teilstreitkräfte gelten, Air Force und Navy.",
+          "fact_ids": [
+            "273338018-0022"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "speaker": "Lena",
+      "text": "Air Force und Navy konnten sich nicht auf Anforderungen einigen, die für beide passten. Deshalb legte McNamara selbst im September neunzehnhunderteinundsechzig die grundlegenden Konstruktionsdaten fest. Im Oktober neunzehnhunderteinundsechzig startete er eine entsprechende Entwurfsabfrage.",
+      "fact_ids": [
+        "273338018-0024"
+      ],
+      "statements": [
+        {
+          "text": "Air Force und Navy konnten sich nicht auf für beide Teilstreitkräfte passende Anforderungen einigen, sodass McNamara selbst im September 1961 die grundlegenden Konstruktionsdaten festlegte und eine entsprechende Entwurfsabfrage im Oktober 1961 startete.",
+          "fact_ids": [
+            "273338018-0024"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "speaker": "Felix",
+      "text": "Air Force und Navy konnten sich also nicht einigen. Wie sah die Lage bei der Navy aus?",
+      "fact_ids": [
+        "273338018-0024"
+      ],
+      "statements": [
+        {
+          "text": "Air Force und Navy konnten sich nicht auf Anforderungen einigen, die für beide Teilstreitkräfte passten.",
+          "fact_ids": [
+            "273338018-0024"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "speaker": "Lena",
+      "text": "Für die US Navy war die Entwicklung hin zu immer größeren, stärkeren Jägern ein Problem. Schon die damalige Generation von Marinejägern ließ sich nur noch schwer auf dem Deck eines Flugzeugträgers landen. Ein noch größeres und schnelleres Flugzeug würde noch schwieriger sein.",
+      "fact_ids": [
+        "273338018-0030"
+      ],
+      "statements": [
+        {
+          "text": "Für die US Navy bedeutete die Tendenz zu immer größeren, stärkeren Jägern ein Problem.",
+          "fact_ids": [
+            "273338018-0030"
+          ]
+        },
+        {
+          "text": "Die damalige Generation von Marinejägern war bereits nur noch schwer zur Landung auf dem Deck eines Flugzeugträgers fähig.",
+          "fact_ids": [
+            "273338018-0030"
+          ]
+        },
+        {
+          "text": "Ein nochmals größeres und schnelleres Flugzeug würde noch schwieriger zu landen sein.",
+          "fact_ids": [
+            "273338018-0030"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "speaker": "Felix",
+      "text": "Und wie sah es dann mit der Navy-Variante selbst aus?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 24,
+      "speaker": "Lena",
+      "text": "Die F-111B war für den Trägereinsatz stark übergewichtig und untermotorisiert. Außerdem mangelte es ihr an Reichweite.",
+      "fact_ids": [
+        "273338018-0086"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111B war für den Trägereinsatz stark übergewichtig, untermotorisiert, und es mangelte ihr an Reichweite.",
+          "fact_ids": [
+            "273338018-0086"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "speaker": "Felix",
+      "text": "Wie endete das?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 26,
+      "speaker": "Lena",
+      "text": "Bis Oktober neunzehnhundertsiebenundsechzig war die Navy überzeugt, dass das F-111B-Programm nicht zu retten war. Sie empfahl den Abbruch, der dann neunzehnhundertachtundsechzig auch geschah.",
+      "fact_ids": [
+        "273338018-0087"
+      ],
+      "statements": [
+        {
+          "text": "Bis Oktober 1967 war die Navy überzeugt, dass das F-111B-Programm nicht zu retten war, und empfahl seinen Abbruch, der dann 1968 auch geschah.",
+          "fact_ids": [
+            "273338018-0087"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "speaker": "Felix",
+      "text": "Blieb von dem Programm etwas erhalten?",
+      "fact_ids": [
+        "273338018-0087"
+      ],
+      "statements": [
+        {
+          "text": "Das F-111B-Programm wurde abgebrochen.",
+          "fact_ids": [
+            "273338018-0087"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "speaker": "Lena",
+      "text": "Ja. Die AIM-54-Phoenix-Rakete und das AN/AWG-9-Radar waren für die F-111B und die früher zu den Akten gelegte F6D Missileer entwickelt worden. Später wurden sie in der Grumman F-14 verwendet.",
+      "fact_ids": [
+        "273338018-0091"
+      ],
+      "statements": [
+        {
+          "text": "Die AIM-54-Phoenix-Rakete und das AN/AWG-9-Radar, die für die F-111B und die bereits früher zu den Akten gelegte F6D Missileer entwickelt worden waren, wurden später in der Grumman F-14 verwendet.",
+          "fact_ids": [
+            "273338018-0091"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "speaker": "Felix",
+      "text": "Hat die F-14 einen eigenen Namen?",
+      "fact_ids": [
+        "273338018-0091"
+      ],
+      "statements": [
+        {
+          "text": "Die Grumman F-14 verwendete später Rakete und Radar aus dem F-111B-Programm.",
+          "fact_ids": [
+            "273338018-0091"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "speaker": "Lena",
+      "text": "Ja, Tomcat. Der Kommentar von Navy-Vizeadmiral Thomas Connolly kostete ihn die Chance auf einen vierten Stern. Er machte ihn aber zum Namensgeber der F-14, die ihm zu Ehren Tomcat genannt wurde.",
+      "fact_ids": [
+        "273338018-0089"
+      ],
+      "statements": [
+        {
+          "text": "Der Kommentar von Navy-Vizeadmiral Thomas Connolly kostete ihn die Chance auf einen vierten Stern, machte ihn aber zum Namensgeber der F-14, die ihm zu Ehren Tomcat genannt wurde.",
+          "fact_ids": [
+            "273338018-0089"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "speaker": "Felix",
+      "text": "Gab es dafür noch einen weiteren Grund?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 32,
+      "speaker": "Lena",
+      "text": "Der Spitzname Tomcat passte zur Tradition der Navy, Flugzeuge von Grumman mit katzenartigen Namen zu belegen.",
+      "fact_ids": [
+        "273338018-0090"
+      ],
+      "statements": [
+        {
+          "text": "Der Spitzname Tomcat passte zur Tradition der Navy, die Flugzeuge von Grumman mit felinen Namen zu belegen.",
+          "fact_ids": [
+            "273338018-0090"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "speaker": "Felix",
+      "text": "Fliegt die F-14 heute noch?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 34,
+      "speaker": "Lena",
+      "text": "Heute fliegt nur noch die iranische Luftwaffe die F-14.",
+      "fact_ids": [
+        "271134732-0012"
+      ],
+      "statements": [
+        {
+          "text": "Heute fliegt nur noch die iranische Luftwaffe die F-14.",
+          "fact_ids": [
+            "271134732-0012"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "speaker": "Felix",
+      "text": "Zurück zur F-111 selbst. Wie lief ihre Erprobung?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 36,
+      "speaker": "Lena",
+      "text": "Bei den Tests mit der F-111 waren nach kaum mehr als einem Monat drei Flugzeuge verlorengegangen. Die Tests wurden gestoppt.",
+      "fact_ids": [
+        "273338018-0068"
+      ],
+      "statements": [
+        {
+          "text": "Nach kaum mehr als einem Monat waren drei Flugzeuge verlorengegangen, und die Tests wurden gestoppt.",
+          "fact_ids": [
+            "273338018-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "speaker": "Felix",
+      "text": "Was passierte nach diesem Stopp?",
+      "fact_ids": [
+        "273338018-0068"
+      ],
+      "statements": [
+        {
+          "text": "Die Tests wurden gestoppt.",
+          "fact_ids": [
+            "273338018-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "speaker": "Lena",
+      "text": "Danach gab es eine Welle politischer Schuldzuweisungen. Verschiedene US-Senatoren verwiesen auf Robert McNamara, der die Beschaffung der Flugzeuge durchgesetzt hatte. Er war als Verteidigungsminister der Präsidenten John F. Kennedy und Lyndon B. Johnson ein wichtiger Funktionsträger in der Intensivierung der US-amerikanischen Verstrickung in den Vietnamkrieg.",
+      "fact_ids": [
+        "273338018-0070",
+        "268241991-0003"
+      ],
+      "statements": [
+        {
+          "text": "Es gab eine Welle politischer Schuldzuweisungen, wobei verschiedene US-Senatoren auf Robert McNamara verwiesen, der die Beschaffung der Flugzeuge durchgesetzt hatte.",
+          "fact_ids": [
+            "273338018-0070"
+          ]
+        },
+        {
+          "text": "Als Verteidigungsminister der US-Präsidenten John F. Kennedy und Lyndon B. Johnson war McNamara ein wichtiger Funktionsträger in der Intensivierung der US-amerikanischen Verstrickung in den Vietnamkrieg.",
+          "fact_ids": [
+            "268241991-0003"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "speaker": "Felix",
+      "text": "Gab es auch Probleme bei der Herstellung?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 40,
+      "speaker": "Lena",
+      "text": "Überprüfungen im Jahr neunzehnhundertneunundsechzig hatten ergeben, dass ein Vertragsnehmer Inspektoren bestochen hatte. Diese genehmigten dadurch unterdurchschnittliche Arbeit an strukturellen Flügel-Komponenten.",
+      "fact_ids": [
+        "273338018-0073"
+      ],
+      "statements": [
+        {
+          "text": "Überprüfungen im Jahre 1969 hatten ergeben, dass ein Vertragsnehmer Inspektoren bestochen hatte, sodass diese unterdurchschnittliche Arbeit an strukturellen Flügel-Komponenten genehmigten.",
+          "fact_ids": [
+            "273338018-0073"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "speaker": "Felix",
+      "text": "Wie lief es später über Vietnam?",
+      "fact_ids": [
+        "268241991-0003"
+      ],
+      "statements": [
+        {
+          "text": "Es gab einen Vietnamkrieg.",
+          "fact_ids": [
+            "268241991-0003"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "speaker": "Lena",
+      "text": "Über viertausend Kampfmissionen wurden mit den F-111A über Vietnam geflogen. Nur sechs Flugzeuge gingen dabei im Kampf verloren.",
+      "fact_ids": [
+        "273338018-0078"
+      ],
+      "statements": [
+        {
+          "text": "Über 4000 Kampfmissionen wurden mit den F-111A über Vietnam geflogen, wobei nur sechs Flugzeuge im Kampf verlorengingen.",
+          "fact_ids": [
+            "273338018-0078"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "speaker": "Felix",
+      "text": "Was zeigte sich mit der Zeit?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 44,
+      "speaker": "Lena",
+      "text": "Eine F-111 konnte die Bombenlast von vier McDonnell Douglas F-4 tragen. Deshalb zeigte sich langsam der Wert der neuen Flugzeuge.",
+      "fact_ids": [
+        "273338018-0077"
+      ],
+      "statements": [
+        {
+          "text": "Da eine F-111 die Bombenlast von vier McDonnell Douglas F-4 tragen konnte, zeigte sich langsam der Wert der neuen Flugzeuge.",
+          "fact_ids": [
+            "273338018-0077"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "speaker": "Felix",
+      "text": "Jetzt zur Technik. Wie funktionierten die Schwenkflügel?",
+      "fact_ids": [
+        "273338018-0008"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111 hatte Schwenkflügel.",
+          "fact_ids": [
+            "273338018-0008"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "speaker": "Lena",
+      "text": "Die Schulterdecker-Flügel waren an zwei großen Drehlagern befestigt. Bei einer mäßigen Pfeilung von sechzehn Grad erzielte das Flugzeug maximalen Auftrieb und minimale Start- und Landegeschwindigkeiten. Mit fünfunddreißig Grad Pfeilung konnte es eine hohe Unterschall-Marschgeschwindigkeit einhalten. Wurden die Flügel bis auf zweiundsiebzig Komma fünf Grad gepfeilt, erreichte es seine hohe Endgeschwindigkeit von Mach zwei Komma vier.",
+      "fact_ids": [
+        "273338018-0034"
+      ],
+      "statements": [
+        {
+          "text": "Die Schulterdecker-Flügel waren an zwei großen Drehlagern befestigt, die es dem Flugzeug ermöglichten, mit 16 Grad Pfeilung maximalen Auftrieb und minimale Start- und Landegeschwindigkeiten zu erzielen, mit 35 Grad Pfeilung eine hohe Unterschall-Marschgeschwindigkeit einzuhalten oder die Flügel bis auf 72,5 Grad zu pfeilen, um die hohe Endgeschwindigkeit von Mach 2,4 zu erreichen.",
+          "fact_ids": [
+            "273338018-0034"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "speaker": "Felix",
+      "text": "Wie groß und schwer war die Maschine eigentlich?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 48,
+      "speaker": "Lena",
+      "text": "Aus dem Entwurf wurde ein Flugzeug mit zwanzig Tonnen Leergewicht und einem maximalen Startgewicht von fast fünfzig Tonnen. Angetrieben wurde es von zwei Pratt & Whitney TF-30 Turbofans der Achtzig-Kilonewton-Klasse. Das Cockpit bot Platz für zwei nebeneinander sitzende Besatzungsmitglieder.",
+      "fact_ids": [
+        "273338018-0033"
+      ],
+      "statements": [
+        {
+          "text": "Aus dem Entwurf wurde ein Flugzeug mit 20 Tonnen Leergewicht und einem maximalen Startgewicht von fast 50 Tonnen, angetrieben von zwei Pratt & Whitney TF-30 Turbofans der 80-kN-Klasse, mit einem Cockpit für zwei nebeneinander sitzende Besatzungsmitglieder.",
+          "fact_ids": [
+            "273338018-0033"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "speaker": "Felix",
+      "text": "Und was kam danach? Gab es nach der F-111 noch weitere Flugzeuge?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 50,
+      "speaker": "Lena",
+      "text": "Nach der F-111 folgten verschiedene andere Typen. Darunter waren die sowjetischen Suchoi Su-17 im Jahr neunzehnhundertsechsundsechzig und die MiG-23 im Jahr neunzehnhundertsiebenundsechzig. Dazu kamen der amerikanische Marine-Jäger Grumman F-14 neunzehnhundertsiebzig, der Rockwell-B-1-Bomber neunzehnhundertvierundsiebzig und der europäische Panavia Tornado ebenfalls neunzehnhundertvierundsiebzig. Der Bomber Tupolew Tu-160 folgte neunzehnhunderteinundachtzig.",
+      "fact_ids": [
+        "273338018-0038"
+      ],
+      "statements": [
+        {
+          "text": "Nach der F-111 folgten verschiedene andere Typen, darunter die sowjetischen Suchoi Su-17 (1966) und MiG-23 (1967).",
+          "fact_ids": [
+            "273338018-0038"
+          ]
+        },
+        {
+          "text": "Außerdem folgten der amerikanische Marine-Jäger Grumman F-14 (1970), der Rockwell-B-1-Bomber (1974) und der europäische Panavia Tornado (1974).",
+          "fact_ids": [
+            "273338018-0038"
+          ]
+        },
+        {
+          "text": "Der Bomber Tupolew Tu-160 folgte 1981.",
+          "fact_ids": [
+            "273338018-0038"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "speaker": "Felix",
+      "text": "Gab es noch weitere Besonderheiten an der F-111?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 52,
+      "speaker": "Lena",
+      "text": "Der Auslass des Fuel-Dump-Systems befand sich zwischen den Triebwerken. Über dieses System wurde Treibstoff abgelassen.",
+      "fact_ids": [
+        "273338018-0039",
+        "273338018-0040"
+      ],
+      "statements": [
+        {
+          "text": "Eine Besonderheit der F-111 war, dass sich der Auslass des Fuel-Dump-Systems zwischen den Triebwerken befand.",
+          "fact_ids": [
+            "273338018-0039"
+          ]
+        },
+        {
+          "text": "Über diesen Auslass konnte Treibstoff abgelassen werden.",
+          "fact_ids": [
+            "273338018-0040"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "speaker": "Felix",
+      "text": "Was bedeutete das in der Praxis?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 54,
+      "speaker": "Lena",
+      "text": "Wurde darüber Treibstoff abgelassen und gleichzeitig der Nachbrenner betrieben, entzündete sich der ausgetretene Treibstoff. Das Flugzeug zog dann eine mehrere Meter lange Flamme nach sich.",
+      "fact_ids": [
+        "273338018-0040"
+      ],
+      "statements": [
+        {
+          "text": "Wurde hierüber Treibstoff abgelassen und gleichzeitig der Nachbrenner betrieben, so entzündete sich der ausgetretene Treibstoff, und das Flugzeug zog eine mehrere Meter lange Flamme nach sich.",
+          "fact_ids": [
+            "273338018-0040"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "speaker": "Felix",
+      "text": "Was ist ein Nachbrenner überhaupt?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 56,
+      "speaker": "Lena",
+      "text": "Die meisten Überschallflugzeuge sind auf Nachbrenner angewiesen, um im Horizontalflug höhere Geschwindigkeiten als Mach eins zu erreichen. Der Kraftstoffverbrauch liegt beim Nachbrennerbetrieb bis zum Faktor zehn über dem normalen Verbrauch des Triebwerks. Deshalb wird er nur in besonderen Situationen zugeschaltet, wenn kurzfristig mehr Schub benötigt wird.",
+      "fact_ids": [
+        "268243697-0008",
+        "268243697-0005"
+      ],
+      "statements": [
+        {
+          "text": "Die meisten Überschallflugzeuge sind auf Nachbrenner angewiesen, um im Horizontalflug höhere Geschwindigkeiten als Mach 1 zu erreichen.",
+          "fact_ids": [
+            "268243697-0008"
+          ]
+        },
+        {
+          "text": "Da der Kraftstoffverbrauch beim Nachbrennerbetrieb bis zum Faktor 10 über dem normalen Verbrauch des Triebwerks liegt, wird er nur in besonderen Situationen zugeschaltet, wenn kurzfristig mehr Schub benötigt wird.",
+          "fact_ids": [
+            "268243697-0005"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "speaker": "Felix",
+      "text": "Wie war die F-111 bewaffnet?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 58,
+      "speaker": "Lena",
+      "text": "Zur Selbstverteidigung waren zwei AIM-9 Sidewinder die einzigen Luft-Luft-Raketen, die die F-111 mitführen konnte.",
+      "fact_ids": [
+        "273338018-0172"
+      ],
+      "statements": [
+        {
+          "text": "Letztendlich waren zwei AIM-9 Sidewinder die einzigen Luft-Luft-Raketen, die von der F-111 zur Selbstverteidigung mitgeführt werden konnten.",
+          "fact_ids": [
+            "273338018-0172"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "speaker": "Felix",
+      "text": "Gab es beim Mitführen dieser Raketen etwas Besonderes?",
+      "fact_ids": [
+        "273338018-0172"
+      ],
+      "statements": [
+        {
+          "text": "Zwei AIM-9 Sidewinder waren die einzigen Luft-Luft-Raketen, die die F-111 zur Selbstverteidigung mitführen konnte.",
+          "fact_ids": [
+            "273338018-0172"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "speaker": "Lena",
+      "text": "General Dynamics erprobte auch das Mitführen der Sidewinder im internen Waffenschacht. Die Air Force übernahm das nicht.",
+      "fact_ids": [
+        "273338018-0173"
+      ],
+      "statements": [
+        {
+          "text": "General Dynamics erprobte auch das Mitführen der Sidewinder im internen Waffenschacht, was die Air Force aber nicht übernahm.",
+          "fact_ids": [
+            "273338018-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "speaker": "Felix",
+      "text": "Wofür wurde der Waffenschacht dann genutzt?",
+      "fact_ids": [
+        "273338018-0173"
+      ],
+      "statements": [
+        {
+          "text": "General Dynamics erprobte das Mitführen der Sidewinder im internen Waffenschacht, die Air Force übernahm das nicht.",
+          "fact_ids": [
+            "273338018-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "speaker": "Lena",
+      "text": "Die AIM-54 Phoenix kam auf der F-111 nie zum Einsatz. Der Waffenschacht wurde stattdessen primär für Zusatzbehälter und Treibstofftanks verwendet.",
+      "fact_ids": [
+        "273338018-0170"
+      ],
+      "statements": [
+        {
+          "text": "Die Phoenix kam auf der F-111 nie zum Einsatz, der Waffenschacht wurde stattdessen primär für Zusatzbehälter und Treibstofftanks verwendet.",
+          "fact_ids": [
+            "273338018-0170"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "speaker": "Felix",
+      "text": "Hatte die F-111 auch eine Bordkanone?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 64,
+      "speaker": "Lena",
+      "text": "Das M61-Vulcan-Geschütz war nicht wie bei vielen anderen Modellen fest installiert. Es konnte optional im Waffenschacht mitgeführt werden.",
+      "fact_ids": [
+        "273338018-0175"
+      ],
+      "statements": [
+        {
+          "text": "Das M61-Vulcan-Geschütz war nicht wie bei vielen anderen Modellen fest installiert, sondern konnte optional im Waffenschacht mitgeführt werden.",
+          "fact_ids": [
+            "273338018-0175"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "speaker": "Felix",
+      "text": "Spannend. Kommen wir zur Elektronik. Welche Radargeräte gab es an Bord?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 66,
+      "speaker": "Lena",
+      "text": "Die F-111A verfügte über zwei Radargeräte, das AN/APQ-110 und das AN/APQ-113. Das AN/APQ-113 war für die Erfassung von Boden- und Luftzielen zuständig.",
+      "fact_ids": [
+        "273338018-0043"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111A verfügte über zwei Radargeräte, das AN/APQ-110 und das AN/APQ-113, wobei das AN/APQ-113 für die Erfassung von Boden- und Luftzielen zuständig war.",
+          "fact_ids": [
+            "273338018-0043"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "speaker": "Felix",
+      "text": "Wie arbeitete das AN/APQ-113?",
+      "fact_ids": [
+        "273338018-0043"
+      ],
+      "statements": [
+        {
+          "text": "Das AN/APQ-113 war bei der F-111A für die Erfassung von Boden- und Luftzielen zuständig.",
+          "fact_ids": [
+            "273338018-0043"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "speaker": "Lena",
+      "text": "Das AN/APQ-113 war vollständig analog aufgebaut. Es besaß eine Parabol-Antenne. Damit strahlte es Radarsignale im Frequenzbereich zwischen zehn und zwanzig Gigahertz ab.",
+      "fact_ids": [
+        "273338018-0044"
+      ],
+      "statements": [
+        {
+          "text": "Das AN/APQ-113 war vollständig analog aufgebaut und besaß eine Parabol-Antenne, mit der es Radarsignale im Frequenzbereich zwischen 10 und 20 GHz abstrahlte.",
+          "fact_ids": [
+            "273338018-0044"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "speaker": "Felix",
+      "text": "Spannend! Und was gibt es bei der F-111 sonst noch zu entdecken?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 70,
+      "speaker": "Lena",
+      "text": "Die F-111E wurde noch vor dem D-Modell ausgeliefert.",
+      "fact_ids": [
+        "273338018-0102"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111E wurde noch vor dem D-Modell ausgeliefert.",
+          "fact_ids": [
+            "273338018-0102"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "speaker": "Felix",
+      "text": "Und was war mit dem D-Modell?",
+      "fact_ids": [
+        "273338018-0102"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111E wurde noch vor dem D-Modell ausgeliefert.",
+          "fact_ids": [
+            "273338018-0102"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "speaker": "Lena",
+      "text": "Die technischen Probleme mit dem Avionik-Paket konnten während der gesamten Dienstzeit nie ganz behoben werden. Deshalb hatte die D-Variante die geringste Einsatzbereitschaft aller in Dienst gestellten F-111 Muster.",
+      "fact_ids": [
+        "273338018-0098"
+      ],
+      "statements": [
+        {
+          "text": "Die technischen Probleme mit dem Avionik-Paket konnten während der gesamten Dienstzeit nie ganz behoben werden, weshalb die D-Variante die geringste Einsatzbereitschaft aller in Dienst gestellten F-111 Muster hatte.",
+          "fact_ids": [
+            "273338018-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "speaker": "Felix",
+      "text": "Wie sah die Radaranlage der D-Version aus?",
+      "fact_ids": [
+        "273338018-0098"
+      ],
+      "statements": [
+        {
+          "text": "Es gab eine D-Variante der F-111, deren Avionik-Paket Probleme bereitete.",
+          "fact_ids": [
+            "273338018-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "speaker": "Lena",
+      "text": "Die Radaranlage der D-Version war auch für den Einsatz der AIM-7 Sparrow ausgelegt. Diese radargesteuerte Lenkwaffe wurde allerdings nie bei einer F-111 eingebaut.",
+      "fact_ids": [
+        "273338018-0171"
+      ],
+      "statements": [
+        {
+          "text": "Die Radaranlage der D-Version war auch für den Einsatz der AIM-7 Sparrow ausgelegt, allerdings wurde diese radargesteuerte Lenkwaffe nie bei einer F-111 eingebaut.",
+          "fact_ids": [
+            "273338018-0171"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "speaker": "Felix",
+      "text": "Und wie ging es mit den Varianten weiter?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 76,
+      "speaker": "Lena",
+      "text": "Paradoxerweise war die F-111F die erste und einzige Version, die die ursprünglichen Anforderungen des TFX-Programms tatsächlich erfüllen konnte.",
+      "fact_ids": [
+        "273338018-0107"
+      ],
+      "statements": [
+        {
+          "text": "Paradoxerweise war die F-111F die erste und einzige Version, die die ursprünglichen Anforderungen des TFX-Programms tatsächlich erfüllen konnte.",
+          "fact_ids": [
+            "273338018-0107"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "speaker": "Felix",
+      "text": "Das ist wirklich paradox. Wo kam die F-111F zum Einsatz?",
+      "fact_ids": [
+        "273338018-0107"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111F war die erste und einzige Version, die die ursprünglichen Anforderungen des TFX-Programms tatsächlich erfüllen konnte.",
+          "fact_ids": [
+            "273338018-0107"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "speaker": "Lena",
+      "text": "Von den achtzehn im Einsatz befindlichen F-111F-Kampfflugzeugen warfen nur vier Maschinen ihre Bomben erfolgreich über ihren Zielen in und um Tripolis ab.",
+      "fact_ids": [
+        "273338018-0142"
+      ],
+      "statements": [
+        {
+          "text": "Von den 18 im Einsatz befindlichen F-111F-Kampfflugzeugen warfen nur vier Maschinen ihre Bomben erfolgreich über ihren Zielen in und um Tripolis ab.",
+          "fact_ids": [
+            "273338018-0142"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "speaker": "Felix",
+      "text": "Was wurde bei diesem Einsatz getroffen?",
+      "fact_ids": [
+        "273338018-0142"
+      ],
+      "statements": [
+        {
+          "text": "Bei dem Einsatz in und um Tripolis warfen von 18 F-111F nur vier ihre Bomben erfolgreich über ihren Zielen ab.",
+          "fact_ids": [
+            "273338018-0142"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "speaker": "Lena",
+      "text": "Drei Frachtflugzeuge vom Typ Iljuschin Il-76 Candid wurden zerstört und drei weitere beschädigt.",
+      "fact_ids": [
+        "273338018-0148"
+      ],
+      "statements": [
+        {
+          "text": "Drei Frachtflugzeuge vom Typ Iljuschin Il-76 Candid wurden zerstört und drei weitere beschädigt.",
+          "fact_ids": [
+            "273338018-0148"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "speaker": "Felix",
+      "text": "Wurden noch andere Flugzeuge getroffen?",
+      "fact_ids": [
+        "273338018-0148"
+      ],
+      "statements": [
+        {
+          "text": "Drei Frachtflugzeuge vom Typ Iljuschin Il-76 Candid wurden zerstört und drei weitere beschädigt.",
+          "fact_ids": [
+            "273338018-0148"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "speaker": "Lena",
+      "text": "Ein libysches Passagierflugzeug vom Typ Boeing 727 und ein Militär-Transportflugzeug vom Typ Fiat G.222 wurden ebenfalls am Boden getroffen.",
+      "fact_ids": [
+        "273338018-0149"
+      ],
+      "statements": [
+        {
+          "text": "Ein libysches Passagierflugzeug vom Typ Boeing 727 und ein Militär-Transportflugzeug vom Typ Fiat G.222 wurden ebenfalls am Boden getroffen.",
+          "fact_ids": [
+            "273338018-0149"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "speaker": "Felix",
+      "text": "Und was ist sonst noch bei dem Angriff passiert?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 84,
+      "speaker": "Lena",
+      "text": "Nach libyschen Angaben fielen den Bombardierungen sechsunddreißig weitere Libyer zum Opfer. Außerdem entstanden Sachschäden an den Botschaften von Österreich, der Schweiz, Finnland, Frankreich und des Iran. Ein weiteres Ziel der F-111 war der Flughafen von Tripolis. Er wurde mit fallverzögerten Bomben vom Typ BSU-49 und Clusterbomben vom Typ CBU Rockeye Mark zwanzig bekämpft.",
+      "fact_ids": [
+        "273338018-0147"
+      ],
+      "statements": [
+        {
+          "text": "Nach libyschen Angaben fielen den Bombardierungen sechsunddreißig weitere Libyer zum Opfer.",
+          "fact_ids": [
+            "273338018-0147"
+          ]
+        },
+        {
+          "text": "Außerdem entstanden Sachschäden an den Botschaften von Österreich, der Schweiz, Finnland, Frankreich und des Iran.",
+          "fact_ids": [
+            "273338018-0147"
+          ]
+        },
+        {
+          "text": "Ein weiteres Ziel der F-111 war der Flughafen von Tripolis, der mit fallverzögerten Bomben vom Typ BSU-49 und Clusterbomben vom Typ CBU Rockeye Mark zwanzig bekämpft wurde.",
+          "fact_ids": [
+            "273338018-0147"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "speaker": "Felix",
+      "text": "Gab es weitere Einschläge?",
+      "fact_ids": [
+        "273338018-0147"
+      ],
+      "statements": [
+        {
+          "text": "Es entstanden Sachschäden an mehreren Botschaften, und der Flughafen von Tripolis wurde bekämpft.",
+          "fact_ids": [
+            "273338018-0147"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "speaker": "Lena",
+      "text": "In der Nähe der Residenz von Muammar al-Gaddafi schlug eine Bombe ein. Sie verletzte den Diktator an der Schulter sowie zwei seiner Söhne.",
+      "fact_ids": [
+        "273338018-0145"
+      ],
+      "statements": [
+        {
+          "text": "In der Nähe der Residenz von Muammar al-Gaddafi schlug eine Bombe ein und verletzte den Diktator an der Schulter sowie zwei seiner Söhne.",
+          "fact_ids": [
+            "273338018-0145"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "speaker": "Felix",
+      "text": "Gab es dabei noch weitere Opfer?",
+      "fact_ids": [
+        "273338018-0145"
+      ],
+      "statements": [
+        {
+          "text": "In der Nähe der Residenz von Muammar al-Gaddafi schlug eine Bombe ein und verletzte den Diktator und zwei seiner Söhne.",
+          "fact_ids": [
+            "273338018-0145"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "speaker": "Lena",
+      "text": "Angeblich wurde eine fünfzehn Monate alte Adoptiv-Tochter Gaddafis namens Hanna bei dem Angriff getötet.",
+      "fact_ids": [
+        "273338018-0146"
+      ],
+      "statements": [
+        {
+          "text": "Angeblich wurde eine 15 Monate alte Adoptiv-Tochter Gaddafis namens Hanna bei dem Angriff getötet.",
+          "fact_ids": [
+            "273338018-0146"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "speaker": "Felix",
+      "text": "Das ist erschütternd. Was ist bei diesem Einsatz noch passiert?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 90,
+      "speaker": "Lena",
+      "text": "Die Leiche des Piloten Ribas-Dominicci wurde von libyschen Sicherheitskräften aufgefunden.",
+      "fact_ids": [
+        "273338018-0138"
+      ],
+      "statements": [
+        {
+          "text": "Die Leiche des Piloten Ribas-Dominicci wurde von libyschen Sicherheitskräften aufgefunden.",
+          "fact_ids": [
+            "273338018-0138"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "speaker": "Felix",
+      "text": "Was geschah danach mit seinen sterblichen Überresten?",
+      "fact_ids": [
+        "273338018-0138"
+      ],
+      "statements": [
+        {
+          "text": "Die Leiche des Piloten Ribas-Dominicci wurde von libyschen Sicherheitskräften aufgefunden.",
+          "fact_ids": [
+            "273338018-0138"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "speaker": "Lena",
+      "text": "Die sterblichen Überreste von Ribas-Dominicci wurden auf Vermittlung des Vatikans neunzehnhundertneunundachtzig in die USA überführt.",
+      "fact_ids": [
+        "273338018-0139"
+      ],
+      "statements": [
+        {
+          "text": "Die sterblichen Überreste von Ribas-Dominicci wurden auf Vermittlung des Vatikans 1989 in die USA überführt.",
+          "fact_ids": [
+            "273338018-0139"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "speaker": "Felix",
+      "text": "Das ist ein ernstes Thema. Gab es an der F-111 noch etwas Ungewöhnliches?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 94,
+      "speaker": "Lena",
+      "text": "Ja. Die Cockpitsektion der F-111 war als Druckkammer konzipiert. Die Besatzung hätte darin auch ohne Druckanzüge oder Sauerstoffmasken überleben können.",
+      "fact_ids": [
+        "273338018-0062"
+      ],
+      "statements": [
+        {
+          "text": "Die Cockpitsektion der F-111 war als Druckkammer konzipiert, sodass die Besatzung darin auch ohne Druckanzüge oder Sauerstoffmasken hätte überleben können.",
+          "fact_ids": [
+            "273338018-0062"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "speaker": "Felix",
+      "text": "Welchen Vorteil hatte das?",
+      "fact_ids": [
+        "273338018-0062"
+      ],
+      "statements": [
+        {
+          "text": "Die Cockpitsektion war als Druckkammer konzipiert.",
+          "fact_ids": [
+            "273338018-0062"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "speaker": "Lena",
+      "text": "Der Vorteil dieser Lösung war der bessere Komfort für die Besatzung während des Fluges. Das Cockpit war geräumig und hatte bequemere Sitze als normale Schleudersitze.",
+      "fact_ids": [
+        "273338018-0063"
+      ],
+      "statements": [
+        {
+          "text": "Der Vorteil der Druckkammer-Lösung war der bessere Komfort für die Besatzung während des Fluges im geräumigen Cockpit mit bequemeren Sitzen verglichen mit normalen Schleudersitzen.",
+          "fact_ids": [
+            "273338018-0063"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "speaker": "Felix",
+      "text": "Gab es eine Möglichkeit, das Flugzeug zu verlassen?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 98,
+      "speaker": "Lena",
+      "text": "Die Rettungskapsel der F-111 konnte bei null Meter Höhe und null Knoten Geschwindigkeit ausgelöst werden. Sie schwebte an einem Fallschirm von einundzwanzig Metern Durchmesser zu Boden.",
+      "fact_ids": [
+        "273338018-0058"
+      ],
+      "statements": [
+        {
+          "text": "Die Rettungskapsel konnte bei 0 m Höhe und 0 Knoten Geschwindigkeit ausgelöst werden und schwebte an einem Fallschirm von 21 Metern Durchmesser zu Boden.",
+          "fact_ids": [
+            "273338018-0058"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "speaker": "Felix",
+      "text": "Was passierte bei der Landung der Kapsel?",
+      "fact_ids": [
+        "273338018-0058"
+      ],
+      "statements": [
+        {
+          "text": "Die Rettungskapsel schwebte an einem Fallschirm zu Boden.",
+          "fact_ids": [
+            "273338018-0058"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "speaker": "Lena",
+      "text": "Der Aufprall der Rettungskapsel wurde durch sechs Luftkissen unter und zwei über der Kanzel gedämpft.",
+      "fact_ids": [
+        "273338018-0059"
+      ],
+      "statements": [
+        {
+          "text": "Der Aufprall der Rettungskapsel wurde durch sechs Luftkissen unter und zwei über der Kanzel gedämpft.",
+          "fact_ids": [
+            "273338018-0059"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "speaker": "Felix",
+      "text": "Gab es noch weitere Vorrichtungen?",
+      "fact_ids": [
+        "273338018-0059"
+      ],
+      "statements": [
+        {
+          "text": "Es gab Luftkissen, die den Aufprall dämpften.",
+          "fact_ids": [
+            "273338018-0059"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "speaker": "Lena",
+      "text": "Bei einer Wasserlandung konnten weitere Luftkissen aktiviert werden. Dadurch wurde aus der Cockpitsektion ein Rettungsboot.",
+      "fact_ids": [
+        "273338018-0061"
+      ],
+      "statements": [
+        {
+          "text": "Bei einer Wasserlandung konnten weitere Luftkissen aktiviert werden, wodurch aus der Cockpitsektion ein Rettungsboot wurde.",
+          "fact_ids": [
+            "273338018-0061"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "speaker": "Felix",
+      "text": "Das ist beeindruckend. Wechseln wir das Thema: Taucht die F-111 auch in der Kultur auf?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 104,
+      "speaker": "Lena",
+      "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+      "fact_ids": [
+        "273338018-0235"
+      ],
+      "statements": [
+        {
+          "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+          "fact_ids": [
+            "273338018-0235"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "speaker": "Felix",
+      "text": "Taucht sie noch an anderer Stelle auf?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 106,
+      "speaker": "Lena",
+      "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+      "fact_ids": [
+        "273338018-0236"
+      ],
+      "statements": [
+        {
+          "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+          "fact_ids": [
+            "273338018-0236"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "speaker": "Felix",
+      "text": "Das ist verblüffend! Gab es eigentlich noch andere Flugzeugentwürfe für die Navy?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 108,
+      "speaker": "Lena",
+      "text": "Ja, die Douglas F6D Missileer. Sie wurde auf Grund einer Ausschreibung der US Navy von neunzehnhundertneunundfünfzig entworfen, gebaut wurde sie nie. Douglas entwickelte die F6D Missileer für die US Navy als Luftverteidigungsjäger. Mit dem Ende der Eisenhower-Regierung im Dezember neunzehnhundertsechzig wurde sie aufgegeben.",
+      "fact_ids": [
+        "245440872-0008",
+        "273338018-0017"
+      ],
+      "statements": [
+        {
+          "text": "Die Douglas F6D Missileer wurde nie gebaut; sie wurde auf Grund einer Ausschreibung der US Navy von 1959 entworfen.",
+          "fact_ids": [
+            "245440872-0008"
+          ]
+        },
+        {
+          "text": "Douglas entwickelte die F6D Missileer für die US Navy als Luftverteidigungsjäger.",
+          "fact_ids": [
+            "273338018-0017"
+          ]
+        },
+        {
+          "text": "Die F6D Missileer wurde mit dem Ende der Eisenhower-Regierung im Dezember 1960 aufgegeben.",
+          "fact_ids": [
+            "273338018-0017"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "speaker": "Felix",
+      "text": "Wie wurde die F6D gesehen?",
+      "fact_ids": [
+        "273338018-0017"
+      ],
+      "statements": [
+        {
+          "text": "Die F6D wurde als Luftverteidigungsjäger für die Navy entwickelt.",
+          "fact_ids": [
+            "273338018-0017"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "speaker": "Lena",
+      "text": "Die F6D wurde eher als Schritt rückwärts gegenüber der F-4 gesehen. Die F6D sollte die F-4 eigentlich ersetzen.",
+      "fact_ids": [
+        "273338018-0018"
+      ],
+      "statements": [
+        {
+          "text": "Die F6D wurde eher als Schritt rückwärts gegenüber der F-4 gesehen, die sie eigentlich ersetzen sollte.",
+          "fact_ids": [
+            "273338018-0018"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "speaker": "Felix",
+      "text": "Und wie ging es bei der Navy danach weiter?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 112,
+      "speaker": "Lena",
+      "text": "Die primären Aufgaben der Grumman F-14 bei der US Navy waren die eines Luftüberlegenheitsjägers und Aufklärers. Dazu kam die Flottenverteidigung.",
+      "fact_ids": [
+        "271134732-0008"
+      ],
+      "statements": [
+        {
+          "text": "Die primären Aufgaben der Grumman F-14 bei der US Navy waren die eines Luftüberlegenheitsjägers, Aufklärers und die Flottenverteidigung.",
+          "fact_ids": [
+            "271134732-0008"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "speaker": "Felix",
+      "text": "Zurück zur F-111, dem Kampfflugzeug aus dem Kalten Krieg: Wie lange war sie eigentlich im Einsatz?",
+      "fact_ids": [
+        "273338018-0007"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111 war ein Kampfflugzeug in der Zeit des Kalten Krieges.",
+          "fact_ids": [
+            "273338018-0007"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "speaker": "Lena",
+      "text": "Die F-111 diente von neunzehnhundertsiebenundsechzig bis neunzehnhundertachtundneunzig in der US Air Force.",
+      "fact_ids": [
+        "273338018-0042"
+      ],
+      "statements": [
+        {
+          "text": "Die F-111 diente von 1967 bis 1998 in der US Air Force.",
+          "fact_ids": [
+            "273338018-0042"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "speaker": "Felix",
+      "text": "Wie viele Maschinen wurden insgesamt gebaut?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 116,
+      "speaker": "Lena",
+      "text": "Ursprünglich geplant waren zweihundertdreiundsechzig Flugzeuge. Gebaut wurden nur sechsundsiebzig Stück. Die ersten Serien-Flugzeuge wurden neunzehnhundertachtundsechzig ausgeliefert.",
+      "fact_ids": [
+        "273338018-0118"
+      ],
+      "statements": [
+        {
+          "text": "Von den ursprünglich geplanten 263 Flugzeugen wurden nur 76 Stück gebaut, und die ersten Serien-Flugzeuge wurden 1968 ausgeliefert.",
+          "fact_ids": [
+            "273338018-0118"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "speaker": "Felix",
+      "text": "Kannst du uns zum Schluss das Wichtigste noch einmal zusammenfassen?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 118,
+      "speaker": "Lena",
+      "text": "Gern. Das F im Namen steht für Fighter, doch die F-111 war tatsächlich ein Bomber. Sie war das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln. Ihre Cockpitsektion war als Druckkammer konzipiert, und die Rettungskapsel schwebte an einem Fallschirm von einundzwanzig Metern Durchmesser zu Boden. James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art. Das Geräusch der F-111 im Vorbeiflug ist außerdem auf der Voyager Golden Record zu hören. Von den ursprünglich geplanten zweihundertdreiundsechzig Flugzeugen wurden nur sechsundsiebzig gebaut. Die F-111 diente von neunzehnhundertsiebenundsechzig bis neunzehnhundertachtundneunzig in der US Air Force.",
+      "fact_ids": [
+        "273338018-0035",
+        "273338018-0008",
+        "273338018-0062",
+        "273338018-0058",
+        "273338018-0235",
+        "273338018-0236",
+        "273338018-0118",
+        "273338018-0042"
+      ],
+      "statements": [
+        {
+          "text": "Das F im Namen steht für Fighter, doch die F-111 war tatsächlich ein Bomber.",
+          "fact_ids": [
+            "273338018-0035"
+          ]
+        },
+        {
+          "text": "Die F-111 war das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln.",
+          "fact_ids": [
+            "273338018-0008"
+          ]
+        },
+        {
+          "text": "Die Cockpitsektion war als Druckkammer konzipiert.",
+          "fact_ids": [
+            "273338018-0062"
+          ]
+        },
+        {
+          "text": "Die Rettungskapsel schwebte an einem Fallschirm von 21 Metern Durchmesser zu Boden.",
+          "fact_ids": [
+            "273338018-0058"
+          ]
+        },
+        {
+          "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+          "fact_ids": [
+            "273338018-0235"
+          ]
+        },
+        {
+          "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+          "fact_ids": [
+            "273338018-0236"
+          ]
+        },
+        {
+          "text": "Von den ursprünglich geplanten 263 Flugzeugen wurden nur 76 Stück gebaut.",
+          "fact_ids": [
+            "273338018-0118"
+          ]
+        },
+        {
+          "text": "Die F-111 diente von 1967 bis 1998 in der US Air Force.",
+          "fact_ids": [
+            "273338018-0042"
+          ]
+        }
+      ]
+    }
+  ],
+  "problems": [],
+  "used_fact_ids": [
+    "273338018-0007",
+    "273338018-0008",
+    "273338018-0035",
+    "273338018-0009",
+    "273338018-0010",
+    "273338018-0161",
+    "273338018-0162",
+    "273338018-0150",
+    "273338018-0013",
+    "273338018-0160",
+    "273338018-0014",
+    "273338018-0015",
+    "273338018-0019",
+    "273338018-0023",
+    "273338018-0022",
+    "273338018-0024",
+    "273338018-0030",
+    "273338018-0086",
+    "273338018-0087",
+    "273338018-0091",
+    "273338018-0089",
+    "273338018-0090",
+    "271134732-0012",
+    "273338018-0068",
+    "273338018-0070",
+    "268241991-0003",
+    "273338018-0073",
+    "273338018-0078",
+    "273338018-0077",
+    "273338018-0034",
+    "273338018-0033",
+    "273338018-0038",
+    "273338018-0039",
+    "273338018-0040",
+    "268243697-0008",
+    "268243697-0005",
+    "273338018-0172",
+    "273338018-0173",
+    "273338018-0170",
+    "273338018-0175",
+    "273338018-0043",
+    "273338018-0044",
+    "273338018-0102",
+    "273338018-0098",
+    "273338018-0171",
+    "273338018-0107",
+    "273338018-0142",
+    "273338018-0148",
+    "273338018-0149",
+    "273338018-0147",
+    "273338018-0145",
+    "273338018-0146",
+    "273338018-0138",
+    "273338018-0139",
+    "273338018-0062",
+    "273338018-0063",
+    "273338018-0058",
+    "273338018-0059",
+    "273338018-0061",
+    "273338018-0235",
+    "273338018-0236",
+    "245440872-0008",
+    "273338018-0017",
+    "273338018-0018",
+    "271134732-0008",
+    "273338018-0042",
+    "273338018-0118"
+  ],
+  "conversation": 3,
+  "regenerations": [
+    {
+      "conversation": 1,
+      "turn_index": 9,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0010 wurde schon in Redebeitrag 6 und 7 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 9,
+        "speaker": "Felix",
+        "text": "Und in Australien? Wie war es dort?",
+        "fact_ids": [
+          "273338018-0010"
+        ],
+        "statements": [
+          {
+            "text": "Die Royal Australian Air Force war Exportkunde der F-111.",
+            "fact_ids": [
+              "273338018-0010"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 10,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 10,
+        "speaker": "Lena",
+        "text": "Die australische Regierung bestellte neunzehnhundertdreiundsechzig vierundzwanzig F-111. Sie sollten die vorhandenen taktischen Bomber ersetzen. Die RAAF flog das Muster von neunzehnhundertdreiundsiebzig bis zweitausendzehn.",
+        "fact_ids": [
+          "273338018-0150",
+          "273338018-0013"
+        ],
+        "statements": [
+          {
+            "text": "1963 bestellte die australische Regierung 24 F-111, um damit ihre vorhandenen taktischen Bomber zu ersetzen.",
+            "fact_ids": [
+              "273338018-0150"
+            ]
+          },
+          {
+            "text": "Die RAAF flog das Muster von 1973 bis 2010.",
+            "fact_ids": [
+              "273338018-0013"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 21,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0022 wurde schon in Redebeitrag 18 und 19 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 21,
+        "speaker": "Felix",
+        "text": "Was bedeutete ein gemeinsames Flugzeug für die Navy?",
+        "fact_ids": [
+          "273338018-0022"
+        ],
+        "statements": [
+          {
+            "text": "Das Flugzeug sollte für Air Force und Navy gelten.",
+            "fact_ids": [
+              "273338018-0022"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 22,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 22,
+        "speaker": "Lena",
+        "text": "Für die US Navy bedeutete die Tendenz zu immer größeren, stärkeren Jägern ein Problem. Die damalige Generation von Marinejägern war schon nur noch schwer zur Landung auf dem Deck eines Flugzeugträgers fähig. Ein noch größeres und schnelleres Flugzeug würde noch schwieriger sein.",
+        "fact_ids": [
+          "273338018-0030"
+        ],
+        "statements": [
+          {
+            "text": "Für die US Navy bedeutete die Tendenz zu immer größeren, stärkeren Jägern ein Problem: Die damalige Generation von Marinejägern war bereits nur noch schwer zur Landung auf dem Deck eines Flugzeugträgers fähig; ein nochmals größeres und schnelleres Flugzeug würde noch schwieriger sein.",
+            "fact_ids": [
+              "273338018-0030"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 23,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0022 wurde schon in Redebeitrag 18, 19 und 21 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 23,
+        "speaker": "Felix",
+        "text": "Wie ging es mit dem Entwurf für die Navy weiter?",
+        "fact_ids": [
+          "273338018-0022"
+        ],
+        "statements": [
+          {
+            "text": "Der gemeinsame Entwurf sollte auch die Navy abdecken.",
+            "fact_ids": [
+              "273338018-0022"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 24,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 24,
+        "speaker": "Lena",
+        "text": "Die F-111B war für den Trägereinsatz stark übergewichtig, untermotorisiert, und es mangelte ihr an Reichweite.",
+        "fact_ids": [
+          "273338018-0086"
+        ],
+        "statements": [
+          {
+            "text": "Die F-111B war für den Trägereinsatz stark übergewichtig, untermotorisiert, und es mangelte ihr an Reichweite.",
+            "fact_ids": [
+              "273338018-0086"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 49,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0008 wurde schon in Redebeitrag 0 und 45 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 49,
+        "speaker": "Felix",
+        "text": "Gab es später noch andere Flugzeuge mit Schwenkflügeln?",
+        "fact_ids": [
+          "273338018-0008"
+        ],
+        "statements": [
+          {
+            "text": "Die F-111 war das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln.",
+            "fact_ids": [
+              "273338018-0008"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 50,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 50,
+        "speaker": "Lena",
+        "text": "Nach der F-111 folgten verschiedene andere Typen. Darunter waren die sowjetische Suchoi Su-17 im Jahr neunzehnhundertsechsundsechzig und die MiG-23 im Jahr neunzehnhundertsiebenundsechzig. Dazu kamen der amerikanische Marine-Jäger Grumman F-14 neunzehnhundertsiebzig, der Rockwell-B-1-Bomber neunzehnhundertvierundsiebzig und der europäische Panavia Tornado ebenfalls neunzehnhundertvierundsiebzig. Der Bomber Tupolew Tu-160 folgte neunzehnhunderteinundachtzig.",
+        "fact_ids": [
+          "273338018-0038"
+        ],
+        "statements": [
+          {
+            "text": "Nach der F-111 folgten verschiedene andere Typen, darunter die sowjetischen Suchoi Su-17 (1966), Mikojan-Gurewitsch MiG-23 (1967) und der Bomber Tupolew Tu-160 (1981), der amerikanische Marine-Jäger Grumman F-14 (1970) und der Rockwell-B-1-Bomber (1974) sowie der europäische Panavia Tornado (1974).",
+            "fact_ids": [
+              "273338018-0038"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 59,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0091 wurde schon in Redebeitrag 28 und 29 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 59,
+        "speaker": "Felix",
+        "text": "Und die Phoenix, die für die F-111B entwickelt worden war?",
+        "fact_ids": [
+          "273338018-0091"
+        ],
+        "statements": [
+          {
+            "text": "Die AIM-54-Phoenix-Rakete war für die F-111B entwickelt worden.",
+            "fact_ids": [
+              "273338018-0091"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 60,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 60,
+        "speaker": "Lena",
+        "text": "Die Phoenix kam auf der F-111 nie zum Einsatz. Der Waffenschacht wurde stattdessen primär für Zusatzbehälter und Treibstofftanks verwendet.",
+        "fact_ids": [
+          "273338018-0170"
+        ],
+        "statements": [
+          {
+            "text": "Die Phoenix kam auf der F-111 nie zum Einsatz, der Waffenschacht wurde stattdessen primär für Zusatzbehälter und Treibstofftanks verwendet.",
+            "fact_ids": [
+              "273338018-0170"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 61,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 61,
+        "speaker": "Felix",
+        "text": "Hat die F-111 am Ende erfüllt, was ursprünglich verlangt wurde?",
+        "fact_ids": [
+          "273338018-0015",
+          "273338018-0023"
+        ],
+        "statements": [
+          {
+            "text": "Es gab ursprüngliche Anforderungen an das Flugzeug, etwa nach einem Schwenkflügelflugzeug.",
+            "fact_ids": [
+              "273338018-0015",
+              "273338018-0023"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 69,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0043 wurde schon in Redebeitrag 66 und 67 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 69,
+        "speaker": "Felix",
+        "text": "Welche anderen Versionen gab es neben der F-111A?",
+        "fact_ids": [
+          "273338018-0043",
+          "273338018-0086"
+        ],
+        "statements": [
+          {
+            "text": "Es gab die F-111A mit zwei Radargeräten.",
+            "fact_ids": [
+              "273338018-0043"
+            ]
+          },
+          {
+            "text": "Es gab auch die F-111B.",
+            "fact_ids": [
+              "273338018-0086"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 69,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0043 wurde schon in Redebeitrag 66 und 67 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 69,
+        "speaker": "Felix",
+        "text": "Spannend! Und gab es von der F-111 neben der A-Version noch weitere Varianten?",
+        "fact_ids": [
+          "273338018-0043"
+        ],
+        "statements": [
+          {
+            "text": "Es gab eine Version der F-111 mit der Bezeichnung F-111A.",
+            "fact_ids": [
+              "273338018-0043"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 70,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 70,
+        "speaker": "Lena",
+        "text": "Die F-111E wurde noch vor dem D-Modell ausgeliefert.",
+        "fact_ids": [
+          "273338018-0102"
+        ],
+        "statements": [
+          {
+            "text": "Die F-111E wurde noch vor dem D-Modell ausgeliefert.",
+            "fact_ids": [
+              "273338018-0102"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 75,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0102 wurde schon in Redebeitrag 70 und 71 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 75,
+        "speaker": "Felix",
+        "text": "Gab es noch weitere Versionen?",
+        "fact_ids": [
+          "273338018-0102"
+        ],
+        "statements": [
+          {
+            "text": "Es gab die F-111E, die vor dem D-Modell ausgeliefert wurde.",
+            "fact_ids": [
+              "273338018-0102"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 76,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 76,
+        "speaker": "Lena",
+        "text": "Paradoxerweise war die F-111F die erste und einzige Version, die die ursprünglichen Anforderungen des TFX-Programms tatsächlich erfüllen konnte.",
+        "fact_ids": [
+          "273338018-0107"
+        ],
+        "statements": [
+          {
+            "text": "Paradoxerweise war die F-111F die erste und einzige Version, die die ursprünglichen Anforderungen des TFX-Programms tatsächlich erfüllen konnte.",
+            "fact_ids": [
+              "273338018-0107"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 83,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0142 wurde schon in Redebeitrag 78 und 79 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 83,
+        "speaker": "Felix",
+        "text": "Welche Folgen hatten die Bombardierungen von Tripolis?",
+        "fact_ids": [
+          "273338018-0142"
+        ],
+        "statements": [
+          {
+            "text": "F-111F-Kampfflugzeuge warfen Bomben über Zielen in und um Tripolis ab.",
+            "fact_ids": [
+              "273338018-0142"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 84,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 84,
+        "speaker": "Lena",
+        "text": "Nach libyschen Angaben fielen den Bombardierungen sechsunddreißig weitere Libyer zum Opfer. Außerdem entstanden Sachschäden an den Botschaften von Österreich, der Schweiz, Finnland, Frankreich und des Iran. Ein weiteres Ziel der F-111 war der Flughafen von Tripolis. Er wurde mit fallverzögerten Bomben vom Typ BSU-49 und Clusterbomben vom Typ CBU Rockeye Mark zwanzig bekämpft.",
+        "fact_ids": [
+          "273338018-0147"
+        ],
+        "statements": [
+          {
+            "text": "Nach libyschen Angaben fielen den Bombardierungen 36 weitere Libyer zum Opfer, außerdem entstanden Sachschäden an den Botschaften von Österreich, der Schweiz, Finnland, Frankreich und des Iran.",
+            "fact_ids": [
+              "273338018-0147"
+            ]
+          },
+          {
+            "text": "Weiteres Ziel der F-111 war der Flughafen von Tripolis, der mit fallverzögerten Bomben vom Typ BSU-49 und Clusterbomben vom Typ CBU Rockeye Mk 20 bekämpft wurde.",
+            "fact_ids": [
+              "273338018-0147"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 89,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0142 wurde schon in Redebeitrag 78, 79 und 83 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 89,
+        "speaker": "Felix",
+        "text": "Wie erging es den Besatzungen der F-111?",
+        "fact_ids": [
+          "273338018-0142"
+        ],
+        "statements": [
+          {
+            "text": "F-111F-Kampfflugzeuge flogen Einsätze über Tripolis.",
+            "fact_ids": [
+              "273338018-0142"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 90,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 90,
+        "speaker": "Lena",
+        "text": "Die Leiche des Piloten Ribas-Dominicci wurde von libyschen Sicherheitskräften aufgefunden.",
+        "fact_ids": [
+          "273338018-0138"
+        ],
+        "statements": [
+          {
+            "text": "Die Leiche des Piloten Ribas-Dominicci wurde von libyschen Sicherheitskräften aufgefunden.",
+            "fact_ids": [
+              "273338018-0138"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 93,
+      "kind": "retry",
+      "reason": "Die Frage „Wie konnte sich eine Besatzung in einer Notlage retten?“ setzt als Tatsache voraus, dass eine Besatzung in einer Notlage war und sich retten konnte. Das wurde im vorherigen Redebeitrag nicht gesagt, der nur die Überführung der sterblichen Überreste erwähnt. Ohne Fakt-IDs ist diese Prämisse nicht belegt. „Ein ernstes Thema“ ist dagegen eine reine Reaktion.",
+      "previous": {
+        "index": 93,
+        "speaker": "Felix",
+        "text": "Ein ernstes Thema. Wie konnte sich eine Besatzung in einer Notlage retten?",
+        "fact_ids": [],
+        "statements": []
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 2,
+      "turn_index": 94,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 94,
+        "speaker": "Lena",
+        "text": "Die komplette Cockpitsektion konnte als Rettungskapsel herausgeschossen werden. Sie hieß Crew Module Escape and Survival System.",
+        "fact_ids": [
+          "273338018-0057"
+        ],
+        "statements": [
+          {
+            "text": "Die komplette Cockpitsektion (Crew Module Escape and Survival Systems) konnte als Rettungskapsel herausgeschossen werden.",
+            "fact_ids": [
+              "273338018-0057"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 107,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0091 wurde schon in Redebeitrag 28 und 29 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 107,
+        "speaker": "Felix",
+        "text": "Das ist verblüffend! Zurück zur Geschichte: Du hast vorhin die F6D Missileer erwähnt. Was war das für ein Flugzeug?",
+        "fact_ids": [
+          "273338018-0091"
+        ],
+        "statements": [
+          {
+            "text": "Die F6D Missileer wurde früher zu den Akten gelegt, und ihre Rakete und ihr Radar wurden später in der F-14 verwendet.",
+            "fact_ids": [
+              "273338018-0091"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 108,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 108,
+        "speaker": "Lena",
+        "text": "Die Douglas F6D Missileer wurde auf Grund einer Ausschreibung der US Navy von 1959 entworfen. Gebaut wurde sie nie. Douglas entwickelte sie für die Navy als Luftverteidigungsjäger. Mit dem Ende der Eisenhower-Regierung im Dezember neunzehnhundertsechzig wurde sie aufgegeben.",
+        "fact_ids": [
+          "245440872-0008",
+          "273338018-0017"
+        ],
+        "statements": [
+          {
+            "text": "Die nie gebaute F6D Missileer wurde auf Grund einer Ausschreibung der US Navy von 1959 entworfen.",
+            "fact_ids": [
+              "245440872-0008"
+            ]
+          },
+          {
+            "text": "Douglas entwickelte die F6D Missileer für die US Navy als Luftverteidigungsjäger, der mit dem Ende der Eisenhower-Regierung im Dezember 1960 aufgegeben wurde.",
+            "fact_ids": [
+              "273338018-0017"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 111,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0091 wurde schon in Redebeitrag 28, 29 und 107 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 111,
+        "speaker": "Felix",
+        "text": "Und wofür war die F-14 gedacht, die später kam?",
+        "fact_ids": [
+          "273338018-0091"
+        ],
+        "statements": [
+          {
+            "text": "Die F-14 verwendete später die Phoenix-Rakete und das AN/AWG-9-Radar.",
+            "fact_ids": [
+              "273338018-0091"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 112,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 112,
+        "speaker": "Lena",
+        "text": "Die primären Aufgaben der Grumman F-14 bei der US Navy waren die eines Luftüberlegenheitsjägers und Aufklärers. Dazu kam die Flottenverteidigung.",
+        "fact_ids": [
+          "271134732-0008"
+        ],
+        "statements": [
+          {
+            "text": "Die primären Aufgaben der Grumman F-14 bei der US Navy waren die eines Luftüberlegenheitsjägers, Aufklärers und die Flottenverteidigung.",
+            "fact_ids": [
+              "271134732-0008"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 113,
+      "kind": "retry",
+      "reason": "Der Fakt 273338018-0009 wurde schon in Redebeitrag 4 und 5 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details.",
+      "previous": {
+        "index": 113,
+        "speaker": "Felix",
+        "text": "Wann endete eigentlich die Zeit der F-111?",
+        "fact_ids": [
+          "273338018-0009"
+        ],
+        "statements": [
+          {
+            "text": "Die F-111 hatte eine Dienstzeit, an deren Ende eine Außerdienststellungszeremonie stand.",
+            "fact_ids": [
+              "273338018-0009"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    },
+    {
+      "conversation": 3,
+      "turn_index": 114,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 114,
+        "speaker": "Lena",
+        "text": "Die F-111 diente von neunzehnhundertsiebenundsechzig bis neunzehnhundertachtundneunzig in der US Air Force.",
+        "fact_ids": [
+          "273338018-0042"
+        ],
+        "statements": [
+          {
+            "text": "Die F-111 diente von 1967 bis 1998 in der US Air Force.",
+            "fact_ids": [
+              "273338018-0042"
+            ]
+          }
+        ]
+      },
+      "budget": "gate"
+    }
+  ],
+  "discarded_conversations": [
+    {
+      "conversation": 1,
+      "reason": "Turn regeneration budget used up (gate problems, 3x).",
+      "excluded_fact_ids": [],
+      "dialog": {
+        "turns": [
+          {
+            "index": 59,
+            "speaker": "Felix",
+            "text": "Interessant! Gab es denn noch andere Raketen, die man für die F-111 im Blick hatte?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 60,
+            "speaker": "Lena",
+            "text": "Ja, zum Beispiel die AIM-7 Sparrow. Die Radaranlage der D-Version war auch für diese radargesteuerte Lenkwaffe ausgelegt. Eingebaut wurde sie aber nie bei einer F-111. Auch die Phoenix kam auf der F-111 nie zum Einsatz. Der Waffenschacht wurde stattdessen primär für Zusatzbehälter und Treibstofftanks verwendet.",
+            "fact_ids": [
+              "273338018-0171",
+              "273338018-0170"
+            ],
+            "statements": [
+              {
+                "text": "Die Radaranlage der D-Version war auch für den Einsatz der radargesteuerten Lenkwaffe AIM-7 Sparrow ausgelegt, doch diese wurde nie bei einer F-111 eingebaut.",
+                "fact_ids": [
+                  "273338018-0171"
+                ]
+              },
+              {
+                "text": "Die Phoenix kam auf der F-111 nie zum Einsatz; der Waffenschacht wurde stattdessen primär für Zusatzbehälter und Treibstofftanks verwendet.",
+                "fact_ids": [
+                  "273338018-0170"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 61,
+            "speaker": "Felix",
+            "text": "Mal grundsätzlich gefragt: McNamara hat damals die Entwicklung der TFX angestoßen, und im Bedarfspapier war ein Schwenkflügelflugzeug gefordert. Hat die F-111 am Ende erfüllt, was ursprünglich verlangt wurde?",
+            "fact_ids": [
+              "273338018-0023",
+              "273338018-0015"
+            ],
+            "statements": [
+              {
+                "text": "McNamara gab den Startschuss für die Entwicklung der TFX.",
+                "fact_ids": [
+                  "273338018-0023"
+                ]
+              },
+              {
+                "text": "Im Bedarfspapier wurde ein Schwenkflügelflugzeug gefordert.",
+                "fact_ids": [
+                  "273338018-0015"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 62,
+            "speaker": "Lena",
+            "text": "Paradoxerweise war die F-111F die erste und einzige Version, die die ursprünglichen Anforderungen des TFX-Programms tatsächlich erfüllen konnte.",
+            "fact_ids": [
+              "273338018-0107"
+            ],
+            "statements": [
+              {
+                "text": "Paradoxerweise war die F-111F die erste und einzige Version, die die ursprünglichen Anforderungen des TFX-Programms tatsächlich erfüllen konnte.",
+                "fact_ids": [
+                  "273338018-0107"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 63,
+            "speaker": "Felix",
+            "text": "Was wurde denn alles verlangt?",
+            "fact_ids": [
+              "273338018-0107"
+            ],
+            "statements": [
+              {
+                "text": "Das TFX-Programm hatte ursprüngliche Anforderungen.",
+                "fact_ids": [
+                  "273338018-0107"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 64,
+            "speaker": "Lena",
+            "text": "Verlangt wurde die Einsatzfähigkeit von unbefestigten Flugfeldern aus. Dazu kam eine Reichweite von sechstausendeinhundert Kilometern ohne Luftbetankung. Über eine Strecke von siebenhundertvierzig Kilometern sollte außerdem eine Geschwindigkeit von Mach eins Komma zwei erreichbar sein.",
+            "fact_ids": [
+              "273338018-0016"
+            ],
+            "statements": [
+              {
+                "text": "Verlangt wurde die Einsatzfähigkeit von unbefestigten Flugfeldern aus, eine Reichweite von 6100 km ohne Luftbetankung, und über eine Strecke von 740 km sollte eine Geschwindigkeit von Mach 1,2 erreichbar sein.",
+                "fact_ids": [
+                  "273338018-0016"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 65,
+            "speaker": "Felix",
+            "text": "Wie sicher war es für die Besatzung an Bord?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 66,
+            "speaker": "Lena",
+            "text": "Die Cockpitsektion war als Druckkammer konzipiert. Die Besatzung hätte darin auch ohne Druckanzüge oder Sauerstoffmasken überleben können.",
+            "fact_ids": [
+              "273338018-0062"
+            ],
+            "statements": [
+              {
+                "text": "Da die Cockpitsektion als Druckkammer konzipiert war, hätte die Besatzung darin auch ohne Druckanzüge oder Sauerstoffmasken überleben können.",
+                "fact_ids": [
+                  "273338018-0062"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 67,
+            "speaker": "Felix",
+            "text": "Und wenn etwas schiefging?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 68,
+            "speaker": "Lena",
+            "text": "Die komplette Cockpitsektion konnte als Rettungskapsel herausgeschossen werden. Die Kapsel ließ sich bei null Metern Höhe und null Knoten Geschwindigkeit auslösen. Sie schwebte an einem Fallschirm von einundzwanzig Metern Durchmesser zu Boden.",
+            "fact_ids": [
+              "273338018-0057",
+              "273338018-0058"
+            ],
+            "statements": [
+              {
+                "text": "Die komplette Cockpitsektion konnte als Rettungskapsel herausgeschossen werden.",
+                "fact_ids": [
+                  "273338018-0057"
+                ]
+              },
+              {
+                "text": "Diese Rettungskapsel konnte bei 0 m Höhe und 0 Knoten Geschwindigkeit ausgelöst werden und schwebte an einem Fallschirm von 21 Metern Durchmesser zu Boden.",
+                "fact_ids": [
+                  "273338018-0058"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 69,
+            "speaker": "Felix",
+            "text": "Und wenn die Kapsel im Wasser niederging?",
+            "fact_ids": [
+              "273338018-0058"
+            ],
+            "statements": [
+              {
+                "text": "Die Rettungskapsel schwebte an einem Fallschirm zu Boden.",
+                "fact_ids": [
+                  "273338018-0058"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 70,
+            "speaker": "Lena",
+            "text": "Bei einer Wasserlandung konnten weitere Luftkissen aktiviert werden. Dadurch wurde aus der Cockpitsektion ein Rettungsboot.",
+            "fact_ids": [
+              "273338018-0061"
+            ],
+            "statements": [
+              {
+                "text": "Bei einer Wasserlandung konnten weitere Luftkissen aktiviert werden, wodurch aus der Cockpitsektion ein Rettungsboot wurde.",
+                "fact_ids": [
+                  "273338018-0061"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 71,
+            "speaker": "Felix",
+            "text": "Hatte diese Lösung auch im normalen Flug etwas zu bieten?",
+            "fact_ids": [
+              "273338018-0057"
+            ],
+            "statements": [
+              {
+                "text": "Die Cockpitsektion konnte als Rettungskapsel herausgeschossen werden.",
+                "fact_ids": [
+                  "273338018-0057"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 72,
+            "speaker": "Lena",
+            "text": "Der Vorteil dieser Lösung war der bessere Komfort für die Besatzung während des Fluges. Das Cockpit war geräumig, und die Sitze waren bequemer als normale Schleudersitze.",
+            "fact_ids": [
+              "273338018-0063"
+            ],
+            "statements": [
+              {
+                "text": "Der Vorteil dieser Lösung war der bessere Komfort für die Besatzung während des Fluges im geräumigen Cockpit mit bequemeren Sitzen verglichen mit normalen Schleudersitzen.",
+                "fact_ids": [
+                  "273338018-0063"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 73,
+            "speaker": "Felix",
+            "text": "Welche Einsätze flog die F-111F?",
+            "fact_ids": [
+              "273338018-0107"
+            ],
+            "statements": [
+              {
+                "text": "Es gab die Version F-111F.",
+                "fact_ids": [
+                  "273338018-0107"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 74,
+            "speaker": "Lena",
+            "text": "Von den achtzehn im Einsatz befindlichen F-111F-Kampfflugzeugen warfen nur vier Maschinen ihre Bomben erfolgreich über ihren Zielen in und um Tripolis ab.",
+            "fact_ids": [
+              "273338018-0142"
+            ],
+            "statements": [
+              {
+                "text": "Von den 18 im Einsatz befindlichen F-111F-Kampfflugzeugen warfen nur vier Maschinen ihre Bomben erfolgreich über ihren Zielen in und um Tripolis ab.",
+                "fact_ids": [
+                  "273338018-0142"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 75,
+            "speaker": "Felix",
+            "text": "Was wurde dabei getroffen?",
+            "fact_ids": [
+              "273338018-0142"
+            ],
+            "statements": [
+              {
+                "text": "Die F-111F bombardierte Ziele in und um Tripolis.",
+                "fact_ids": [
+                  "273338018-0142"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 76,
+            "speaker": "Lena",
+            "text": "In der Nähe der Residenz von Muammar al-Gaddafi schlug eine Bombe ein. Sie verletzte den Diktator an der Schulter sowie zwei seiner Söhne. Weiteres Ziel der F-111 war der Flughafen von Tripolis. Er wurde mit fallverzögerten Bomben vom Typ BSU-49 und Clusterbomben vom Typ CBU Rockeye Mk 20 bekämpft.",
+            "fact_ids": [
+              "273338018-0145",
+              "273338018-0147"
+            ],
+            "statements": [
+              {
+                "text": "In der Nähe der Residenz von Muammar al-Gaddafi schlug eine Bombe ein und verletzte den Diktator an der Schulter sowie zwei seiner Söhne.",
+                "fact_ids": [
+                  "273338018-0145"
+                ]
+              },
+              {
+                "text": "Weiteres Ziel der F-111 war der Flughafen von Tripolis, der mit fallverzögerten Bomben vom Typ BSU-49 und Clusterbomben vom Typ CBU Rockeye Mk 20 bekämpft wurde.",
+                "fact_ids": [
+                  "273338018-0147"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 77,
+            "speaker": "Felix",
+            "text": "Was wurde am Flughafen getroffen?",
+            "fact_ids": [
+              "273338018-0147"
+            ],
+            "statements": [
+              {
+                "text": "Der Flughafen von Tripolis war ein Ziel der F-111.",
+                "fact_ids": [
+                  "273338018-0147"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 78,
+            "speaker": "Lena",
+            "text": "Drei Frachtflugzeuge vom Typ Iljuschin Il-76 Candid wurden zerstört und drei weitere beschädigt. Ein libysches Passagierflugzeug vom Typ Boeing 727 und ein Militär-Transportflugzeug vom Typ Fiat G.222 wurden ebenfalls am Boden getroffen.",
+            "fact_ids": [
+              "273338018-0148",
+              "273338018-0149"
+            ],
+            "statements": [
+              {
+                "text": "Drei Frachtflugzeuge vom Typ Iljuschin Il-76 Candid wurden zerstört und drei weitere beschädigt.",
+                "fact_ids": [
+                  "273338018-0148"
+                ]
+              },
+              {
+                "text": "Ein libysches Passagierflugzeug vom Typ Boeing 727 und ein Militär-Transportflugzeug vom Typ Fiat G.222 wurden ebenfalls am Boden getroffen.",
+                "fact_ids": [
+                  "273338018-0149"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 79,
+            "speaker": "Felix",
+            "text": "Was wurde aus den Besatzungen?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 80,
+            "speaker": "Lena",
+            "text": "Die Leiche des Piloten Ribas-Dominicci wurde von libyschen Sicherheitskräften aufgefunden. Seine sterblichen Überreste wurden auf Vermittlung des Vatikans neunzehnhundertneunundachtzig in die USA überführt.",
+            "fact_ids": [
+              "273338018-0138",
+              "273338018-0139"
+            ],
+            "statements": [
+              {
+                "text": "Die Leiche des Piloten Ribas-Dominicci wurde von libyschen Sicherheitskräften aufgefunden.",
+                "fact_ids": [
+                  "273338018-0138"
+                ]
+              },
+              {
+                "text": "Die sterblichen Überreste wurden auf Vermittlung des Vatikans 1989 in die USA überführt.",
+                "fact_ids": [
+                  "273338018-0139"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 81,
+            "speaker": "Felix",
+            "text": "Ist die F-111 auch außerhalb der Fliegerei aufgetaucht?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 82,
+            "speaker": "Lena",
+            "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+            "fact_ids": [
+              "273338018-0235"
+            ],
+            "statements": [
+              {
+                "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+                "fact_ids": [
+                  "273338018-0235"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 83,
+            "speaker": "Felix",
+            "text": "Gibt es noch eine Verbindung außerhalb der Luftfahrt?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 84,
+            "speaker": "Lena",
+            "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+            "fact_ids": [
+              "273338018-0236"
+            ],
+            "statements": [
+              {
+                "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+                "fact_ids": [
+                  "273338018-0236"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 85,
+            "speaker": "Felix",
+            "text": "Das ist ja ein Ding! Wie lange war die F-111 bei der US Air Force im Dienst?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 86,
+            "speaker": "Lena",
+            "text": "Die F-111 diente von neunzehnhundertsiebenundsechzig bis neunzehnhundertachtundneunzig in der US Air Force.",
+            "fact_ids": [
+              "273338018-0042"
+            ],
+            "statements": [
+              {
+                "text": "Die F-111 diente von 1967 bis 1998 in der US Air Force.",
+                "fact_ids": [
+                  "273338018-0042"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 87,
+            "speaker": "Felix",
+            "text": "Kannst du das Wichtigste noch einmal zusammenfassen?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 88,
+            "speaker": "Lena",
+            "text": "Gern. Die F-111 war ein Kampfflugzeug aus dem Kalten Krieg und das erste in Serie produzierte mit Schwenkflügeln. Trotz des F im Namen war sie ein Bomber. Aardvark war ihr inoffizieller Spitzname, den die US Air Force später als offiziellen Namen übernahm. Ihre Cockpitsektion war als Druckkammer konzipiert. Vizeadmiral Thomas Connolly wurde zum Namensgeber der F-14 Tomcat. James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art. Und ihr Geräusch ist auf der Voyager Golden Record zu hören.",
+            "fact_ids": [
+              "273338018-0007",
+              "273338018-0008",
+              "273338018-0035",
+              "273338018-0009",
+              "273338018-0062",
+              "273338018-0089",
+              "273338018-0235",
+              "273338018-0236"
+            ],
+            "statements": [
+              {
+                "text": "Die F-111 war ein Kampfflugzeug in der Zeit des Kalten Krieges.",
+                "fact_ids": [
+                  "273338018-0007"
+                ]
+              },
+              {
+                "text": "Sie war das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln.",
+                "fact_ids": [
+                  "273338018-0008"
+                ]
+              },
+              {
+                "text": "Trotz der Bezeichnung F im Namen war die F-111 tatsächlich ein Bomber.",
+                "fact_ids": [
+                  "273338018-0035"
+                ]
+              },
+              {
+                "text": "Aardvark war der inoffizielle Spitzname, der bei der Außerdienststellungszeremonie als offizieller Name der USAF übernommen wurde.",
+                "fact_ids": [
+                  "273338018-0009"
+                ]
+              },
+              {
+                "text": "Die Cockpitsektion war als Druckkammer konzipiert.",
+                "fact_ids": [
+                  "273338018-0062"
+                ]
+              },
+              {
+                "text": "Der Kommentar von Vizeadmiral Thomas Connolly machte ihn zum Namensgeber der F-14, die ihm zu Ehren Tomcat genannt wurde.",
+                "fact_ids": [
+                  "273338018-0089"
+                ]
+              },
+              {
+                "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+                "fact_ids": [
+                  "273338018-0235"
+                ]
+              },
+              {
+                "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+                "fact_ids": [
+                  "273338018-0236"
+                ]
+              }
+            ]
+          }
+        ],
+        "problems": [
+          {
+            "turn_index": 59,
+            "reason": "Der Fakt 273338018-0091 wurde schon in Redebeitrag 28 und 29 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 61,
+            "reason": "Der Fakt 273338018-0023 wurde schon in Redebeitrag 16 und 17 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          },
+          {
+            "turn_index": 73,
+            "reason": "Der Fakt 273338018-0107 wurde schon in Redebeitrag 62 und 63 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+          }
+        ],
+        "used_fact_ids": [
+          "273338018-0171",
+          "273338018-0170",
+          "273338018-0023",
+          "273338018-0015",
+          "273338018-0107",
+          "273338018-0016",
+          "273338018-0062",
+          "273338018-0057",
+          "273338018-0058",
+          "273338018-0061",
+          "273338018-0063",
+          "273338018-0142",
+          "273338018-0145",
+          "273338018-0147",
+          "273338018-0148",
+          "273338018-0149",
+          "273338018-0138",
+          "273338018-0139",
+          "273338018-0235",
+          "273338018-0236",
+          "273338018-0042",
+          "273338018-0007",
+          "273338018-0008",
+          "273338018-0035",
+          "273338018-0009",
+          "273338018-0089"
+        ]
+      },
+      "judgements": [
+        {
+          "turn_index": 59,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.91
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag besteht aus einer Reaktion („Interessant!“) und einer Nachfrage, ob es weitere Raketen für die F-111 gab. Das ist eine offene Nachfrage zum eben Gesagten. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, die erst die Antwort liefern würde, und enthält keine Behauptung. Fakt-IDs werden nicht benötigt."
+        },
+        {
+          "turn_index": 60,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.93
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Die Radaranlage der D-Version war auch für die AIM-7 Sparrow ausgelegt, sie wurde aber nie bei einer F-111 eingebaut (0171). Die Phoenix kam auf der F-111 nie zum Einsatz, und der Waffenschacht diente stattdessen primär für Zusatzbehälter und Treibstofftanks (0170). Der Gegenstand ist eindeutig, da der Artikel die F-111 behandelt. Das einleitende „Ja, zum Beispiel“ ist eine Reaktion auf die Nachfrage. Der Redebeitrag enthält keine Fragen und keine zusätzlichen unbelegten Angaben."
+        },
+        {
+          "turn_index": 61,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273338018-0023 wurde schon in Redebeitrag 16 und 17 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 62,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.89,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag gibt den Fakt-Satz [273338018-0107] fast wörtlich wieder. Der Gegenstand ist eindeutig: F-111F und TFX-Programm stammen aus dem Artikel zur F-111 und werden im Beitrag genannt. Er beantwortet Felix' Frage zur F-111 passend und fügt nichts hinzu."
+        },
+        {
+          "turn_index": 63,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.87
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine reine Nachfrage („Was wurde denn alles verlangt?“) und bittet um Erklärung der im vorherigen Beitrag genannten ursprünglichen TFX-Anforderungen. Sie enthält keine Behauptung und keine Prämisse, die über das zuvor Gesagte hinausgeht, und ist daher belegfrei."
+        },
+        {
+          "turn_index": 64,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 65,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.89
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine reine Nachfrage ohne Fakt-IDs. „Wie sicher war es für die Besatzung an Bord?“ nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern fragt offen nach einem neuen Aspekt. Es wird nur vorausgesetzt, dass es dazu etwas zu erzählen gibt. Das ist belegfrei zulässig."
+        },
+        {
+          "turn_index": 66,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 67,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "vollstaendig": 0.95
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 68,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 69,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.48
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine Nachfrage. Sie fragt, was passiert, wenn die Kapsel im Wasser niederging, und stellt keine Tatsachenbehauptung auf. Das Wasser ist keine Einzelheit, die erst die Antwort liefert, und die Frage nimmt keine Wertung oder Vermutung vorweg. Sie greift den Gegenstand der vorherigen Aussage (die Kapsel) auf und fragt nach etwas Neuem. Damit ist sie belegfrei."
+        },
+        {
+          "turn_index": 70,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.85,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag gibt den Fakt-Satz fast wörtlich wieder (weitere Luftkissen bei Wasserlandung, Cockpitsektion wird zum Rettungsboot). Der Gegenstand ist eindeutig: Der Artikel behandelt die F-111, und Felix' Frage nach der Kapsel im Wasser passt zur Rettungskapsel. Es kommt keine zusätzliche Angabe hinzu."
+        },
+        {
+          "turn_index": 71,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.56
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine Nachfrage nach etwas Neuem (\"Hatte diese Lösung auch im normalen Flug etwas zu bieten?\"). Sie setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Damit ist sie belegfrei und enthält keine unbelegte Behauptung oder Prämisse."
+        },
+        {
+          "turn_index": 72,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.91
+          },
+          "jev_error": null,
+          "reason": "Beide Aussagen (besserer Komfort für die Besatzung im Flug, geräumiges Cockpit, bequemere Sitze als normale Schleudersitze) folgen direkt aus dem Fakt-Satz. \"Diese Lösung\" bezieht sich auf die Cockpitkapsel im F-111-Artikel und beantwortet Felix' Frage. Keine zusätzlichen Angaben, keine Frage mit Prämisse im Redebeitrag."
+        },
+        {
+          "turn_index": 73,
+          "accepted": false,
+          "decided_by": "gate",
+          "jev_p": {},
+          "jev_error": null,
+          "reason": "Der Fakt 273338018-0107 wurde schon in Redebeitrag 62 und 63 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+        },
+        {
+          "turn_index": 74,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 75,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.89,
+            "vollstaendig": 0.87
+          },
+          "jev_error": null,
+          "reason": "Felix' Beitrag „Was wurde dabei getroffen?“ ist eine reine Nachfrage zum eben Gesagten und enthält keine Behauptung. Die Frage setzt nur voraus, dass bei dem Angriff etwas getroffen wurde. Das ist keine bestimmte Einzelheit, Wertung oder Vermutung, die erst die Antwort liefern würde. Eine Faktenstütze ist daher nicht nötig, die Frage ist belegfrei."
+        },
+        {
+          "turn_index": 76,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 77,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.86
+          },
+          "jev_error": null,
+          "reason": "Felix' Beitrag ist eine reine Nachfrage („Was wurde am Flughafen getroffen?“). Sie knüpft an Lenas Erwähnung des Flughafens von Tripolis an und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Außer der Tatsache, dass der Flughafen bombardiert wurde, setzt sie nichts voraus, und das wurde bereits gesagt und steht auch im Fakt-Satz. Damit ist sie belegfrei."
+        },
+        {
+          "turn_index": 78,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 79,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.91
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine kurze Nachfrage ohne Fakt-IDs. \"Was wurde aus den Besatzungen?\" fragt nach etwas Neuem, nimmt aber keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Dass es Besatzungen gab, ergibt sich aus den genannten Flugzeugen. Es handelt sich also um eine belegfreie Nachfrage ohne Behauptung."
+        },
+        {
+          "turn_index": 80,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.98,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 81,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.82
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine reine Nachfrage bzw. Überleitungsfrage nach etwas Neuem (Auftauchen der F-111 außerhalb der Fliegerei). Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg, sondern setzt nur voraus, dass es dazu etwas zu erzählen gibt. Damit ist sie belegfrei und braucht keine Fakt-IDs."
+        },
+        {
+          "turn_index": 82,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 83,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.86
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine Nachfrage bzw. Überleitungsfrage ohne Fakt-IDs. Sie fragt nach etwas Neuem und setzt nur voraus, dass es dazu etwas zu erzählen gibt. Sie nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Die Erwähnung der Luftfahrt ist kein neuer Fakt, sondern knüpft an das F-111-Thema des vorherigen Beitrags an. Der Beitrag ist daher belegfrei zulässig."
+        },
+        {
+          "turn_index": 84,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 85,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.84
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag besteht aus einer Reaktion des Staunens („Das ist ja ein Ding!“) und einer Nachfrage zur Dienstdauer der F-111. Die Frage nimmt nur voraus, dass die F-111 bei der US Air Force im Dienst war. Das ist keine bestimmte Einzelheit, Wertung oder Vermutung, die erst die Antwort liefern würde. Der Gegenstand F-111 wurde im vorherigen Beitrag genannt. Die Frage ist also belegfrei, und eine Behauptung enthält der Beitrag nicht."
+        },
+        {
+          "turn_index": 86,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 87,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "vollstaendig": 0.96
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 88,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "aussage_2": 0.99,
+            "aussage_3": 0.98,
+            "aussage_4": 0.95,
+            "aussage_5": 0.96,
+            "aussage_6": 1.0,
+            "aussage_7": 0.99,
+            "vollstaendig": 0.82
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus den Fakt-Sätzen: Kampfflugzeug im Kalten Krieg und erstes in Serie produziertes mit Schwenkflügeln (0007, 0008), Bomber trotz F (0035), Aardvark als inoffizieller Spitzname, später offizieller Name der USAF (0009), Cockpitsektion als Druckkammer (0062), Rosenquists Gemälde (0235) und Voyager Golden Record (0236). Bei Connolly als Namensgeber der F-14 (0089) löst der Redebeitrag die Bezugswörter „Sein“ und „ihn“ mit dem Namen aus dem Kontext auf, was erlaubt ist. „Gern.“ ist eine belegfreie Reaktion, und es gibt keine Fragen mit Prämissen."
+        }
+      ],
+      "aliases": {
+        "F1": "273338018-0007",
+        "F2": "273338018-0008",
+        "F3": "273338018-0089",
+        "F4": "273338018-0236",
+        "F5": "273338018-0035",
+        "F6": "273338018-0073",
+        "F7": "273338018-0040",
+        "F8": "273338018-0235",
+        "F9": "273338018-0009",
+        "F10": "273338018-0062",
+        "F11": "273338018-0061",
+        "F12": "273338018-0068",
+        "F13": "273338018-0010",
+        "F14": "273338018-0142",
+        "F15": "273338018-0139",
+        "F16": "273338018-0107",
+        "F17": "273338018-0171",
+        "F18": "273338018-0170",
+        "F19": "273338018-0146",
+        "F20": "273338018-0124",
+        "F21": "273338018-0077",
+        "F22": "273338018-0057",
+        "F23": "273338018-0145",
+        "F24": "273338018-0162",
+        "F25": "273338018-0078",
+        "F26": "273338018-0091",
+        "F27": "273338018-0063",
+        "F28": "273338018-0058",
+        "F29": "273338018-0070",
+        "F30": "273338018-0102",
+        "F31": "273338018-0148",
+        "F32": "273338018-0149",
+        "F33": "273338018-0160",
+        "F34": "273338018-0028",
+        "F35": "273338018-0024",
+        "F36": "273338018-0023",
+        "F37": "273338018-0037",
+        "F38": "273338018-0034",
+        "F39": "273338018-0098",
+        "F40": "273338018-0118",
+        "F41": "273338018-0016",
+        "F42": "273338018-0138",
+        "F43": "273338018-0175",
+        "F44": "273338018-0173",
+        "F45": "273338018-0172",
+        "F46": "273338018-0157",
+        "F47": "273338018-0017",
+        "F48": "273338018-0018",
+        "F49": "273338018-0090",
+        "F50": "273338018-0147",
+        "F51": "273338018-0076",
+        "F52": "273338018-0086",
+        "F53": "273338018-0087",
+        "F54": "273338018-0030",
+        "F55": "273338018-0059",
+        "F56": "273338018-0013",
+        "F57": "273338018-0011",
+        "F58": "273338018-0042",
+        "F59": "273338018-0150",
+        "F60": "273338018-0161",
+        "F61": "273338018-0014",
+        "F62": "273338018-0015",
+        "F63": "273338018-0019",
+        "F64": "273338018-0020",
+        "F65": "273338018-0021",
+        "F66": "273338018-0022",
+        "F67": "273338018-0036",
+        "F68": "273338018-0038",
+        "F69": "273338018-0039",
+        "F70": "273338018-0033",
+        "F71": "273338018-0043",
+        "F72": "273338018-0044",
+        "F73": "268241991-0003",
+        "F74": "245440872-0008",
+        "F75": "271134732-0012",
+        "F76": "271601022-0023",
+        "F77": "268243697-0008",
+        "F78": "269510309-0000",
+        "F79": "271134732-0008",
+        "F80": "270989228-0008",
+        "F81": "268331587-0001",
+        "F82": "268243697-0005"
+      },
+      "regeneration": "continuation",
+      "continued_from": 59,
+      "fresh_reason": null,
+      "continuation_reason": "Der Fakt 273338018-0023 wurde schon in Redebeitrag 16 und 17 erzählt. Erzähle ihn nicht noch einmal; gehe zum nächsten Fakt über oder reagiere kurz ohne seine Details."
+    },
+    {
+      "conversation": 2,
+      "reason": "Turn regeneration budget used up (judge, 2x).",
+      "excluded_fact_ids": [
+        "273338018-0057"
+      ],
+      "dialog": {
+        "turns": [
+          {
+            "index": 93,
+            "speaker": "Felix",
+            "text": "Ein ernstes Thema. Gab es für die Besatzung der F-111 eigentlich eine Möglichkeit, das Flugzeug im Notfall zu verlassen?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 94,
+            "speaker": "Lena",
+            "text": "Ja. Die komplette Cockpitsektion konnte als Rettungskapsel herausgeschossen werden. Sie hieß Crew Module Escape and Survival System.",
+            "fact_ids": [
+              "273338018-0057"
+            ],
+            "statements": [
+              {
+                "text": "Bei der F-111 konnte die komplette Cockpitsektion, das Crew Module Escape and Survival System, als Rettungskapsel herausgeschossen werden.",
+                "fact_ids": [
+                  "273338018-0057"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 95,
+            "speaker": "Felix",
+            "text": "Wie funktionierte so eine Kapsel?",
+            "fact_ids": [
+              "273338018-0057"
+            ],
+            "statements": [
+              {
+                "text": "Die komplette Cockpitsektion konnte als Rettungskapsel herausgeschossen werden.",
+                "fact_ids": [
+                  "273338018-0057"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 96,
+            "speaker": "Lena",
+            "text": "Diese Rettungskapsel konnte bei null Meter Höhe und null Knoten Geschwindigkeit ausgelöst werden. Sie schwebte an einem Fallschirm von einundzwanzig Metern Durchmesser zu Boden.",
+            "fact_ids": [
+              "273338018-0058"
+            ],
+            "statements": [
+              {
+                "text": "Diese Rettungskapsel konnte bei 0 m Höhe und 0 Knoten Geschwindigkeit ausgelöst werden und schwebte an einem Fallschirm von 21 Metern Durchmesser zu Boden.",
+                "fact_ids": [
+                  "273338018-0058"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 97,
+            "speaker": "Felix",
+            "text": "Wie wurde dann die Landung abgefedert?",
+            "fact_ids": [
+              "273338018-0058"
+            ],
+            "statements": [
+              {
+                "text": "Die Rettungskapsel schwebte an einem Fallschirm zu Boden.",
+                "fact_ids": [
+                  "273338018-0058"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 98,
+            "speaker": "Lena",
+            "text": "Der Aufprall wurde durch sechs Luftkissen unter und zwei über der Kanzel gedämpft.",
+            "fact_ids": [
+              "273338018-0059"
+            ],
+            "statements": [
+              {
+                "text": "Der Aufprall wurde durch sechs Luftkissen unter und zwei über der Kanzel gedämpft.",
+                "fact_ids": [
+                  "273338018-0059"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 99,
+            "speaker": "Felix",
+            "text": "Und bei einer Landung auf dem Wasser?",
+            "fact_ids": [
+              "273338018-0059"
+            ],
+            "statements": [
+              {
+                "text": "Der Aufprall wurde durch Luftkissen unter und über der Kanzel gedämpft.",
+                "fact_ids": [
+                  "273338018-0059"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 100,
+            "speaker": "Lena",
+            "text": "Bei einer Wasserlandung konnten weitere Luftkissen aktiviert werden. Dadurch wurde aus der Cockpitsektion ein Rettungsboot.",
+            "fact_ids": [
+              "273338018-0061"
+            ],
+            "statements": [
+              {
+                "text": "Bei einer Wasserlandung konnten weitere Luftkissen aktiviert werden, wodurch aus der Cockpitsektion ein Rettungsboot wurde.",
+                "fact_ids": [
+                  "273338018-0061"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 101,
+            "speaker": "Felix",
+            "text": "Beeindruckend. Gab es noch etwas Besonderes an der Cockpitsektion?",
+            "fact_ids": [
+              "273338018-0061"
+            ],
+            "statements": [
+              {
+                "text": "Aus der Cockpitsektion wurde bei einer Wasserlandung ein Rettungsboot.",
+                "fact_ids": [
+                  "273338018-0061"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 102,
+            "speaker": "Lena",
+            "text": "Die Cockpitsektion war als Druckkammer konzipiert. Deshalb hätte die Besatzung darin auch ohne Druckanzüge oder Sauerstoffmasken überleben können.",
+            "fact_ids": [
+              "273338018-0062"
+            ],
+            "statements": [
+              {
+                "text": "Da die Cockpitsektion als Druckkammer konzipiert war, hätte die Besatzung darin auch ohne Druckanzüge oder Sauerstoffmasken überleben können.",
+                "fact_ids": [
+                  "273338018-0062"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 103,
+            "speaker": "Felix",
+            "text": "Ist die F-111 auch außerhalb der Luftfahrt bekannt?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 104,
+            "speaker": "Lena",
+            "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+            "fact_ids": [
+              "273338018-0235"
+            ],
+            "statements": [
+              {
+                "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+                "fact_ids": [
+                  "273338018-0235"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 105,
+            "speaker": "Felix",
+            "text": "Gibt es noch weitere Spuren außerhalb der Luftfahrt?",
+            "fact_ids": [
+              "273338018-0235"
+            ],
+            "statements": [
+              {
+                "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+                "fact_ids": [
+                  "273338018-0235"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 106,
+            "speaker": "Lena",
+            "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+            "fact_ids": [
+              "273338018-0236"
+            ],
+            "statements": [
+              {
+                "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+                "fact_ids": [
+                  "273338018-0236"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 107,
+            "speaker": "Felix",
+            "text": "Wow! Wann flog die F-111 eigentlich zum ersten Mal?",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 108,
+            "speaker": "Lena",
+            "text": "Der Erstflug fand am einundzwanzigsten Dezember neunzehnhundertvierundsechzig statt. Die Einführung in den aktiven Dienst bei der USAF begann neunzehnhundertsiebenundsechzig.",
+            "fact_ids": [
+              "273338018-0036"
+            ],
+            "statements": [
+              {
+                "text": "Der Erstflug fand am 21. Dezember 1964 statt, und die Einführung in den aktiven Dienst bei der USAF begann 1967.",
+                "fact_ids": [
+                  "273338018-0036"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 109,
+            "speaker": "Felix",
+            "text": "Und wie lange blieb sie bei der Air Force im Dienst?",
+            "fact_ids": [
+              "273338018-0036"
+            ],
+            "statements": [
+              {
+                "text": "Die Einführung in den aktiven Dienst bei der USAF begann 1967.",
+                "fact_ids": [
+                  "273338018-0036"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 110,
+            "speaker": "Lena",
+            "text": "Die F-111 diente von neunzehnhundertsiebenundsechzig bis neunzehnhundertachtundneunzig in der US Air Force.",
+            "fact_ids": [
+              "273338018-0042"
+            ],
+            "statements": [
+              {
+                "text": "Die F-111 diente von 1967 bis 1998 in der US Air Force.",
+                "fact_ids": [
+                  "273338018-0042"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 111,
+            "speaker": "Felix",
+            "text": "Dann lass uns zum Schluss einsammeln, was wir heute gehört haben.",
+            "fact_ids": [],
+            "statements": []
+          },
+          {
+            "index": 112,
+            "speaker": "Lena",
+            "text": "Die F-111 war das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln. Trotz des F im Namen war sie tatsächlich ein Bomber. Aardvark war ihr inoffizieller Spitzname, den die USAF bei der Außerdienststellung als offiziellen Namen übernahm. Paradoxerweise erfüllte erst die F-111F die ursprünglichen Anforderungen des TFX-Programms. Die komplette Cockpitsektion konnte als Rettungskapsel herausgeschossen werden. Und das Gemälde F-111 von James Rosenquist ist ein bedeutendes Werk der Pop Art, während das Geräusch ihres Vorbeiflugs auf der Voyager Golden Record zu hören ist.",
+            "fact_ids": [
+              "273338018-0008",
+              "273338018-0035",
+              "273338018-0009",
+              "273338018-0107",
+              "273338018-0057",
+              "273338018-0235",
+              "273338018-0236"
+            ],
+            "statements": [
+              {
+                "text": "Die F-111 war das erste in Serie produzierte Kampfflugzeug mit Schwenkflügeln.",
+                "fact_ids": [
+                  "273338018-0008"
+                ]
+              },
+              {
+                "text": "Trotz des F im Namen war die F-111 tatsächlich ein Bomber.",
+                "fact_ids": [
+                  "273338018-0035"
+                ]
+              },
+              {
+                "text": "Aardvark war der inoffizielle Spitzname, der bei der Außerdienststellungszeremonie als offizieller Name der USAF übernommen wurde.",
+                "fact_ids": [
+                  "273338018-0009"
+                ]
+              },
+              {
+                "text": "Paradoxerweise war die F-111F die erste und einzige Version, die die ursprünglichen Anforderungen des TFX-Programms tatsächlich erfüllen konnte.",
+                "fact_ids": [
+                  "273338018-0107"
+                ]
+              },
+              {
+                "text": "Die komplette Cockpitsektion konnte als Rettungskapsel herausgeschossen werden.",
+                "fact_ids": [
+                  "273338018-0057"
+                ]
+              },
+              {
+                "text": "James Rosenquists Gemälde F-111 ist ein bedeutendes Werk der Pop Art.",
+                "fact_ids": [
+                  "273338018-0235"
+                ]
+              },
+              {
+                "text": "Das Geräusch einer F-111 im Vorbeiflug ist eine der Tonaufnahmen auf der Voyager Golden Record.",
+                "fact_ids": [
+                  "273338018-0236"
+                ]
+              }
+            ]
+          }
+        ],
+        "problems": [],
+        "used_fact_ids": [
+          "273338018-0057",
+          "273338018-0058",
+          "273338018-0059",
+          "273338018-0061",
+          "273338018-0062",
+          "273338018-0235",
+          "273338018-0236",
+          "273338018-0036",
+          "273338018-0042",
+          "273338018-0008",
+          "273338018-0035",
+          "273338018-0009",
+          "273338018-0107"
+        ]
+      },
+      "judgements": [
+        {
+          "turn_index": 93,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.6
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag enthält keine Behauptung. \"Ein ernstes Thema.\" ist eine Reaktion bzw. ein Gefühl im Moment. Die Frage nach einer Notfall-Ausstiegsmöglichkeit für die Besatzung der F-111 ist eine Nachfrage und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Dass es eine F-111 gab, setzt auch keine nicht genannte Tatsache voraus, denn der Kontext des Gesprächs (Ribas-Dominicci) legt das Thema nahe. Fakt-IDs sind daher nicht nötig."
+        },
+        {
+          "turn_index": 94,
+          "accepted": false,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.96,
+            "vollstaendig": 0.88
+          },
+          "jev_error": null,
+          "reason": "Der Fakt-Satz nennt den Namen im Plural: \"Crew Module Escape and Survival Systems\". Lena sagt \"Crew Module Escape and Survival System\" im Singular, das ist eine leichte Abweichung. Außerdem beginnt der Redebeitrag mit \"Ja\" und beantwortet damit Felix' Frage nach dem Verlassen des Flugzeugs im Notfall. Der Fakt-Satz beginnt mit \"Dafür\", was sich auf fehlende Schleudersitze bezieht. Das Verlassen im Notfall ergibt sich nur aus dem Kontext und aus dem Wort \"Rettungskapsel\". Die Aussage ist inhaltlich fast belegt, aber die Namensform weicht ab. Das reicht für eine strenge Prüfung nicht ganz aus."
+        },
+        {
+          "turn_index": 95,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.95
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 96,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.97
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 97,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.84
+          },
+          "jev_error": null,
+          "reason": "Felix stellt eine Nachfrage zum eben Gesagten (Landung der Rettungskapsel am Fallschirm). Sie ist belegfrei; die Voraussetzung, dass die Landung abgefedert wurde, ist eine natürliche Nachfrage-Prämisse und keine bestimmte Einzelheit, die erst die Antwort liefert. Es werden keine neuen Behauptungen aufgestellt."
+        },
+        {
+          "turn_index": 98,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 99,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.68
+          },
+          "jev_error": null,
+          "reason": "Felix' Redebeitrag ist eine kurze Nachfrage („Und bei einer Landung auf dem Wasser?“). Sie ist belegfrei, weil sie nur nach etwas Neuem fragt und keine bestimmte Einzelheit, Wertung oder Vermutung vorwegnimmt. Dass es zur Wasserlandung etwas zu erzählen gibt, ist eine zulässige Voraussetzung einer Nachfrage. Es werden keine Behauptungen aufgestellt."
+        },
+        {
+          "turn_index": 100,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.9,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag gibt den Fakt-Satz fast wörtlich wieder. Der Gegenstand ist eindeutig, denn das Thema des Artikels ist die F-111 mit ihrer Rettungskapsel, und die Frage nach der Wasserlandung passt dazu. Es kommt keine zusätzliche Angabe hinzu."
+        },
+        {
+          "turn_index": 101,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.93
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag besteht aus einer Reaktion („Beeindruckend.“) und einer Nachfrage („Gab es noch etwas Besonderes an der Cockpitsektion?“). Die Frage ist eine Überleitungsfrage, die nur voraussetzt, dass es mehr zu erzählen gibt, und nimmt keine bestimmte Einzelheit oder Wertung vorweg. Der Gegenstand „Cockpitsektion“ wurde im vorherigen Beitrag genannt. Es werden keine neuen Behauptungen aufgestellt."
+        },
+        {
+          "turn_index": 102,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 103,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.73
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine Überleitungs- bzw. Nachfrage ohne Fakt-IDs. Sie fragt nur offen, ob die F-111 auch außerhalb der Luftfahrt bekannt ist, und nimmt keine bestimmte Einzelheit, Wertung oder Tatsache vorweg. Der Gegenstand F-111 ergibt sich aus dem Gespräch. Damit ist die Frage belegfrei und enthält keine unbelegte Behauptung."
+        },
+        {
+          "turn_index": 104,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 105,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.95
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 106,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.98,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 107,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.85
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag besteht aus einer Reaktion („Wow!“) und einer Nachfrage nach dem Erstflug der F-111. Die F-111 hat Lena im vorherigen Beitrag genannt. Die Frage setzt nur voraus, dass es dazu etwas zu erzählen gibt, und nimmt keine bestimmte Einzelheit, Wertung oder Vermutung vorweg. Sie ist daher belegfrei, und es wird keine Behauptung aufgestellt."
+        },
+        {
+          "turn_index": 108,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.99
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 109,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.93
+          },
+          "jev_error": null,
+          "reason": "Felix stellt nur eine Nachfrage zur Dienstzeit bei der Air Force. Sie ist belegfrei, weil sie keine bestimmte Einzelheit, Wertung oder Vermutung vorwegnimmt. Dass die Maschine bei der USAF im Dienst war, hat Lena im vorherigen Beitrag gesagt und der Fakt-Satz stützt es (Einführung in den aktiven Dienst bei der USAF 1967). Das Bezugswort „sie“ meint eindeutig die F-111, das Thema des Artikels."
+        },
+        {
+          "turn_index": 110,
+          "accepted": true,
+          "decided_by": "jev",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "vollstaendig": 0.98
+          },
+          "jev_error": null,
+          "reason": null
+        },
+        {
+          "turn_index": 111,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "vollstaendig": 0.94
+          },
+          "jev_error": null,
+          "reason": "Der Redebeitrag ist eine reine Überleitung (\"lass uns zum Schluss einsammeln, was wir heute gehört haben\") ohne Tatsachenbehauptung und ohne Prämisse. Er enthält keine neue Information und braucht daher keine Fakt-IDs."
+        },
+        {
+          "turn_index": 112,
+          "accepted": true,
+          "decided_by": "llm_judge",
+          "jev_p": {
+            "aussage_0": 0.99,
+            "aussage_1": 0.99,
+            "aussage_2": 0.99,
+            "aussage_3": 0.99,
+            "aussage_4": 0.98,
+            "aussage_5": 0.99,
+            "aussage_6": 0.99,
+            "vollstaendig": 0.94
+          },
+          "jev_error": null,
+          "reason": "Alle Aussagen folgen aus den zitierten Fakt-Sätzen: Schwenkflügel (0008), Bomber trotz F (0035), Aardvark als inoffizieller Spitzname, offiziell übernommen (0009; „bei der Außerdienststellung“ passt zur Zeremonie), F-111F und TFX-Anforderungen (0107; „erst“ entspricht „erste und einzige“), Rettungskapsel (0057), Rosenquist-Gemälde (0235) und Voyager Golden Record (0236). Der Gegenstand ist überall die F-111 und eindeutig. Es gibt keine zusätzlichen Angaben und keine Fragen mit Prämissen; die Überleitung entfällt, der Beitrag besteht nur aus belegten Aussagen."
+        }
+      ],
+      "aliases": {
+        "F1": "273338018-0007",
+        "F2": "273338018-0008",
+        "F3": "273338018-0089",
+        "F4": "273338018-0236",
+        "F5": "273338018-0035",
+        "F6": "273338018-0073",
+        "F7": "273338018-0040",
+        "F8": "273338018-0235",
+        "F9": "273338018-0009",
+        "F10": "273338018-0062",
+        "F11": "273338018-0061",
+        "F12": "273338018-0068",
+        "F13": "273338018-0010",
+        "F14": "273338018-0142",
+        "F15": "273338018-0139",
+        "F16": "273338018-0107",
+        "F17": "273338018-0171",
+        "F18": "273338018-0170",
+        "F19": "273338018-0146",
+        "F20": "273338018-0124",
+        "F21": "273338018-0077",
+        "F22": "273338018-0057",
+        "F23": "273338018-0145",
+        "F24": "273338018-0162",
+        "F25": "273338018-0078",
+        "F26": "273338018-0091",
+        "F27": "273338018-0063",
+        "F28": "273338018-0058",
+        "F29": "273338018-0070",
+        "F30": "273338018-0102",
+        "F31": "273338018-0148",
+        "F32": "273338018-0149",
+        "F33": "273338018-0160",
+        "F34": "273338018-0028",
+        "F35": "273338018-0024",
+        "F36": "273338018-0023",
+        "F37": "273338018-0037",
+        "F38": "273338018-0034",
+        "F39": "273338018-0098",
+        "F40": "273338018-0118",
+        "F41": "273338018-0016",
+        "F42": "273338018-0138",
+        "F43": "273338018-0175",
+        "F44": "273338018-0173",
+        "F45": "273338018-0172",
+        "F46": "273338018-0157",
+        "F47": "273338018-0017",
+        "F48": "273338018-0018",
+        "F49": "273338018-0090",
+        "F50": "273338018-0147",
+        "F51": "273338018-0076",
+        "F52": "273338018-0086",
+        "F53": "273338018-0087",
+        "F54": "273338018-0030",
+        "F55": "273338018-0059",
+        "F56": "273338018-0013",
+        "F57": "273338018-0011",
+        "F58": "273338018-0042",
+        "F59": "273338018-0150",
+        "F60": "273338018-0161",
+        "F61": "273338018-0014",
+        "F62": "273338018-0015",
+        "F63": "273338018-0019",
+        "F64": "273338018-0020",
+        "F65": "273338018-0021",
+        "F66": "273338018-0022",
+        "F67": "273338018-0036",
+        "F68": "273338018-0038",
+        "F69": "273338018-0039",
+        "F70": "273338018-0033",
+        "F71": "273338018-0043",
+        "F72": "273338018-0044",
+        "F73": "268241991-0003",
+        "F74": "245440872-0008",
+        "F75": "271134732-0012",
+        "F76": "271601022-0023",
+        "F77": "268243697-0008",
+        "F78": "269510309-0000",
+        "F79": "271134732-0008",
+        "F80": "270989228-0008",
+        "F81": "268331587-0001",
+        "F82": "268243697-0005"
+      },
+      "regeneration": "continuation",
+      "continued_from": 93,
+      "fresh_reason": null,
+      "continuation_reason": "Der Fakt-Satz nennt den Namen im Plural: \"Crew Module Escape and Survival Systems\". Lena sagt \"Crew Module Escape and Survival System\" im Singular, das ist eine leichte Abweichung. Außerdem beginnt der Redebeitrag mit \"Ja\" und beantwortet damit Felix' Frage nach dem Verlassen des Flugzeugs im Notfall. Der Fakt-Satz beginnt mit \"Dafür\", was sich auf fehlende Schleudersitze bezieht. Das Verlassen im Notfall ergibt sich nur aus dem Kontext und aus dem Wort \"Rettungskapsel\". Die Aussage ist inhaltlich fast belegt, aber die Namensform weicht ab. Das reicht für eine strenge Prüfung nicht ganz aus."
+    }
+  ],
+  "aliases": {
+    "F1": "273338018-0007",
+    "F2": "273338018-0008",
+    "F3": "273338018-0089",
+    "F4": "273338018-0236",
+    "F5": "273338018-0035",
+    "F6": "273338018-0073",
+    "F7": "273338018-0040",
+    "F8": "273338018-0235",
+    "F9": "273338018-0009",
+    "F10": "273338018-0062",
+    "F11": "273338018-0061",
+    "F12": "273338018-0068",
+    "F13": "273338018-0010",
+    "F14": "273338018-0142",
+    "F15": "273338018-0139",
+    "F16": "273338018-0107",
+    "F17": "273338018-0171",
+    "F18": "273338018-0170",
+    "F19": "273338018-0146",
+    "F20": "273338018-0124",
+    "F21": "273338018-0077",
+    "F22": "273338018-0145",
+    "F23": "273338018-0162",
+    "F24": "273338018-0078",
+    "F25": "273338018-0091",
+    "F26": "273338018-0063",
+    "F27": "273338018-0058",
+    "F28": "273338018-0070",
+    "F29": "273338018-0102",
+    "F30": "273338018-0148",
+    "F31": "273338018-0149",
+    "F32": "273338018-0160",
+    "F33": "273338018-0028",
+    "F34": "273338018-0024",
+    "F35": "273338018-0023",
+    "F36": "273338018-0037",
+    "F37": "273338018-0034",
+    "F38": "273338018-0098",
+    "F39": "273338018-0118",
+    "F40": "273338018-0016",
+    "F41": "273338018-0138",
+    "F42": "273338018-0175",
+    "F43": "273338018-0173",
+    "F44": "273338018-0172",
+    "F45": "273338018-0157",
+    "F46": "273338018-0017",
+    "F47": "273338018-0018",
+    "F48": "273338018-0090",
+    "F49": "273338018-0147",
+    "F50": "273338018-0076",
+    "F51": "273338018-0086",
+    "F52": "273338018-0087",
+    "F53": "273338018-0030",
+    "F54": "273338018-0059",
+    "F55": "273338018-0013",
+    "F56": "273338018-0011",
+    "F57": "273338018-0042",
+    "F58": "273338018-0150",
+    "F59": "273338018-0161",
+    "F60": "273338018-0014",
+    "F61": "273338018-0015",
+    "F62": "273338018-0019",
+    "F63": "273338018-0020",
+    "F64": "273338018-0021",
+    "F65": "273338018-0022",
+    "F66": "273338018-0036",
+    "F67": "273338018-0038",
+    "F68": "273338018-0039",
+    "F69": "273338018-0033",
+    "F70": "273338018-0043",
+    "F71": "273338018-0044",
+    "F72": "268241991-0003",
+    "F73": "245440872-0008",
+    "F74": "271134732-0012",
+    "F75": "271601022-0023",
+    "F76": "268243697-0008",
+    "F77": "269510309-0000",
+    "F78": "271134732-0008",
+    "F79": "270989228-0008",
+    "F80": "268331587-0001",
+    "F81": "268243697-0005"
+  }
+}

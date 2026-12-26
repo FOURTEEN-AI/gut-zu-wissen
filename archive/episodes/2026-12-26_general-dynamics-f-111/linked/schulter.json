@@ -1,0 +1,105 @@
+{
+  "title": "Schulter",
+  "revid": 270814068,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-09-26T19:40:03Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Anatomie des Rumpfes",
+    "Kategorie:Körperregion"
+  ],
+  "intro_wikitext": "{{Begriffsklärungshinweis}}\n\nAls '''Schulter''' wird bei [[Wirbeltier]]en einschließlich des [[Mensch]]en die Körperregion um die [[Schultergelenk]]e bezeichnet. Sie besteht aus den Knochen des [[Schultergürtel]]s, dem Kopf des [[Oberarmknochen]]s und den sie umgebenden [[Weichteilgewebe|Weichteilen]]. Anatomisch ist die Schulter des Menschen die Einheit aus Schulterblatt (''Scapula''), Schlüsselbein (''Clavicula'') und dem proximalen Ende des Oberarmknochens (''Humerus'') sowie die dazugehörenden Weichteilstrukturen.\n\nDie Schulter wird in der Anatomie in vier Regionen unterteilt:\n* [[vordere Schultergegend]] (''Trigonum clavipectorale'', das mit Schlüsselbein und Brustmuskel gebildete Dreieck),\n* [[seitliche Schultergegend]] (''Regio deltoidea'', Gebiet des [[Deltamuskel]]s),\n* [[hintere Schultergegend]] (''Regio scapularis'', Gebiet des [[Schulterblatt]]s) und die\n* [[Achsel]]höhle.\n\nDie vordere Schultergegend gehört zur [[Brust]], die hintere zum [[Rücken]].",
+  "segments": [
+    {
+      "id": "270814068-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Als '''Schulter''' wird bei [[Wirbeltier]]en einschließlich des [[Mensch]]en die Körperregion um die [[Schultergelenk]]e bezeichnet.",
+      "plain": null
+    },
+    {
+      "id": "270814068-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie besteht aus den Knochen des [[Schultergürtel]]s, dem Kopf des [[Oberarmknochen]]s und den sie umgebenden [[Weichteilgewebe|Weichteilen]].",
+      "plain": null
+    },
+    {
+      "id": "270814068-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Anatomisch ist die Schulter des Menschen die Einheit aus Schulterblatt (''Scapula''), Schlüsselbein (''Clavicula'') und dem proximalen Ende des Oberarmknochens (''Humerus'') sowie die dazugehörenden Weichteilstrukturen.",
+      "plain": null
+    },
+    {
+      "id": "270814068-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Schulter wird in der Anatomie in vier Regionen unterteilt:",
+      "plain": null
+    },
+    {
+      "id": "270814068-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "[[vordere Schultergegend]] (''Trigonum clavipectorale'', das mit Schlüsselbein und Brustmuskel gebildete Dreieck),",
+      "plain": null
+    },
+    {
+      "id": "270814068-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "[[seitliche Schultergegend]] (''Regio deltoidea'', Gebiet des [[Deltamuskel]]s),",
+      "plain": null
+    },
+    {
+      "id": "270814068-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "[[hintere Schultergegend]] (''Regio scapularis'', Gebiet des [[Schulterblatt]]s) und die",
+      "plain": null
+    },
+    {
+      "id": "270814068-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "[[Achsel]]höhle.",
+      "plain": null
+    },
+    {
+      "id": "270814068-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die vordere Schultergegend gehört zur [[Brust]], die hintere zum [[Rücken]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 270814068,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "270814068-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Anatomisch ist die Schulter des Menschen die Einheit aus Schulterblatt (Scapula), Schlüsselbein (Clavicula) und dem proximalen Ende des Oberarmknochens (Humerus) sowie die dazugehörenden Weichteilstrukturen.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "270814068-0008",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die vordere Schultergegend gehört zur Brust, die hintere zum Rücken.",
+        "context_plain": []
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "270814068-0004",
+        "reason": "not_a_sentence"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "title": "Voyager Golden Record",
+  "revid": 273214497,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-20T03:04:16Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Carl Sagan",
+    "Kategorie:Gebrauchsmusik",
+    "Kategorie:NASA",
+    "Kategorie:Schallplatte",
+    "Kategorie:Voyager-Programm"
+  ],
+  "intro_wikitext": "[[Datei:The Sounds of Earth Record Cover - GPN-2000-001978.jpg|mini|Golden Record Cover mit Gebrauchsanleitung]]\n\nDie '''Voyager Golden Records''' sind Datenplatten mit [[Bilddatei|Bild]]- und [[Audio]]-Informationen, die an Bord der beiden 1977 gestarteten [[Interstellare Raumfahrt|interstellaren]] [[Raumsonde]]n [[Voyager&nbsp;1]] und [[Voyager&nbsp;2]] angebracht sind. Die Datenplatten wurden als [[Botschaften an Außerirdische]] in der Hoffnung hergestellt, etwaige intelligente, [[Außerirdisches Leben|außerirdische Lebensformen]] könnten dadurch von der [[Menschheit]] und ihrer Position im [[Universum]] erfahren, auch wenn die Wahrscheinlichkeit dafür äußerst gering ist und die Menschheit dann vielleicht nicht mehr existiert. Mit einer geschätzten Lebensdauer von 500 Millionen Jahren sollen die Platten aber zumindest Zeugnis darüber ablegen, dass es Menschen gegeben hat.\n\nDie Platten wurden von einem Forscherteam entworfen, das von [[Carl Sagan]] geleitet wurde. Das wissenschaftliche ''Voyager Golden Record Team'' bestand weiterhin aus [[Philip Morrison]], [[Frank Drake]], [[Alastair Cameron|A.G.W. Cameron]], [[Leslie Orgel]], [[Barney Oliver|Bernard M. Oliver]] und [[Stephen Toulmin]]. Als externe Berater wurden [[Isaac Asimov]], [[Arthur C. Clarke]] und [[Robert A. Heinlein]] konsultiert.<ref>Fernando J. Ballesteros: ''E. T. talk: how will we communicate with intelligent life on other worlds?'' Springer, New York 2010, ISBN 978-1-4419-6088-7, S.&nbsp;144.</ref>",
+  "segments": [
+    {
+      "id": "273214497-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Voyager Golden Records''' sind Datenplatten mit [[Bilddatei|Bild]]- und [[Audio]]-Informationen, die an Bord der beiden 1977 gestarteten [[Interstellare Raumfahrt|interstellaren]] [[Raumsonde]]n [[Voyager&nbsp;1]] und [[Voyager&nbsp;2]] angebracht sind.",
+      "plain": null
+    },
+    {
+      "id": "273214497-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Datenplatten wurden als [[Botschaften an Außerirdische]] in der Hoffnung hergestellt, etwaige intelligente, [[Außerirdisches Leben|außerirdische Lebensformen]] könnten dadurch von der [[Menschheit]] und ihrer Position im [[Universum]] erfahren, auch wenn die Wahrscheinlichkeit dafür äußerst gering ist und die Menschheit dann vielleicht nicht mehr existiert.",
+      "plain": null
+    },
+    {
+      "id": "273214497-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Mit einer geschätzten Lebensdauer von 500 Millionen Jahren sollen die Platten aber zumindest Zeugnis darüber ablegen, dass es Menschen gegeben hat.",
+      "plain": null
+    },
+    {
+      "id": "273214497-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Platten wurden von einem Forscherteam entworfen, das von [[Carl Sagan]] geleitet wurde.",
+      "plain": null
+    },
+    {
+      "id": "273214497-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Das wissenschaftliche ''Voyager Golden Record Team'' bestand weiterhin aus [[Philip Morrison]], [[Frank Drake]], [[Alastair Cameron|A.G.W. Cameron]], [[Leslie Orgel]], [[Barney Oliver|Bernard M. Oliver]] und [[Stephen Toulmin]].",
+      "plain": null
+    },
+    {
+      "id": "273214497-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Als externe Berater wurden [[Isaac Asimov]], [[Arthur C. Clarke]] und [[Robert A. Heinlein]] konsultiert.<ref>Fernando J. Ballesteros: ''E. T. talk: how will we communicate with intelligent life on other worlds?'' Springer, New York 2010, ISBN 978-1-4419-6088-7, S.&nbsp;144.</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 273214497,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "273214497-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Voyager Golden Records sind Datenplatten mit Bild- und Audio-Informationen, die an Bord der beiden 1977 gestarteten interstellaren Raumsonden Voyager 1 und Voyager 2 angebracht sind.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "273214497-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "273214497-0000"
+        ],
+        "plain": "Die Datenplatten wurden als Botschaften an Außerirdische in der Hoffnung hergestellt, etwaige intelligente, außerirdische Lebensformen könnten dadurch von der Menschheit und ihrer Position im Universum erfahren, auch wenn die Wahrscheinlichkeit dafür äußerst gering ist und die Menschheit dann vielleicht nicht mehr existiert.",
+        "context_plain": [
+          "Die Voyager Golden Records sind Datenplatten mit Bild- und Audio-Informationen, die an Bord der beiden 1977 gestarteten interstellaren Raumsonden Voyager 1 und Voyager 2 angebracht sind."
+        ]
+      },
+      {
+        "segment_id": "273214497-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "273214497-0001"
+        ],
+        "plain": "Mit einer geschätzten Lebensdauer von 500 Millionen Jahren sollen die Platten aber zumindest Zeugnis darüber ablegen, dass es Menschen gegeben hat.",
+        "context_plain": [
+          "Die Datenplatten wurden als Botschaften an Außerirdische in der Hoffnung hergestellt, etwaige intelligente, außerirdische Lebensformen könnten dadurch von der Menschheit und ihrer Position im Universum erfahren, auch wenn die Wahrscheinlichkeit dafür äußerst gering ist und die Menschheit dann vielleicht nicht mehr existiert."
+        ]
+      },
+      {
+        "segment_id": "273214497-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "273214497-0002"
+        ],
+        "plain": "Die Platten wurden von einem Forscherteam entworfen, das von Carl Sagan geleitet wurde.",
+        "context_plain": [
+          "Mit einer geschätzten Lebensdauer von 500 Millionen Jahren sollen die Platten aber zumindest Zeugnis darüber ablegen, dass es Menschen gegeben hat."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Pop Art",
+  "revid": 272402579,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-23T09:50:16Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Pop Art",
+    "Kategorie:Stilrichtung in der Malerei"
+  ],
+  "intro_wikitext": "[[Datei:LOVE sculpture NY cropped.jpg|mini|Skulptur ''Love'' von [[Robert Indiana]] in [[New York City]], [[USA]]]]\n\nDie '''Pop Art''' (auch '''Pop-Art''') ist eine [[Kunst]]richtung, vor allem in der [[Malerei]] und [[Skulptur]], die Mitte der 1950er Jahre unabhängig voneinander in [[Vereinigtes Königreich|Großbritannien]] und den [[Vereinigte Staaten|USA]] entstand, und in den 1960er Jahren zu einer vorherrschenden künstlerischen Ausdrucksform [[Nordamerika]]s und [[Europa]]s wurde.\n\nDie Motive sind häufig der Alltagskultur, der Welt des [[Konsumgesellschaft|Konsums]], den Massenmedien und der Werbung entnommen, wobei die Darstellung in [[Fotorealismus|fotorealistischer]] und meist überdimensionierter Abbildung erfolgt.",
+  "segments": [
+    {
+      "id": "272402579-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Pop Art''' (auch '''Pop-Art''') ist eine [[Kunst]]richtung, vor allem in der [[Malerei]] und [[Skulptur]], die Mitte der 1950er Jahre unabhängig voneinander in [[Vereinigtes Königreich|Großbritannien]] und den [[Vereinigte Staaten|USA]] entstand, und in den 1960er Jahren zu einer vorherrschenden künstlerischen Ausdrucksform [[Nordamerika]]s und [[Europa]]s wurde.",
+      "plain": null
+    },
+    {
+      "id": "272402579-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Motive sind häufig der Alltagskultur, der Welt des [[Konsumgesellschaft|Konsums]], den Massenmedien und der Werbung entnommen, wobei die Darstellung in [[Fotorealismus|fotorealistischer]] und meist überdimensionierter Abbildung erfolgt.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272402579,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272402579-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Pop Art (auch Pop-Art) ist eine Kunstrichtung, vor allem in der Malerei und Skulptur, die Mitte der 1950er Jahre unabhängig voneinander in Großbritannien und den USA entstand, und in den 1960er Jahren zu einer vorherrschenden künstlerischen Ausdrucksform Nordamerikas und Europas wurde.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272402579-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272402579-0000"
+        ],
+        "plain": "Die Motive sind häufig der Alltagskultur, der Welt des Konsums, den Massenmedien und der Werbung entnommen, wobei die Darstellung in fotorealistischer und meist überdimensionierter Abbildung erfolgt.",
+        "context_plain": [
+          "Die Pop Art (auch Pop-Art) ist eine Kunstrichtung, vor allem in der Malerei und Skulptur, die Mitte der 1950er Jahre unabhängig voneinander in Großbritannien und den USA entstand, und in den 1960er Jahren zu einer vorherrschenden künstlerischen Ausdrucksform Nordamerikas und Europas wurde."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

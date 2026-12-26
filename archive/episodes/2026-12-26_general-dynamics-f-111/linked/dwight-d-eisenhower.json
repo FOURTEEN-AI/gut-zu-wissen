@@ -1,0 +1,99 @@
+{
+  "title": "Dwight D. Eisenhower",
+  "revid": 272182144,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-15T11:03:23Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Absolvent der United States Military Academy",
+    "Kategorie:Absolvent des United States Army Command and General Staff College",
+    "Kategorie:Armeegeneral (United States Army)",
+    "Kategorie:Autor",
+    "Kategorie:Chief of Staff of the Army (Vereinigte Staaten)",
+    "Kategorie:Dwight D. Eisenhower",
+    "Kategorie:Geboren 1890",
+    "Kategorie:Gestorben 1969",
+    "Kategorie:Honorary Knight Grand Cross des Order of the Bath",
+    "Kategorie:Kommandierender General der 7. US-Armee",
+    "Kategorie:Literatur (20. Jahrhundert)",
+    "Kategorie:Literatur (Englisch)",
+    "Kategorie:Mann",
+    "Kategorie:Militärisch-industrieller Komplex",
+    "Kategorie:Mitglied der Ehrenlegion (Großkreuz)",
+    "Kategorie:Mitglied der Republikanischen Partei",
+    "Kategorie:Mitglied im Council on Foreign Relations",
+    "Kategorie:Namensgeber für ein Schiff",
+    "Kategorie:Person im Zweiten Weltkrieg (Vereinigte Staaten)",
+    "Kategorie:Politische Literatur",
+    "Kategorie:Präsident (Columbia University)",
+    "Kategorie:Präsident der Vereinigten Staaten",
+    "Kategorie:Supreme Allied Commander Europe",
+    "Kategorie:Träger des Atoms for Peace Award",
+    "Kategorie:Träger des Chakri-Ordens",
+    "Kategorie:Träger des Chrysanthemenordens (Großkreuz mit Ordenskette)",
+    "Kategorie:Träger des Elefanten-Ordens",
+    "Kategorie:Träger des Großen Goldenen Ehrenzeichens am Bande für Verdienste um die Republik Österreich",
+    "Kategorie:Träger des Ordens Legion of Merit",
+    "Kategorie:Träger des Sowjetischen Siegesordens",
+    "Kategorie:US-Amerikaner"
+  ],
+  "intro_wikitext": "[[Datei:Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg|mini|Dwight D. Eisenhower (1959)\n[[Datei:Dwight Eisenhower Signature.svg|rahmenlos|klasse=skin-invert-image|Unterschrift von Dwight D. Eisenhower]]]]\n\n'''Dwight David „Ike“ Eisenhower''' (* [[14. Oktober]] [[1890]] in [[Denison (Texas)|Denison]], [[Texas]], als ''David Dwight Eisenhower''; † [[28. März]] [[1969]] in [[Washington, D.C.]]) war ein [[Vereinigte Staaten|US-amerikanischer]] [[General of the Army (USA)|General of the Army]] und während des [[Zweiter Weltkrieg|Zweiten Weltkriegs]] [[Oberbefehlshaber|Supreme Commander]] der [[Supreme Headquarters Allied Expeditionary Force|Supreme Headquarters, Allied Expeditionary Force]] (SHAEF) in Europa. Als Politiker der [[Republikanische Partei|Republikanischen Partei]] war Eisenhower von 1953 bis 1961 der [[Liste der Präsidenten der Vereinigten Staaten|34.]] [[Präsident der Vereinigten Staaten]]. In seine Amtszeit fiel die [[Tauwetter-Periode]] des [[Kalter Krieg|Kalten Kriegs]], die Beendigung des [[Koreakrieg]]s, der [[Sputnikschock]] und das Ende der [[McCarthy-Ära]].",
+  "segments": [
+    {
+      "id": "272182144-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Dwight David „Ike“ Eisenhower''' (* [[14. Oktober]] [[1890]] in [[Denison (Texas)|Denison]], [[Texas]], als ''David Dwight Eisenhower''; † [[28. März]] [[1969]] in [[Washington, D.C.]]) war ein [[Vereinigte Staaten|US-amerikanischer]] [[General of the Army (USA)|General of the Army]] und während des [[Zweiter Weltkrieg|Zweiten Weltkriegs]] [[Oberbefehlshaber|Supreme Commander]] der [[Supreme Headquarters Allied Expeditionary Force|Supreme Headquarters, Allied Expeditionary Force]] (SHAEF) in Europa.",
+      "plain": null
+    },
+    {
+      "id": "272182144-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Als Politiker der [[Republikanische Partei|Republikanischen Partei]] war Eisenhower von 1953 bis 1961 der [[Liste der Präsidenten der Vereinigten Staaten|34.]] [[Präsident der Vereinigten Staaten]].",
+      "plain": null
+    },
+    {
+      "id": "272182144-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "In seine Amtszeit fiel die [[Tauwetter-Periode]] des [[Kalter Krieg|Kalten Kriegs]], die Beendigung des [[Koreakrieg]]s, der [[Sputnikschock]] und das Ende der [[McCarthy-Ära]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272182144,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272182144-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Dwight David „Ike“ Eisenhower (* 14. Oktober 1890 in Denison, Texas, als David Dwight Eisenhower; † 28. März 1969 in Washington, D.C.) war ein US-amerikanischer General of the Army und während des Zweiten Weltkriegs Supreme Commander der Supreme Headquarters, Allied Expeditionary Force (SHAEF) in Europa.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272182144-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Als Politiker der Republikanischen Partei war Eisenhower von 1953 bis 1961 der 34. Präsident der Vereinigten Staaten.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272182144-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272182144-0001"
+        ],
+        "plain": "In seine Amtszeit fiel die Tauwetter-Periode des Kalten Kriegs, die Beendigung des Koreakriegs, der Sputnikschock und das Ende der McCarthy-Ära.",
+        "context_plain": [
+          "Als Politiker der Republikanischen Partei war Eisenhower von 1953 bis 1961 der 34. Präsident der Vereinigten Staaten."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

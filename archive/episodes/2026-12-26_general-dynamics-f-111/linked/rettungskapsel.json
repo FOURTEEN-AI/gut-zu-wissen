@@ -1,0 +1,105 @@
+{
+  "title": "Rettungskapsel",
+  "revid": 272059913,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-11T00:18:22Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Behälter nach Verwendung",
+    "Kategorie:Flugsicherheit",
+    "Kategorie:Raumfahrttechnik",
+    "Kategorie:Rettungsboot",
+    "Kategorie:Science-Fiction-Konzept",
+    "Kategorie:Sicherheit in der Raumfahrt",
+    "Kategorie:Sicherheit in der Schifffahrt",
+    "Kategorie:U-Boot",
+    "Kategorie:Verkehrssicherheitsausrüstung",
+    "Kategorie:Wikipedia:Redundanz Februar 2024"
+  ],
+  "intro_wikitext": "[[Datei:B-58A Escape capsule.jpg|mini|Rettungskapsel eines [[Convair B-58|B-58-Bombers]]]]\n\nEine '''Rettungskapsel''', manchmal auch '''Fluchtkapsel''', ist ein [[Rettungsmittel]] und kann Teil der Notfallausrüstung eines Fahrzeugs oder eines [[Habitat#Lebensraum des Menschen|Habitats]] sein. Sie schließt ihre Insassen während einer [[Evakuierung]] ein und schützt sie vor den Umgebungsbedingungen. Dies kann eine grundsätzlich lebensfeindliche Umgebung wie Unterwasser oder im Weltraum sein. Sie kann aber auch durch Begleiterscheinungen der Ereignisse entstanden sein, die eine Evakuierung notwendig machen, beispielsweise Rauch, Trümmerflug oder Feuer nach Unfällen oder kriegerischen Handlungen.",
+  "segments": [
+    {
+      "id": "272059913-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Eine '''Rettungskapsel''', manchmal auch '''Fluchtkapsel''', ist ein [[Rettungsmittel]] und kann Teil der Notfallausrüstung eines Fahrzeugs oder eines [[Habitat#Lebensraum des Menschen|Habitats]] sein.",
+      "plain": null
+    },
+    {
+      "id": "272059913-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie schließt ihre Insassen während einer [[Evakuierung]] ein und schützt sie vor den Umgebungsbedingungen.",
+      "plain": null
+    },
+    {
+      "id": "272059913-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Dies kann eine grundsätzlich lebensfeindliche Umgebung wie Unterwasser oder im Weltraum sein.",
+      "plain": null
+    },
+    {
+      "id": "272059913-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie kann aber auch durch Begleiterscheinungen der Ereignisse entstanden sein, die eine Evakuierung notwendig machen, beispielsweise Rauch, Trümmerflug oder Feuer nach Unfällen oder kriegerischen Handlungen.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272059913,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272059913-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Eine Rettungskapsel, manchmal auch Fluchtkapsel, ist ein Rettungsmittel und kann Teil der Notfallausrüstung eines Fahrzeugs oder eines Habitats sein.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272059913-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272059913-0000"
+        ],
+        "plain": "Sie schließt ihre Insassen während einer Evakuierung ein und schützt sie vor den Umgebungsbedingungen.",
+        "context_plain": [
+          "Eine Rettungskapsel, manchmal auch Fluchtkapsel, ist ein Rettungsmittel und kann Teil der Notfallausrüstung eines Fahrzeugs oder eines Habitats sein."
+        ]
+      },
+      {
+        "segment_id": "272059913-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272059913-0001"
+        ],
+        "plain": "Dies kann eine grundsätzlich lebensfeindliche Umgebung wie Unterwasser oder im Weltraum sein.",
+        "context_plain": [
+          "Sie schließt ihre Insassen während einer Evakuierung ein und schützt sie vor den Umgebungsbedingungen."
+        ]
+      },
+      {
+        "segment_id": "272059913-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272059913-0000",
+          "272059913-0001",
+          "272059913-0002"
+        ],
+        "plain": "Sie kann aber auch durch Begleiterscheinungen der Ereignisse entstanden sein, die eine Evakuierung notwendig machen, beispielsweise Rauch, Trümmerflug oder Feuer nach Unfällen oder kriegerischen Handlungen.",
+        "context_plain": [
+          "Eine Rettungskapsel, manchmal auch Fluchtkapsel, ist ein Rettungsmittel und kann Teil der Notfallausrüstung eines Fahrzeugs oder eines Habitats sein.",
+          "Sie schließt ihre Insassen während einer Evakuierung ein und schützt sie vor den Umgebungsbedingungen.",
+          "Dies kann eine grundsätzlich lebensfeindliche Umgebung wie Unterwasser oder im Weltraum sein."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

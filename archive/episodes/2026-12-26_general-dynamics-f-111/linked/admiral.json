@@ -1,0 +1,38 @@
+{
+  "title": "Admiral",
+  "revid": 273312531,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-23T15:15:29Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Admiralsdienstgrad",
+    "Kategorie:Dienstgrad (Nationale Volksarmee)",
+    "Kategorie:Dienstgrad für Marineuniformträger (Bundeswehr)",
+    "Kategorie:Wikipedia:Defekte Weblinks/Ungeprüfte Archivlinks 2026-06"
+  ],
+  "intro_wikitext": "{{Begriffsklärungshinweis}}\n[[Datei:Wellershoff.JPG|mini|Admiral [[Dieter Wellershoff (Admiral)|Dieter Wellershoff]], [[Generalinspekteur der Bundeswehr]] (1991)]]\n'''Admiral''' ([[Plural]]: ''Admirale'', selten auch ''Admiräle''<ref>{{Literatur |Autor= |Titel=Duden, Das Fremdwörterbuch |Band=5 |Verlag=Dudenverlag |Ort=Mannheim |Datum=2015 |ISBN=978-3-411-04061-2}}</ref>) ist ein [[Dienstgrad]] der [[Marine]]streitkräfte in den meisten Staaten und häufig zugleich die Sammelbezeichnung für die Gruppe der [[Flaggoffizier]]e, also aller Admiralsdienstgrade.",
+  "segments": [
+    {
+      "id": "273312531-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Admiral''' ([[Plural]]: ''Admirale'', selten auch ''Admiräle''<ref>{{Literatur |Autor= |Titel=Duden, Das Fremdwörterbuch |Band=5 |Verlag=Dudenverlag |Ort=Mannheim |Datum=2015 |ISBN=978-3-411-04061-2}}</ref>) ist ein [[Dienstgrad]] der [[Marine]]streitkräfte in den meisten Staaten und häufig zugleich die Sammelbezeichnung für die Gruppe der [[Flaggoffizier]]e, also aller Admiralsdienstgrade.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 273312531,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "273312531-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Admiral (Plural: Admirale, selten auch Admiräle) ist ein Dienstgrad der Marinestreitkräfte in den meisten Staaten und häufig zugleich die Sammelbezeichnung für die Gruppe der Flaggoffiziere, also aller Admiralsdienstgrade.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

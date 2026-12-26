@@ -1,0 +1,106 @@
+{
+  "title": "Boeing 727",
+  "revid": 271939018,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-06T17:39:21Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Boeing-Luftfahrzeug",
+    "Kategorie:Boeing 727",
+    "Kategorie:Dreistrahliges Flugzeug",
+    "Kategorie:Erstflug 1963",
+    "Kategorie:Flugzeug mit T-Leitwerk",
+    "Kategorie:Frachtflugzeug",
+    "Kategorie:Mittelstreckenflugzeug",
+    "Kategorie:Schmalrumpfflugzeug"
+  ],
+  "intro_wikitext": "{{Infobox Flugzeug\n|Name                = Boeing 727\n|Bild                = [[Datei:Boeing 727-200 Advanced Champion LAX.jpg|300px|Boeing 727-200 der Champion Air]]<br />''Boeing 727-200 der [[Champion Air]]''\n|Typ                 = [[Strahltriebwerk|Dreistrahliges]] [[Schmalrumpfflugzeug]]\n|Entwicklungsland    = {{USA}}\n|Hersteller          = [[Boeing|Boeing Commercial Airplanes]]\n|Erstflug            = 6. Februar 1963\n|Indienststellung    = 1. Februar 1964\n|Produktionszeitraum = 1963 bis 1984\n|Stückzahl           = 1832\n}}\n\nDie '''Boeing 727''' ist ein [[Strahltriebwerk|dreistrahliges]] [[Verkehrsflugzeug]] des US-amerikanischen [[Flugzeughersteller]]s [[Boeing]] in [[Tiefdecker]]auslegung für den Passagier- und Frachttransport auf Mittel- und Kurzstrecken. Mit 1832 hergestellten Exemplaren war die Boeing 727 eine Zeit lang das meistgebaute Strahlverkehrsflugzeug der Welt, bis sie darin von der [[Boeing 737]] abgelöst wurde.",
+  "segments": [
+    {
+      "id": "271939018-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Typ                 = [[Strahltriebwerk|Dreistrahliges]] [[Schmalrumpfflugzeug]]",
+      "plain": "Infobox Flugzeug – Typ: Dreistrahliges Schmalrumpfflugzeug"
+    },
+    {
+      "id": "271939018-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Entwicklungsland    = {{USA}}",
+      "plain": "Infobox Flugzeug – Entwurfsland: Vereinigte Staaten"
+    },
+    {
+      "id": "271939018-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Hersteller          = [[Boeing|Boeing Commercial Airplanes]]",
+      "plain": "Infobox Flugzeug – Hersteller: Boeing Commercial Airplanes"
+    },
+    {
+      "id": "271939018-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Erstflug            = 6. Februar 1963",
+      "plain": "Infobox Flugzeug – Erstflug: 6. Februar 1963"
+    },
+    {
+      "id": "271939018-0004",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Indienststellung    = 1. Februar 1964",
+      "plain": "Infobox Flugzeug – Indienststellung: 1. Februar 1964"
+    },
+    {
+      "id": "271939018-0005",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Produktionszeitraum = 1963 bis 1984",
+      "plain": "Infobox Flugzeug – Produktionszeit: 1963 bis 1984"
+    },
+    {
+      "id": "271939018-0006",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Flugzeug | Stückzahl           = 1832",
+      "plain": "Infobox Flugzeug – Stückzahl: 1832"
+    },
+    {
+      "id": "271939018-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Boeing 727''' ist ein [[Strahltriebwerk|dreistrahliges]] [[Verkehrsflugzeug]] des US-amerikanischen [[Flugzeughersteller]]s [[Boeing]] in [[Tiefdecker]]auslegung für den Passagier- und Frachttransport auf Mittel- und Kurzstrecken.",
+      "plain": null
+    },
+    {
+      "id": "271939018-0008",
+      "type": "sentence",
+      "section": "",
+      "raw": "Mit 1832 hergestellten Exemplaren war die Boeing 727 eine Zeit lang das meistgebaute Strahlverkehrsflugzeug der Welt, bis sie darin von der [[Boeing 737]] abgelöst wurde.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271939018,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271939018-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Boeing 727 ist ein dreistrahliges Verkehrsflugzeug des US-amerikanischen Flugzeugherstellers Boeing in Tiefdeckerauslegung für den Passagier- und Frachttransport auf Mittel- und Kurzstrecken.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271939018-0008",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Mit 1832 hergestellten Exemplaren war die Boeing 727 eine Zeit lang das meistgebaute Strahlverkehrsflugzeug der Welt, bis sie darin von der Boeing 737 abgelöst wurde.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

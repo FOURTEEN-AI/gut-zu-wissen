@@ -1,0 +1,78 @@
+{
+  "title": "Sauerstoffmaske",
+  "revid": 254388372,
+  "revision_status": "sighted",
+  "revision_timestamp": "2025-03-21T00:15:46Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Flugmedizin",
+    "Kategorie:Luftfahrttechnik"
+  ],
+  "intro_wikitext": "Eine '''Sauerstoffmaske''' (engl. ''oxygen mask'') ist eine Vorrichtung, die das Gesicht bzw. Nase und Mund bedeckt, um das Einatmen von  reinem [[Sauerstoff]] oder eines Atemgasgemisches unter erschwerten Bedingungen zu ermöglichen.\nDarunter fallen verringerter [[Erdatmosphäre|atmosphärischer]] [[Druck (Physik)|Druck]], [[Stoffreinheit#Verunreinigung (Kontamination)|kontaminierte]] Umgebung oder eine [[Hypoxie (Medizin)|Hypoxie]].\n\nDiese Art von [[Maske]] wird meist benutzt, um von einem Behälter aus mit Hilfe eines Schlauches, an dessen Ende ein Maskenkörper angebracht ist, das Sauerstoff- oder Atemluftgemisch in die Atemwege zu führen. Die Sauerstoffmaske kann aus [[Kunststoff]], [[Silikon]] oder [[Gummi]] bestehen. Es wird – neben unterschiedlichen Herstellertypen – zwischen Voll- und Halbmasken unterschieden. Letztere umschließen beim Menschen Nase und Mund, während  Vollmasken auch die Augenpartie mit abdecken.\n\nDamit die Sauerstoffmaske eng am Gesicht anliegt, ist das Tragen von Bärten in einigen Berufen – z. B. Pilot – eingeschränkt bzw. ganz untersagt.<ref>{{Internetquelle |url=https://futurezone.at/digital-life/warum-piloten-keinen-bart-haben-duerfen-gesichtsbehaarung-grund-sauerstoffmaske-sicherheit/402911429 |titel=Deshalb dürfen Piloten keine Bärte haben |werk=www.futurezone.at |datum=2024-06-11 |abruf=2024-09-08}}</ref>",
+  "segments": [
+    {
+      "id": "254388372-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Eine '''Sauerstoffmaske''' (engl. ''oxygen mask'') ist eine Vorrichtung, die das Gesicht bzw. Nase und Mund bedeckt, um das Einatmen von  reinem [[Sauerstoff]] oder eines Atemgasgemisches unter erschwerten Bedingungen zu ermöglichen.",
+      "plain": null
+    },
+    {
+      "id": "254388372-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Darunter fallen verringerter [[Erdatmosphäre|atmosphärischer]] [[Druck (Physik)|Druck]], [[Stoffreinheit#Verunreinigung (Kontamination)|kontaminierte]] Umgebung oder eine [[Hypoxie (Medizin)|Hypoxie]].",
+      "plain": null
+    },
+    {
+      "id": "254388372-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Diese Art von [[Maske]] wird meist benutzt, um von einem Behälter aus mit Hilfe eines Schlauches, an dessen Ende ein Maskenkörper angebracht ist, das Sauerstoff- oder Atemluftgemisch in die Atemwege zu führen.",
+      "plain": null
+    },
+    {
+      "id": "254388372-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Sauerstoffmaske kann aus [[Kunststoff]], [[Silikon]] oder [[Gummi]] bestehen.",
+      "plain": null
+    },
+    {
+      "id": "254388372-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Es wird – neben unterschiedlichen Herstellertypen – zwischen Voll- und Halbmasken unterschieden.",
+      "plain": null
+    },
+    {
+      "id": "254388372-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Letztere umschließen beim Menschen Nase und Mund, während  Vollmasken auch die Augenpartie mit abdecken.",
+      "plain": null
+    },
+    {
+      "id": "254388372-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "Damit die Sauerstoffmaske eng am Gesicht anliegt, ist das Tragen von Bärten in einigen Berufen – z. B. Pilot – eingeschränkt bzw. ganz untersagt.<ref>{{Internetquelle |url=https://futurezone.at/digital-life/warum-piloten-keinen-bart-haben-duerfen-gesichtsbehaarung-grund-sauerstoffmaske-sicherheit/402911429 |titel=Deshalb dürfen Piloten keine Bärte haben |werk=www.futurezone.at |datum=2024-06-11 |abruf=2024-09-08}}</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 254388372,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "254388372-0006",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Damit die Sauerstoffmaske eng am Gesicht anliegt, ist das Tragen von Bärten in einigen Berufen – z. B. Pilot – eingeschränkt bzw. ganz untersagt.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

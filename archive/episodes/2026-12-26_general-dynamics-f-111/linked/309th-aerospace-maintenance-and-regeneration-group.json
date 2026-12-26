@@ -1,0 +1,140 @@
+{
+  "title": "309th Aerospace Maintenance and Regeneration Group",
+  "revid": 269510309,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-08-09T10:52:04Z",
+  "fetched_at": "2026-12-26T09:59:22Z",
+  "categories": [
+    "Kategorie:Flugzeugfriedhof",
+    "Kategorie:Gegründet 1946",
+    "Kategorie:Militärische Einrichtung in Arizona",
+    "Kategorie:Organisation (Tucson)"
+  ],
+  "intro_wikitext": "[[Bild:309th AMARG at Davis-Monthan Air Force Base 150327-N-MV308-544.jpg|thumb|250px|Blick über diverse abgestellte Flugzeuge im AMARG]]\n[[Bild:B52sdestroyed.jpg|thumb|250px|Verschrottung von [[Boeing B-52|B-52-Bombern]] im AMARC]]\n[[Bild:Republic F-84 Thunderjets being scrapped at the MASDC at Tucson, Arizona (USA), circa in the 1960s.jpg|thumb|250px|Ausgemusterte [[Republic F-84|F-84 Thunderjet]] im Juni 1980 im AMARC]]\nDie '''309th Aerospace Maintenance and Regeneration Group (AMARG)''' ist das zentrale Lager für stillgelegte Luftfahrzeuge der [[US-Streitkräfte]] und einiger Bundesbehörden. Die offizielle Bezeichnung lautete bis April 2007 ''Aerospace Maintenance and Regeneration Center'' (AMARC).   \n\nEs wird als [[Flugzeugfriedhof]] genutzt. Überflüssig gewordene Luftfahrzeuge schlachtet das AMARG sukzessive aus, lagert und verwertet die gewonnenen Ersatzteile. Der übrig gebliebene [[Schrott]] wird an umliegende Händler verkauft. Andere Flugzeuge werden konserviert, um sie bei Bedarf wieder flugtauglich herzurichten. \n\nAMARG ist einer der weltweit größten Flugzeugfriedhöfe. Im nahe gelegenen privat geführten ''[[Pima Air & Space Museum]]'' sind einige vom AMARG übernommene Flugzeuge ausgestellt.",
+  "segments": [
+    {
+      "id": "269510309-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''309th Aerospace Maintenance and Regeneration Group (AMARG)''' ist das zentrale Lager für stillgelegte Luftfahrzeuge der [[US-Streitkräfte]] und einiger Bundesbehörden.",
+      "plain": null
+    },
+    {
+      "id": "269510309-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die offizielle Bezeichnung lautete bis April 2007 ''Aerospace Maintenance and Regeneration Center'' (AMARC).",
+      "plain": null
+    },
+    {
+      "id": "269510309-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Es wird als [[Flugzeugfriedhof]] genutzt.",
+      "plain": null
+    },
+    {
+      "id": "269510309-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Überflüssig gewordene Luftfahrzeuge schlachtet das AMARG sukzessive aus, lagert und verwertet die gewonnenen Ersatzteile.",
+      "plain": null
+    },
+    {
+      "id": "269510309-0004",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der übrig gebliebene [[Schrott]] wird an umliegende Händler verkauft.",
+      "plain": null
+    },
+    {
+      "id": "269510309-0005",
+      "type": "sentence",
+      "section": "",
+      "raw": "Andere Flugzeuge werden konserviert, um sie bei Bedarf wieder flugtauglich herzurichten.",
+      "plain": null
+    },
+    {
+      "id": "269510309-0006",
+      "type": "sentence",
+      "section": "",
+      "raw": "AMARG ist einer der weltweit größten Flugzeugfriedhöfe.",
+      "plain": null
+    },
+    {
+      "id": "269510309-0007",
+      "type": "sentence",
+      "section": "",
+      "raw": "Im nahe gelegenen privat geführten ''[[Pima Air & Space Museum]]'' sind einige vom AMARG übernommene Flugzeuge ausgestellt.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 269510309,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "269510309-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die 309th Aerospace Maintenance and Regeneration Group (AMARG) ist das zentrale Lager für stillgelegte Luftfahrzeuge der US-Streitkräfte und einiger Bundesbehörden.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "269510309-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "269510309-0000"
+        ],
+        "plain": "Die offizielle Bezeichnung lautete bis April 2007 Aerospace Maintenance and Regeneration Center (AMARC).",
+        "context_plain": [
+          "Die 309th Aerospace Maintenance and Regeneration Group (AMARG) ist das zentrale Lager für stillgelegte Luftfahrzeuge der US-Streitkräfte und einiger Bundesbehörden."
+        ]
+      },
+      {
+        "segment_id": "269510309-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Überflüssig gewordene Luftfahrzeuge schlachtet das AMARG sukzessive aus, lagert und verwertet die gewonnenen Ersatzteile.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "269510309-0004",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "269510309-0003"
+        ],
+        "plain": "Der übrig gebliebene Schrott wird an umliegende Händler verkauft.",
+        "context_plain": [
+          "Überflüssig gewordene Luftfahrzeuge schlachtet das AMARG sukzessive aus, lagert und verwertet die gewonnenen Ersatzteile."
+        ]
+      },
+      {
+        "segment_id": "269510309-0007",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "269510309-0006"
+        ],
+        "plain": "Im nahe gelegenen privat geführten Pima Air & Space Museum sind einige vom AMARG übernommene Flugzeuge ausgestellt.",
+        "context_plain": [
+          "AMARG ist einer der weltweit größten Flugzeugfriedhöfe."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "269510309-0005",
+        "reason": "context_invalid"
+      },
+      {
+        "segment_id": "269510309-0006",
+        "reason": "too_short"
+      }
+    ]
+  }
+}
