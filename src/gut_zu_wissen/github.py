@@ -2,7 +2,8 @@
 
 `HttpIssues` talks to the REST API with the workflow's `GITHUB_TOKEN`; tests use fakes and
 `httpx.MockTransport`, CI never calls the live API. Only what the review loop needs: open an
-issue, comment on it, list its comments, close it once its review is answered. `HttpWorkflows`
+issue, comment on it, list its comments, close it once its review is answered. `HttpArtifacts` tells
+whether the audio of a run still exists (`autopublish.py`). `HttpWorkflows`
 starts a workflow (the Pages build after a live status change, `progress.py`).
 """
 
@@ -114,6 +115,26 @@ class HttpIssues:
         if response.status_code >= 400:
             raise GitHubError(f"GitHub answered {response.status_code}: {response.text[:500]}")
         return response
+
+
+class HttpArtifacts:
+    """Reads the artifacts of workflow runs; needs the permission `actions: read`."""
+
+    def __init__(
+        self,
+        repository: str,
+        token: str,
+        api_url: str = "https://api.github.com",
+        client: httpx.Client | None = None,
+    ) -> None:
+        self._issues = HttpIssues(repository, token, api_url, client)
+        self._base = f"{api_url.rstrip('/')}/repos/{repository}/actions/runs"
+
+    def available(self, run_id: str, name: str) -> bool:
+        """Whether the run still has an artifact `name` that is neither deleted nor expired."""
+        url = f"{self._base}/{run_id}/artifacts?name={name}"
+        artifacts = self._issues._send("GET", url).json()["artifacts"]
+        return any(a["name"] == name and not a["expired"] for a in artifacts)
 
 
 class HttpWorkflows:
