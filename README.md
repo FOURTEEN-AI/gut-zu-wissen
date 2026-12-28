@@ -45,7 +45,7 @@ A run that failed only in the audio step (TTS or STT error, STT budget used up, 
 uv run python -m gut_zu_wissen.resume 2026-11-20_tunguska-ereignis   # needs ANTHROPIC_API_KEY, GEMINI_API_KEY
 ```
 
-It reruns sections, TTS, STT verification and normalisation on the archived final script, then draws the review sample; the workflow opens the review issue as after a normal run. Any other episode is refused with a reason and the archive stays unchanged: running, completed or published episodes, gate failures before the audio step, a failed explicit check. `08_audio.json` keeps the earlier attempts under `previous_attempts`; `episode.json` lists the resume under `resumed`. The metrics count the episode as one run with its final status, marked as resumed; runtime and cost include every attempt.
+It reruns sections, TTS, STT verification and normalisation on the archived final script, then draws the review sample; the workflow opens the review issue as after a normal run. An existing review and its issue are kept. It also works for an episode of any other status, for example to replace lost audio; a published or withdrawn episode keeps its status. Refused with a reason, with the archive unchanged: episodes without a complete script, failures in another step than audio, a failed explicit check. `08_audio.json` keeps the earlier attempts under `previous_attempts`; `episode.json` lists the resume under `resumed`. The metrics count the episode as one run with its final status, marked as resumed; runtime and cost include every attempt.
 
 ## Publishing and the weekly run
 
