@@ -1,19 +1,23 @@
-"""Resume a failed episode from the audio step: `python -m gut_zu_wissen.resume <episode_id>`.
+"""Redo the audio step of an episode: `python -m gut_zu_wissen.resume <episode_id>`.
 
 User decision 2026-11-20: a run that failed only in the audio step (TTS or STT error, STT
 budget used up, or a crash inside the step) need not repeat the author and judge work already
 archived. The resume loads the final script, its judgements, the offer and the explicit check
 from the archive and runs the same audio step and review step as `run.run` (shared functions,
-not a copy). Only an episode with `status: failed` whose dialog (`05`), judgement (`06`) and
-explicit check (`07`) are complete and whose failure lies in the audio step may be resumed;
-everything else is refused (`resume_refusal`).
+not a copy). The status of the episode does not matter (user decision 2026-12-28: the audio of a
+completed episode can be lost), but its dialog (`05`), judgement (`06`) and explicit check (`07`)
+must be complete, and a failed episode must have failed in the audio step; everything else is
+refused (`resume_refusal`).
 
 The episode stays one run: `08_audio.json` is rewritten and keeps the earlier attempts under
 `previous_attempts`; `episode.json` gets an entry in `resumed` (when, workflow run, end and
 failure reason of the attempt before), `finished_at` of the resume, the token counts of the
 resume added to the stored ones (`usage.merge_usage`) and the cost of all attempts at the prices
 in force at resume time. On success the status becomes `completed` with `09_review.json`; on
-failure it is `failed` again with the new reason, escalated like a run.
+failure it is `failed` again with the new reason, escalated like a run. A published or withdrawn
+episode keeps its status either way, so it is neither published again nor taken off the feed. An
+existing `09_review.json` stays as it is (the script is the same): labels, outcome, issue and the
+`hold` label on that issue remain in force.
 """
 
 from __future__ import annotations
@@ -33,6 +37,7 @@ from gut_zu_wissen.archive import (
     EXPLICIT_FILE,
     JUDGEMENT_FILE,
     RANKING_FILE,
+    REVIEW_FILE,
     STEP_AUDIO,
     STEP_REVIEW,
     episode_dir,
@@ -72,6 +77,7 @@ from gut_zu_wissen.usage import Usage, audio_tts_cost_usd, episode_cost, merge_u
 # Archive folder name: <YYYY-MM-DD>_<slug>, slug as `archive.slugify` makes it, optional `-n`.
 # The resume workflow checks its input against the same pattern (test_workflows.py).
 EPISODE_ID_PATTERN = r"^[0-9]{4}-[0-9]{2}-[0-9]{2}_[a-z0-9]+(-[a-z0-9]+)*$"
+KEPT_STATUSES = ("published", "withdrawn")  # a resume never changes these
 EXPLICIT_CHECK_PREFIX = "Explicit check"  # failure reason of a failed explicit check (run.py)
 
 
@@ -97,17 +103,14 @@ def resume_refusal(
 ) -> str | None:
     """Why the episode may not be resumed from the audio step; None when it may.
 
-    Allowed only for `status: failed` with a complete final script (`05_dialog.json` with
+    Allowed for every status with a complete final script (`05_dialog.json` with
     turns, `06_judgement.json` with an accepted judgement for every turn, `04_ranking.json` for
     the review facts) and a successful explicit check (`07_explicit.json` without error and with
-    a flag), and only when the failure lies in the audio step: `failed_step` is `audio`, or, in
+    a flag). A failed episode must have failed in the audio step: `failed_step` is `audio`, or, in
     folders from before `failed_step` was recorded, `08_audio.json` exists (only the audio step
     writes it) without the finished episode audio (`file` unset; set only once the step
     succeeded, so a later crash is no audio failure).
     """
-    status = episode.get("status")
-    if status != "failed":
-        return f"status is '{status}'; only a failed episode can be resumed."
     failure = episode.get("failure") or ""
     if failure.startswith(EXPLICIT_CHECK_PREFIX) or (explicit or {}).get("error"):
         return "the explicit check failed; the audio step never started."
@@ -132,6 +135,8 @@ def resume_refusal(
         return f"{JUDGEMENT_FILE} has no accepted judgement for every turn of the final script."
     if not isinstance(explicit.get("explicit"), bool):
         return f"{EXPLICIT_FILE} has no result."
+    if episode.get("status") != "failed":
+        return None
     step = episode.get("failed_step")
     if step is not None:
         if step != STEP_AUDIO:
@@ -265,6 +270,7 @@ def resume_audio(
     record.resumed.append(
         resume_entry(format_timestamp(now), workflow_run, record.finished_at, record.failure)
     )
+    kept_status = record.status if record.status in KEPT_STATUSES else None
     record.status, record.failure, record.failed_step = "running", None, None
     stored_usage = record.usage
     save_episode(archive_root, record)
@@ -288,7 +294,10 @@ def resume_audio(
             facts,
         )
         step = STEP_REVIEW
-        review_step(archive_root, record, turns, judgements, facts, explicit, config)
+        if (folder / REVIEW_FILE).exists():
+            record.status = "completed"
+        else:
+            review_step(archive_root, record, turns, judgements, facts, explicit, config)
         return episode_id
     except GateFailure:
         record.failed_step = step
@@ -299,6 +308,7 @@ def resume_audio(
         record.failed_step = step
         raise
     finally:  # every exit: end of the resume, token counts and cost of all attempts
+        record.status = kept_status or record.status
         record.finished_at = format_timestamp((clock or (lambda: datetime.now(UTC)))())
         record.usage = merge_usage(stored_usage, usage_dict(usage))
         tts_usd = audio_tts_cost_usd(audio_record.to_dict())

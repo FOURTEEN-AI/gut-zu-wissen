@@ -82,7 +82,7 @@ def test_find_due_takes_the_oldest_due_episode_and_asks_the_issue(tmp_path):
     write(tmp_path, new, {"issue": 11})
     issues = Issues({10: ["hold"]})
     logged = []
-    due = find_due(tmp_path, NOW, 6, "hold", issues, logged.append)
+    due = find_due(tmp_path, NOW, 6, "hold", issues, log=logged.append)
     assert due.episode_id == "2026-11-21_b" and due.run_id == "2"
     assert issues.asked == [10, 11]
     assert any("2026-11-20_a: not due (held" in line for line in logged)
@@ -90,4 +90,24 @@ def test_find_due_takes_the_oldest_due_episode_and_asks_the_issue(tmp_path):
 
 def test_find_due_without_a_due_episode_is_none(tmp_path):
     write(tmp_path, record(finished_at=(NOW - timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%SZ")))
-    assert find_due(tmp_path, NOW, 6, "hold", None, lambda _: None) is None
+    assert find_due(tmp_path, NOW, 6, "hold", None, log=lambda _: None) is None
+
+
+class Artifacts:
+    def __init__(self, *names):
+        self._names = names
+
+    def available(self, run_id, name):
+        return name in self._names
+
+
+def test_find_due_skips_an_episode_without_audio_artifact_with_a_warning(tmp_path):
+    old = record(episode_id="2026-11-20_a", finished_at="2026-11-20T05:00:00Z", audio_run_id="1")
+    new = record(episode_id="2026-11-21_b", finished_at="2026-11-21T05:00:00Z", audio_run_id="2")
+    write(tmp_path, old)
+    write(tmp_path, new)
+    logged = []
+    due = find_due(tmp_path, NOW, 6, "hold", None, Artifacts("audio-2"), logged.append)
+    assert due.episode_id == "2026-11-21_b"
+    assert logged[0].startswith("::warning::2026-11-20_a: skipped")
+    assert find_due(tmp_path, NOW, 6, "hold", None, Artifacts(), logged.append) is None

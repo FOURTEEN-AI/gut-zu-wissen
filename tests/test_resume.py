@@ -203,17 +203,46 @@ def unchanged(root, action):
     return str(info.value)
 
 
-def test_completed_episode_is_refused(tmp_path):
-    run(FakeApi("Rotfuchs", []), FakeLlm(), tmp_path, CONFIG, "Rotfuchs", NOW)
-    assert "status is 'completed'" in unchanged(tmp_path, lambda: resume(tmp_path))
+def completed(root, **changes):
+    """A completed episode with a review issue and new audio run, `changes` in episode.json."""
+    run(FakeApi("Rotfuchs", []), FakeLlm(), root, CONFIG, "Rotfuchs", NOW)
+    path = folder(root) / "episode.json"
+    path.write_text(json.dumps({**json.loads(path.read_text()), "audio_run_id": "1", **changes}))
+    review = folder(root) / "09_review.json"
+    review.write_text(json.dumps({**json.loads(review.read_text()), "issue": 42}))
 
 
-@pytest.mark.parametrize("status", ["running", "published"])
-def test_running_or_published_episode_is_refused(tmp_path, status):
-    failed_in_audio(tmp_path)
-    path = folder(tmp_path) / "episode.json"
-    path.write_text(json.dumps({**json.loads(path.read_text()), "status": status}))
-    assert f"status is '{status}'" in unchanged(tmp_path, lambda: resume(tmp_path))
+def test_completed_episode_gets_new_audio_and_keeps_its_review(tmp_path, monkeypatch):
+    completed(tmp_path)
+    monkeypatch.setenv("GITHUB_RUN_ID", "2")
+    review = (folder(tmp_path) / "09_review.json").read_bytes()
+    resume(tmp_path)
+    record = load_episode(tmp_path, EPISODE)
+    assert record.status == "completed" and record.audio_run_id == "2"
+    assert len(record.resumed) == 1 and record.resumed[0]["previous_failure"] is None
+    assert (folder(tmp_path) / "09_review.json").read_bytes() == review
+    assert len(read(tmp_path, "08_audio.json")["previous_attempts"]) == 1
+
+
+def test_failed_resume_of_a_completed_episode_can_be_resumed_again(tmp_path):
+    completed(tmp_path)
+    with pytest.raises(GateFailure):
+        resume(tmp_path, tts=FakeTts(error=TtsError("429")))
+    assert load_episode(tmp_path, EPISODE).status == "failed"
+    resume(tmp_path)
+    assert load_episode(tmp_path, EPISODE).status == "completed"
+
+
+@pytest.mark.parametrize("status", ["published", "withdrawn"])
+def test_published_or_withdrawn_episode_keeps_its_status(tmp_path, status):
+    completed(tmp_path, status=status, published_at="2026-11-19T12:00:00Z")
+    resume(tmp_path)
+    assert load_episode(tmp_path, EPISODE).status == status
+    for error, raised in ((TtsError("429"), GateFailure), (RuntimeError("x"), RuntimeError)):
+        with pytest.raises(raised):
+            resume(tmp_path, tts=FakeTts(error=error))
+        record = load_episode(tmp_path, EPISODE)
+        assert record.status == status and record.published_at == "2026-11-19T12:00:00Z"
 
 
 def test_gate_failure_before_the_audio_step_is_refused(tmp_path):
@@ -264,11 +293,16 @@ def test_refusal_allows_a_failure_in_the_audio_step():
     assert resume_refusal(FAILED, **{**FILES, "audio": None}) is None  # crash before 08 exists
 
 
+@pytest.mark.parametrize("status", ["running", "completed", "published", "withdrawn"])
+def test_refusal_allows_every_other_status_with_a_complete_script(status):
+    files = {**FILES, "audio": {"file": "episode.flac"}}
+    assert resume_refusal({"status": status, "failure": None}, **files) is None
+
+
 @pytest.mark.parametrize(
     ("episode", "files", "expected"),
     [
-        ({**FAILED, "status": "completed"}, {}, "status is 'completed'"),
-        ({**FAILED, "status": "running"}, {}, "status is 'running'"),
+        ({"status": "completed"}, {"dialog": None}, "05_dialog.json missing"),
         ({**FAILED, "failed_step": "dialog"}, {}, "step 'dialog'"),
         ({**FAILED, "failed_step": "review"}, {}, "step 'review'"),
         ({**FAILED, "failure": "Explicit check (D7): no"}, {}, "explicit check failed"),

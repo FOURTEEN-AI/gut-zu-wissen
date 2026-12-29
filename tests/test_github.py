@@ -3,7 +3,7 @@ import json
 import httpx
 import pytest
 
-from gut_zu_wissen.github import Comment, GitHubError, HttpIssues
+from gut_zu_wissen.github import Comment, GitHubError, HttpArtifacts, HttpIssues
 
 COMMENT = {
     "id": 11,
@@ -89,3 +89,30 @@ def test_labels_are_the_names_of_the_issue_labels():
     )
     assert api.labels(7) == ["hold", "x"]
     assert sent[0].method == "GET" and str(sent[0].url) == "https://api.example/repos/o/r/issues/7"
+
+
+def test_artifact_is_available_only_when_present_and_not_expired():
+    def available(*found):
+        client = httpx.Client(
+            transport=httpx.MockTransport(lambda r: httpx.Response(200, json={"artifacts": found}))
+        )
+        api = HttpArtifacts("o/r", "secret-token", "https://api.example", client)
+        return api.available("5", "audio-5")
+
+    assert available({"name": "audio-5", "expired": False})
+    assert not available({"name": "audio-5", "expired": True})
+    assert not available({"name": "audio-55", "expired": False})
+    assert not available()
+
+
+def test_artifact_lookup_asks_the_run_and_raises_on_an_api_error():
+    sent = []
+
+    def answer(request):
+        sent.append(str(request.url))
+        return httpx.Response(403, text="no")
+
+    client = httpx.Client(transport=httpx.MockTransport(answer))
+    with pytest.raises(GitHubError):
+        HttpArtifacts("o/r", "t", "https://api.example", client).available("5", "audio-5")
+    assert sent == ["https://api.example/repos/o/r/actions/runs/5/artifacts?name=audio-5"]

@@ -3,7 +3,7 @@
   "title": "Seilbahnunfall von Cavalese (1976)",
   "status": "completed",
   "started_at": "2026-12-19T09:14:19Z",
-  "finished_at": "2026-12-19T09:43:51Z",
+  "finished_at": "2026-12-28T22:55:02Z",
   "published_at": null,
   "explicit": false,
   "failure": null,
@@ -18,9 +18,9 @@
     },
     "llm_judge": {
       "model": "claude-sonnet-5-5",
-      "calls": 96,
-      "input_tokens": 71055,
-      "output_tokens": 29226,
+      "calls": 98,
+      "input_tokens": 85223,
+      "output_tokens": 30878,
       "cache_creation_input_tokens": 1790,
       "cache_read_input_tokens": 155730
     },
@@ -57,13 +57,20 @@
     },
     "usd": {
       "author": 1.2521,
-      "llm_judge": 0.4544,
+      "llm_judge": 0.4993,
       "jev": 0.0066,
       "extraction": 0.0068,
-      "tts": 0.1247
+      "tts": 0.2478
     }
   },
   "failed_step": null,
-  "resumed": [],
-  "audio_run_id": "50469387722"
+  "resumed": [
+    {
+      "started_at": "2026-12-28T22:42:55Z",
+      "workflow_run": "52398687413",
+      "previous_finished_at": "2026-12-19T09:43:51Z",
+      "previous_failure": null
+    }
+  ],
+  "audio_run_id": "52398687413"
 }
