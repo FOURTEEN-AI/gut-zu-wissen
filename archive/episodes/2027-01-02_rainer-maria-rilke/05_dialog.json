@@ -1,0 +1,1390 @@
+{
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "Felix",
+      "text": "Rainer Maria Rilke – wer war dieser Mann eigentlich, Lena?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 1,
+      "speaker": "Lena",
+      "text": "Rainer Maria Rilke wurde am vierten Dezember achtzehnhundertfünfundsiebzig in Prag geboren, damals Österreich-Ungarn. Er starb am neunundzwanzigsten Dezember neunzehnhundertsechsundzwanzig im Sanatorium Valmont bei Montreux in der Schweiz. Er war ein österreichischer Erzähler und Lyriker deutscher und französischer Sprache. Im Jahr neunzehnhundertfünf erschien sein Stunden-Buch mit nachdenklichen, oft religiösen Gedichten. Damit erreichte er bald eine große Popularität.",
+      "fact_ids": [
+        "273526579-0000",
+        "273526579-0001"
+      ],
+      "statements": [
+        {
+          "text": "Rilke wurde am 4. Dezember 1875 in Prag, Österreich-Ungarn, geboren.",
+          "fact_ids": [
+            "273526579-0000"
+          ]
+        },
+        {
+          "text": "Er starb am 29. Dezember 1926 im Sanatorium Valmont bei Montreux in der Schweiz.",
+          "fact_ids": [
+            "273526579-0000"
+          ]
+        },
+        {
+          "text": "Er war ein österreichischer Erzähler und Lyriker deutscher und französischer Sprache.",
+          "fact_ids": [
+            "273526579-0000"
+          ]
+        },
+        {
+          "text": "1905 erschien sein Stunden-Buch mit nachdenklichen, oft religiösen Gedichten.",
+          "fact_ids": [
+            "273526579-0001"
+          ]
+        },
+        {
+          "text": "Damit erreichte er bald eine große Popularität.",
+          "fact_ids": [
+            "273526579-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "Felix",
+      "text": "Fangen wir vorn an. Wie wuchs er auf?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 3,
+      "speaker": "Lena",
+      "text": "Rilkes Kindheit in Prag gilt nicht als glücklich. Die Familie stammte väterlicherseits aus dem nordböhmischen Türmitz. Rilkes Mutter entstammte einer wohlhabenden Prager Fabrikantenfamilie. Seinem Vater gelang die angestrebte militärische Karriere nicht. Stattdessen wurde er Bahnbeamter. Und Rilkes Mutter sah ihre Hoffnungen auf ein vornehmes Leben in der Ehe nicht erfüllt.",
+      "fact_ids": [
+        "273526579-0015",
+        "273526579-0014",
+        "273526579-0016",
+        "273526579-0017"
+      ],
+      "statements": [
+        {
+          "text": "Rilkes Kindheit in Prag gilt nicht als glücklich.",
+          "fact_ids": [
+            "273526579-0015"
+          ]
+        },
+        {
+          "text": "Die Familie stammte väterlicherseits aus dem nordböhmischen Türmitz, Rilkes Mutter aus einer wohlhabenden Prager Fabrikantenfamilie.",
+          "fact_ids": [
+            "273526579-0014"
+          ]
+        },
+        {
+          "text": "Dem Vater gelang die angestrebte militärische Karriere nicht, stattdessen wurde er Bahnbeamter.",
+          "fact_ids": [
+            "273526579-0016"
+          ]
+        },
+        {
+          "text": "Die Mutter sah ihre Hoffnungen auf ein vornehmes Leben in der Ehe nicht erfüllt.",
+          "fact_ids": [
+            "273526579-0017"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "Felix",
+      "text": "Und der Junge selbst? Was war mit ihm?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 5,
+      "speaker": "Lena",
+      "text": "Rilkes Mutter verkraftete den frühen Tod der älteren Tochter nicht. Das Mädchen war im Jahr achtzehnhundertvierundsiebzig frühgeboren worden und nach einer Woche gestorben. Rilkes Mutter band ihren einzigen Sohn René an sich. René ist französisch für der Wiedergeborene. Sie drängte ihn in die Rolle der verstorbenen Schwester. Bis zu seinem sechsten Lebensjahr wurde Rilke als Mädchen erzogen. Frühe Fotografien zeigen ihn mit langem Haar im Kleidchen.",
+      "fact_ids": [
+        "273526579-0018",
+        "273526579-0019",
+        "273526579-0020"
+      ],
+      "statements": [
+        {
+          "text": "Die Mutter verkraftete den frühen Tod der älteren Tochter nicht, die 1874 frühgeboren nach einer Woche gestorben war.",
+          "fact_ids": [
+            "273526579-0018"
+          ]
+        },
+        {
+          "text": "Sie band ihren einzigen Sohn René, französisch für der Wiedergeborene, an sich und drängte ihn in die Rolle der verstorbenen Schwester.",
+          "fact_ids": [
+            "273526579-0019"
+          ]
+        },
+        {
+          "text": "Bis zu seinem sechsten Lebensjahr wurde Rilke als Mädchen erzogen.",
+          "fact_ids": [
+            "273526579-0020"
+          ]
+        },
+        {
+          "text": "Frühe Fotografien zeigen ihn mit langem Haar im Kleidchen.",
+          "fact_ids": [
+            "273526579-0020"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "Felix",
+      "text": "Das geht einem nahe. Wie ging es weiter, als er älter wurde?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 7,
+      "speaker": "Lena",
+      "text": "Im Jahr achtzehnhundertvierundachtzig brach die Ehe von Rilkes Eltern auseinander. Sie lebten fortan getrennt, ohne sich scheiden zu lassen. Eine kurze Zeit wurde René von seiner Mutter allein erzogen. Dann gaben seine Eltern ihn in die Militär-Unterrealschule St. Pölten. Ab achtzehnhundertsechsundachtzig besuchte der dichterisch und zeichnerisch begabte Junge die Militärrealschule in St. Pölten in Niederösterreich. Sie sollte ihn auf eine Offizierslaufbahn vorbereiten. Nach sechs Jahren brach er seine militärische Ausbildung krankheitshalber ab.",
+      "fact_ids": [
+        "273526579-0024",
+        "273526579-0025",
+        "273526579-0026",
+        "273526579-0028"
+      ],
+      "statements": [
+        {
+          "text": "1884 brach die Ehe der Eltern auseinander, die fortan ohne Scheidung getrennt lebten.",
+          "fact_ids": [
+            "273526579-0024"
+          ]
+        },
+        {
+          "text": "Eine kurze Zeit wurde René von seiner Mutter allein erzogen, bevor seine Eltern ihn in die Militär-Unterrealschule St. Pölten gaben.",
+          "fact_ids": [
+            "273526579-0025"
+          ]
+        },
+        {
+          "text": "Ab 1886 besuchte der dichterisch und zeichnerisch begabte Junge zur Vorbereitung auf eine Offizierslaufbahn die Militärrealschule in St. Pölten in Niederösterreich.",
+          "fact_ids": [
+            "273526579-0026"
+          ]
+        },
+        {
+          "text": "Nach sechs Jahren brach er seine militärische Ausbildung krankheitshalber ab.",
+          "fact_ids": [
+            "273526579-0028"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "Felix",
+      "text": "Und dann? Was kam danach?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 9,
+      "speaker": "Lena",
+      "text": "Im Mai achtzehnhundertzweiundneunzig musste Rilke Linz verlassen. Der Grund war eine nicht geduldete Liebesaffäre mit einem einige Jahre älteren Kindermädchen. Rilke wurde in einem Wiener Liebesnest aufgegriffen. Sein Onkel Jaroslav holte ihn nach Prag. Die Gefährtin Olga Blumauer hatte sich fortan dem Spott der Linzer Bürgerschaft auszusetzen.",
+      "fact_ids": [
+        "273526579-0031",
+        "273526579-0032"
+      ],
+      "statements": [
+        {
+          "text": "Im Mai 1892 musste Rilke Linz wegen einer nicht geduldeten Liebesaffäre mit einem einige Jahre älteren Kindermädchen verlassen.",
+          "fact_ids": [
+            "273526579-0031"
+          ]
+        },
+        {
+          "text": "In einem Wiener Liebesnest aufgegriffen, wurde Rilke von Onkel Jaroslav nach Prag geholt.",
+          "fact_ids": [
+            "273526579-0032"
+          ]
+        },
+        {
+          "text": "Die Gefährtin Olga Blumauer hatte sich fortan dem Spott der Linzer Bürgerschaft auszusetzen.",
+          "fact_ids": [
+            "273526579-0032"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "Felix",
+      "text": "Wow! Rainer Maria Rilke hieß eigentlich René Karl Wilhelm Johann Josef Maria Rilke. Wie kam es zu dem Namen Rainer?",
+      "fact_ids": [
+        "273526579-0000"
+      ],
+      "statements": [
+        {
+          "text": "Rainer Maria Rilke hieß eigentlich René Karl Wilhelm Johann Josef Maria Rilke.",
+          "fact_ids": [
+            "273526579-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "Lena",
+      "text": "Das geht auf Lou Andreas-Salomé zurück. Sie fand den Namen Rainer für einen männlichen Schriftsteller angemessener. Deshalb änderte Rilke seinen Vornamen von René in Rainer.",
+      "fact_ids": [
+        "273526579-0039"
+      ],
+      "statements": [
+        {
+          "text": "Rilke änderte seinen Vornamen von René in Rainer, weil Lou Andreas-Salomé den Namen Rainer für einen männlichen Schriftsteller angemessener fand.",
+          "fact_ids": [
+            "273526579-0039"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "Felix",
+      "text": "Wer war diese Lou Andreas-Salomé für ihn?",
+      "fact_ids": [
+        "273526579-0039"
+      ],
+      "statements": [
+        {
+          "text": "Lou Andreas-Salomé fand den Namen Rainer für einen männlichen Schriftsteller angemessener.",
+          "fact_ids": [
+            "273526579-0039"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "speaker": "Lena",
+      "text": "Sigmund Freud hielt in seinen Gedenkworten zum Tod von Lou Andreas-Salomé im Jahr neunzehnhundertsiebenunddreißig fest, dass sie dem großen, im Leben ziemlich hilflosen Dichter Rainer Maria Rilke zugleich Muse und sorgsame Mutter gewesen war.",
+      "fact_ids": [
+        "273526579-0043"
+      ],
+      "statements": [
+        {
+          "text": "Freud berichtet in seinen Gedenkworten zum Tode Lou Andreas-Salomés 1937, sie sei dem großen, im Leben ziemlich hilflosen Dichter Rilke zugleich Muse und sorgsame Mutter gewesen.",
+          "fact_ids": [
+            "273526579-0043"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "speaker": "Felix",
+      "text": "Gab es noch andere Menschen, die sein Leben stark bestimmten?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 15,
+      "speaker": "Lena",
+      "text": "Von neunzehnhundertfünf bis neunzehnhundertsechs war Rilke für acht Monate als Sekretär bei Rodin angestellt. Rodin war ihm gleichzeitig eine idealisierte Vaterfigur. Im Mai neunzehnhundertsechs beendete Rodin das Dienstverhältnis abrupt.",
+      "fact_ids": [
+        "273526579-0063",
+        "273526579-0064"
+      ],
+      "statements": [
+        {
+          "text": "Von 1905 bis 1906 war Rilke für acht Monate als Sekretär bei Rodin angestellt, der ihm gleichzeitig eine idealisierte Vaterfigur war.",
+          "fact_ids": [
+            "273526579-0063"
+          ]
+        },
+        {
+          "text": "Rodin beendete das Dienstverhältnis im Mai 1906 abrupt.",
+          "fact_ids": [
+            "273526579-0064"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "speaker": "Felix",
+      "text": "Das klingt nach einem ziemlich plötzlichen Ende. Und wie sah es privat bei Rilke aus?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 17,
+      "speaker": "Lena",
+      "text": "Die Beziehung zwischen Rilke und Clara Westhoff blieb zeit seines Lebens bestehen. Rilke war aber nicht der Mensch für ein bürgerliches und ortsgebundenes Familienleben. Von neunzehnhundertvierzehn bis neunzehnhundertsechzehn hatte er eine stürmische Affäre mit der Malerin Lou Albert-Lasard.",
+      "fact_ids": [
+        "273526579-0057",
+        "273526579-0105"
+      ],
+      "statements": [
+        {
+          "text": "Die Beziehung zwischen Rilke und Clara Westhoff blieb zeit seines Lebens bestehen.",
+          "fact_ids": [
+            "273526579-0057"
+          ]
+        },
+        {
+          "text": "Rilke war nicht der Mensch für ein bürgerliches und ortsgebundenes Familienleben.",
+          "fact_ids": [
+            "273526579-0057"
+          ]
+        },
+        {
+          "text": "Von 1914 bis 1916 hatte Rilke eine stürmische Affäre mit der Malerin Lou Albert-Lasard.",
+          "fact_ids": [
+            "273526579-0105"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "speaker": "Felix",
+      "text": "Gab es in seinem Leben auch Freundschaften und Förderer?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 19,
+      "speaker": "Lena",
+      "text": "Rilke führte mit Sidonie Nádherná von Borutín eine erotisch desinteressierte, aber von Eifersucht nicht ungetrübte literarische Freundschaft. Dazu gehörte ein ausgedehnter Briefwechsel bis zu seinem Tod. Nachdem Sidonie Nádherná neunzehnhundertdreizehn in Wien den Schriftsteller Karl Kraus kennengelernt hatte, war es Rilke, der sie vor Kraus warnte. In Zürich lernte er außerdem Nanny Wunderly-Volkart kennen, eine großzügige Mäzenin. Sie unterstützte ihn von neunzehnhundertneunzehn an bis zu seinem Tod nicht nur finanziell. Sie stellte auch für Rilke angenehme Aufenthaltsorte mit der gewünschten Bedienung bereit.",
+      "fact_ids": [
+        "273526579-0066",
+        "273526579-0067",
+        "273526579-0116"
+      ],
+      "statements": [
+        {
+          "text": "Mit Sidonie Nádherná von Borutín führte Rilke eine erotisch desinteressierte, aber von Eifersucht nicht ungetrübte literarische Freundschaft und einen ausgedehnten Briefwechsel bis zu seinem Tod.",
+          "fact_ids": [
+            "273526579-0066"
+          ]
+        },
+        {
+          "text": "Nachdem Sidonie Nádherná 1913 in Wien Karl Kraus kennengelernt hatte, war es Rilke, der sie vor Kraus warnte.",
+          "fact_ids": [
+            "273526579-0067"
+          ]
+        },
+        {
+          "text": "In Zürich lernte Rilke Nanny Wunderly-Volkart kennen, eine großzügige Mäzenin, die ihn von 1919 an bis zu seinem Tod nicht nur finanziell unterstützte und für ihn angenehme Aufenthaltsorte mit der gewünschten Bedienung bereitstellte.",
+          "fact_ids": [
+            "273526579-0116"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "speaker": "Felix",
+      "text": "Wo hielt er sich sonst noch auf? Ging er auf Reisen?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 21,
+      "speaker": "Lena",
+      "text": "Im Jahr achtzehnhundertneunundneunzig reiste Rilke mit dem Ehepaar Andreas nach Moskau. Dort traf er Lew Tolstoi. Eine kurze Orientreise führte ihn neunzehnhundertelf nach Tunesien, Ägypten und Spanien. Sie brachte ihn mit der Welt des Islams in Kontakt. Rilke fühlte sich sehr stark zur arabischen Sprache hingezogen. Den Winter neunzehnhundertzwölf auf dreizehn verbrachte er im andalusischen Ronda und schrieb dort die Spanische Trilogie. Dort wird mit einer Statue und einer Schulaula an den Dichter gedacht.",
+      "fact_ids": [
+        "273526579-0048",
+        "273526579-0145",
+        "273526579-0146",
+        "273526579-0188"
+      ],
+      "statements": [
+        {
+          "text": "1899 reiste Rilke mit dem Ehepaar Andreas nach Moskau, wo er Lew Tolstoi traf.",
+          "fact_ids": [
+            "273526579-0048"
+          ]
+        },
+        {
+          "text": "Seine kurze Orientreise führte ihn 1911 nach Tunesien, Ägypten und Spanien und brachte ihn mit der Welt des Islams in Kontakt.",
+          "fact_ids": [
+            "273526579-0145"
+          ]
+        },
+        {
+          "text": "Rilke fühlte sich sehr stark zur arabischen Sprache hingezogen.",
+          "fact_ids": [
+            "273526579-0146"
+          ]
+        },
+        {
+          "text": "Im andalusischen Ronda verbrachte Rilke den Winter 1912/1913 und schrieb die Spanische Trilogie.",
+          "fact_ids": [
+            "273526579-0188"
+          ]
+        },
+        {
+          "text": "In Ronda wird mit einer Statue und einer Schulaula des Dichters gedacht.",
+          "fact_ids": [
+            "273526579-0188"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "speaker": "Felix",
+      "text": "Und wie sah er selbst seine Herkunft?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 23,
+      "speaker": "Lena",
+      "text": "Rilke schrieb: Ich bin ein Prager, aber russischen Bluts, und es ist ein Zufall, dass meine Muttersprache das Deutsche ist.",
+      "fact_ids": [
+        "273526579-0099"
+      ],
+      "statements": [
+        {
+          "text": "Rilke schrieb, er sei ein Prager, aber russischen Bluts, und es sei ein Zufall, dass seine Muttersprache das Deutsche ist.",
+          "fact_ids": [
+            "273526579-0099"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "speaker": "Felix",
+      "text": "Was hat er neben seinen eigenen Gedichten noch getan?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 25,
+      "speaker": "Lena",
+      "text": "Rilke übersetzte französische Lyrik, unter anderem von Paul Verlaine und Paul Valéry. Damit leistete er einen wichtigen Beitrag zum deutsch-französischen Kulturtransfer. Außerdem erkannte er als erster deutschsprachiger Schriftsteller das Talent Marcel Prousts und die Bedeutung von dessen Roman.",
+      "fact_ids": [
+        "273526579-0011",
+        "273526579-0091"
+      ],
+      "statements": [
+        {
+          "text": "Als Übersetzer französischer Lyrik, unter anderem von Paul Verlaine und Paul Valéry, leistete Rilke einen wichtigen Beitrag zum deutsch-französischen Kulturtransfer.",
+          "fact_ids": [
+            "273526579-0011"
+          ]
+        },
+        {
+          "text": "Rilke war der erste deutschsprachige Schriftsteller, der das Talent Marcel Prousts und die Bedeutung des Romans erkannt hatte.",
+          "fact_ids": [
+            "273526579-0091"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "speaker": "Felix",
+      "text": "Staunenswert! Schrieb Rilke selbst auch Prosa?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 27,
+      "speaker": "Lena",
+      "text": "Die Weise von Liebe und Tod des Cornets Christoph Rilke ist eine kurze Erzählung von Rilke. Sie entstand nach Angaben des Autors innerhalb einer Nacht im Jahr achtzehnhundertneunundneunzig in der Villa Waldfrieden in Berlin-Schmargendorf. Im Jahr neunzehnhundertsechs brachte Rilkes erster Verleger, Axel Juncker, sie recht erfolglos als Liebhaberausgabe heraus. Eine Neuausgabe erschien neunzehnhundertzwölf als Nummer eins der Insel-Bücherei. Damit erlangte das Werk hohe Auflagen und ungewöhnliche Popularität. Die Erzählung erreichte Kultstatus und gehört neben seinem Roman zum bedeutendsten prosaischen Werk des Dichters.",
+      "fact_ids": [
+        "271316170-0000",
+        "271316170-0001",
+        "273526579-0085",
+        "273526579-0007"
+      ],
+      "statements": [
+        {
+          "text": "Die Weise von Liebe und Tod des Cornets Christoph Rilke ist der Titel einer kurzen Erzählung von Rilke.",
+          "fact_ids": [
+            "271316170-0000"
+          ]
+        },
+        {
+          "text": "Sie entstand nach Angaben des Autors innerhalb einer Nacht im Jahr 1899 in der Villa Waldfrieden in Berlin-Schmargendorf.",
+          "fact_ids": [
+            "271316170-0001"
+          ]
+        },
+        {
+          "text": "1906 war sie von Rilkes erstem Verleger, Axel Juncker, recht erfolglos als Liebhaberausgabe herausgebracht worden.",
+          "fact_ids": [
+            "273526579-0085"
+          ]
+        },
+        {
+          "text": "1912 erschien eine Neuausgabe als Nummer 1 der Insel-Bücherei, mit der das Werk hohe Auflagen und ungewöhnliche Popularität erlangte.",
+          "fact_ids": [
+            "273526579-0085"
+          ]
+        },
+        {
+          "text": "Die Erzählung erreichte Kultstatus und gehört neben seinem Roman zum bedeutendsten prosaischen Werk des Dichters.",
+          "fact_ids": [
+            "273526579-0007"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "speaker": "Felix",
+      "text": "Von welchem Roman sprichst du?",
+      "fact_ids": [
+        "273526579-0007"
+      ],
+      "statements": [
+        {
+          "text": "Rilke schrieb einen Roman, der neben der Erzählung zu seinem bedeutendsten prosaischen Werk gehört.",
+          "fact_ids": [
+            "273526579-0007"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "speaker": "Lena",
+      "text": "Es geht um Die Aufzeichnungen des Malte Laurids Brigge, seinen einzigen Roman. Rilke vollendete ihn neunzehnhundertzehn als Gast in der Villa Kippenberg in Leipzig. Danach begann für ihn eine tiefe, zwölf Jahre währende Schaffenskrise. Die Villa Kippenberg in Leipzig-Gohlis war für fünfunddreißig Jahre die Heimstatt des Verlegerehepaares Anton und Katharina Kippenberg. Gäste gaben dem Haus den Spitznamen Palazzo Chippi.",
+      "fact_ids": [
+        "273526579-0006",
+        "273526579-0082",
+        "267739753-0000",
+        "267739753-0001"
+      ],
+      "statements": [
+        {
+          "text": "Rilkes einziger Roman heißt Die Aufzeichnungen des Malte Laurids Brigge.",
+          "fact_ids": [
+            "273526579-0006"
+          ]
+        },
+        {
+          "text": "Rilke vollendete Die Aufzeichnungen des Malte Laurids Brigge 1910 als Gast in der Villa Kippenberg in Leipzig, danach begann für ihn eine tiefe, zwölf Jahre währende Schaffenskrise.",
+          "fact_ids": [
+            "273526579-0082"
+          ]
+        },
+        {
+          "text": "Die Villa Kippenberg in Leipzig-Gohlis war für 35 Jahre die Heimstatt des Verlegerehepaares Anton und Katharina Kippenberg.",
+          "fact_ids": [
+            "267739753-0000"
+          ]
+        },
+        {
+          "text": "Das Haus führte auch den von Gästen geprägten Spitznamen Palazzo Chippi.",
+          "fact_ids": [
+            "267739753-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "speaker": "Felix",
+      "text": "Wie stand Rilke eigentlich zum Krieg?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 31,
+      "speaker": "Lena",
+      "text": "Für Rilke war Krieg ein ins Todestechnische verschlagener Geschäftstrieb. Er nannte ihn eine Weltschande und Menschenmache.",
+      "fact_ids": [
+        "273526579-0101"
+      ],
+      "statements": [
+        {
+          "text": "Krieg war für Rilke ein ins Todestechnische verschlagener Geschäftstrieb, eine Weltschande und Menschenmache.",
+          "fact_ids": [
+            "273526579-0101"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "speaker": "Felix",
+      "text": "Und wie erlebte er die Kriegszeit selbst?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 33,
+      "speaker": "Lena",
+      "text": "Nach Paris konnte Rilke als Österreicher nicht mehr zurückkehren. Sein dort zurückgelassener Besitz wurde beschlagnahmt und versteigert. Auf Fürsprache einflussreicher Freunde wurde er zur Arbeit ins Kriegsarchiv und ins k.u.k. Kriegspressequartier überstellt. Am neunten Juni neunzehnhundertsechzehn wurde er aus dem Militärdienst entlassen. Das traumatische Erlebnis des Militärdienstes ließ Rilke als Dichter eine Zeit lang nahezu völlig verstummen. Er empfand es auch als eine Wiederholung der Schrecken, die er in der Militärschulzeit erfahren hatte.",
+      "fact_ids": [
+        "273526579-0095",
+        "273526579-0110",
+        "273526579-0113"
+      ],
+      "statements": [
+        {
+          "text": "Nach Paris konnte Rilke als Österreicher nicht mehr zurückkehren, sein dort zurückgelassener Besitz wurde beschlagnahmt und versteigert.",
+          "fact_ids": [
+            "273526579-0095"
+          ]
+        },
+        {
+          "text": "Auf Fürsprache einflussreicher Freunde wurde er zur Arbeit ins Kriegsarchiv und ins k.u.k. Kriegspressequartier überstellt und am 9. Juni 1916 aus dem Militärdienst entlassen.",
+          "fact_ids": [
+            "273526579-0110"
+          ]
+        },
+        {
+          "text": "Das traumatische Erlebnis des Militärdienstes, empfunden auch als eine Wiederholung der in der Militärschulzeit erfahrenen Schrecken, ließ Rilke als Dichter eine Zeit lang nahezu völlig verstummen.",
+          "fact_ids": [
+            "273526579-0113"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "speaker": "Felix",
+      "text": "Mit wem verkehrte er in diesen Jahren?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 35,
+      "speaker": "Lena",
+      "text": "Rilke nutzte die Beziehungen von Karl Gustav Vollmoeller zum deutschen Generalstab. Er setzte Vollmoeller bei der Fahndung nach einem vermissten Vetter ein.",
+      "fact_ids": [
+        "273526579-0107"
+      ],
+      "statements": [
+        {
+          "text": "Rilke nutzte Vollmoellers Beziehungen zum deutschen Generalstab, um ihn bei der Fahndung nach einem vermissten Vetter einzusetzen.",
+          "fact_ids": [
+            "273526579-0107"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "speaker": "Felix",
+      "text": "Wo lebte er in seinen späteren Jahren?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 37,
+      "speaker": "Lena",
+      "text": "Erst im Sommer neunzehnhunderteinundzwanzig fand Rilke im Château de Muzot oberhalb von Siders im Kanton Wallis eine dauerhafte Wohnstätte. Er nannte es sein Schweizer Schlösschen. Werner Reinhart, Mäzen und Cousin seiner Zürcher Gönnerin, kaufte es für ihn und Baladine Klossowska. In einer intensiven Schaffenszeit vollendete Rilke dort innerhalb weniger Wochen im Februar neunzehnhundertzweiundzwanzig die Duineser Elegien. Mit ihnen führte er die Gattung Elegie nach der Weimarer Klassik und Friedrich Hölderlin auf ihren letzten Höhepunkt in der deutschsprachigen Literatur.",
+      "fact_ids": [
+        "273526579-0124",
+        "273526579-0125",
+        "273526579-0005"
+      ],
+      "statements": [
+        {
+          "text": "Erst im Sommer 1921 fand Rilke im Château de Muzot oberhalb von Siders im Kanton Wallis, das er sein Schweizer Schlösschen nannte, eine dauerhafte Wohnstätte.",
+          "fact_ids": [
+            "273526579-0124"
+          ]
+        },
+        {
+          "text": "Werner Reinhart, Mäzen und Cousin seiner Zürcher Gönnerin, kaufte das Château für Rilke und Baladine Klossowska.",
+          "fact_ids": [
+            "273526579-0124"
+          ]
+        },
+        {
+          "text": "In einer intensiven Schaffenszeit vollendete Rilke in Muzot innerhalb weniger Wochen im Februar 1922 die Duineser Elegien.",
+          "fact_ids": [
+            "273526579-0125"
+          ]
+        },
+        {
+          "text": "In seinem Spätwerk führte er die Gattung Elegie in den Duineser Elegien nach der Weimarer Klassik und Friedrich Hölderlin auf ihren letzten Höhepunkt in der deutschsprachigen Literatur.",
+          "fact_ids": [
+            "273526579-0005"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "speaker": "Felix",
+      "text": "Und wer war Baladine Klossowska?",
+      "fact_ids": [
+        "273526579-0124"
+      ],
+      "statements": [
+        {
+          "text": "Das Château wurde für Rilke und Baladine Klossowska gekauft.",
+          "fact_ids": [
+            "273526579-0124"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "speaker": "Lena",
+      "text": "Baladine Klossowska ist durch ihre langjährige Liebesbeziehung und den Briefwechsel mit Rilke bekannt. Sie war die Mutter des Malers Balthus und des Malers und Schriftstellers Pierre Klossowski.",
+      "fact_ids": [
+        "272159834-0003",
+        "272159834-0002"
+      ],
+      "statements": [
+        {
+          "text": "Baladine Klossowska ist auch durch ihre langjährige Liebesbeziehung und den Briefwechsel mit dem Dichter Rainer Maria Rilke bekannt.",
+          "fact_ids": [
+            "272159834-0003"
+          ]
+        },
+        {
+          "text": "Baladine Klossowska war die Mutter des Malers Balthus und des Malers und Schriftstellers Pierre Klossowski.",
+          "fact_ids": [
+            "272159834-0002"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "speaker": "Felix",
+      "text": "Spannend, diese Beziehung! Schrieb Rilke eigentlich in seinen letzten Lebensjahren noch weiter?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 41,
+      "speaker": "Lena",
+      "text": "Ja. Zwischen neunzehnhundertdreiundzwanzig und neunzehnhundertsechsundzwanzig entstanden noch zahlreiche Einzelgedichte, etwa Gong und Mausoleum. Dazu kam ein umfangreiches lyrisches Werk in französischer Sprache.",
+      "fact_ids": [
+        "273526579-0130"
+      ],
+      "statements": [
+        {
+          "text": "Zwischen 1923 und 1926 entstanden noch zahlreiche Einzelgedichte, etwa Gong und Mausoleum, und ein umfangreiches lyrisches Werk in französischer Sprache.",
+          "fact_ids": [
+            "273526579-0130"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "speaker": "Felix",
+      "text": "Wie ordnet man sein Werk insgesamt ein?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 43,
+      "speaker": "Lena",
+      "text": "Rilke gilt mit seiner in den Neuen Gedichten vollendeten, von der bildenden Kunst beeinflussten Dinglyrik als einer der bedeutendsten Dichter der literarischen Moderne. Die zumeist eingängigen, teils ekstatischen, teils melancholischen Verse prägten das Bild vom prophetischen Dichter Rilke nachhaltig. Seine Briefe an einen jungen Dichter sind eine erzieherische wie poetologische Unterrichtung.",
+      "fact_ids": [
+        "273526579-0004",
+        "273526579-0002",
+        "273526579-0009"
+      ],
+      "statements": [
+        {
+          "text": "Mit seiner in den Neuen Gedichten vollendeten, von der bildenden Kunst beeinflussten Dinglyrik gilt Rilke als einer der bedeutendsten Dichter der literarischen Moderne.",
+          "fact_ids": [
+            "273526579-0004"
+          ]
+        },
+        {
+          "text": "Die zumeist eingängigen, teils ekstatischen, teils melancholischen Verse prägten das Bild vom prophetischen Dichter Rilke nachhaltig.",
+          "fact_ids": [
+            "273526579-0002"
+          ]
+        },
+        {
+          "text": "Seine Briefe an einen jungen Dichter sind eine erzieherische wie poetologische Unterrichtung.",
+          "fact_ids": [
+            "273526579-0009"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "speaker": "Felix",
+      "text": "Gab es von ihm auch politische Äußerungen?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 45,
+      "speaker": "Lena",
+      "text": "Im Januar und Februar neunzehnhundertsechsundzwanzig schrieb Rilke seiner Freundin Aurelia Gallarati Scotti drei Briefe nach Mailand. Sie war eine Gegnerin Mussolinis. In den Briefen lobte Rilke die Herrschaft Benito Mussolinis und pries den Faschismus als ein Heilmittel.",
+      "fact_ids": [
+        "273526579-0131"
+      ],
+      "statements": [
+        {
+          "text": "Im Januar und Februar 1926 schrieb Rilke seiner Freundin und Mussolini-Gegnerin Aurelia Gallarati Scotti drei Briefe nach Mailand.",
+          "fact_ids": [
+            "273526579-0131"
+          ]
+        },
+        {
+          "text": "Darin lobte er die Herrschaft Benito Mussolinis und pries den Faschismus als ein Heilmittel.",
+          "fact_ids": [
+            "273526579-0131"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "speaker": "Felix",
+      "text": "Mussolini? Das überrascht mich wirklich. Kommen wir zum Ende seines Lebens: Was weiß man über seine Krankheit?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 47,
+      "speaker": "Lena",
+      "text": "Kurz vor Rilkes Tod wurde seine Krankheit als Leukämie diagnostiziert. Es war eine damals noch wenig bekannte Form.",
+      "fact_ids": [
+        "273526579-0139"
+      ],
+      "statements": [
+        {
+          "text": "Kurz vor Rilkes Tod wurde seine Krankheit als Leukämie diagnostiziert, und zwar in einer damals noch wenig bekannten Form.",
+          "fact_ids": [
+            "273526579-0139"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "speaker": "Felix",
+      "text": "Ist das schon die ganze Geschichte?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 49,
+      "speaker": "Lena",
+      "text": "Sandra Richter legte in ihrer Rilke-Biografie von zweitausendfünfundzwanzig die These vor, dass Rilke an Bleivergiftung starb. Er habe sich mit Blei vergiftet, als er seine Abszesse regelmäßig mit bleihaltigen Tüchern, Puder oder Pasten behandelte.",
+      "fact_ids": [
+        "273526579-0142",
+        "273526579-0143"
+      ],
+      "statements": [
+        {
+          "text": "Sandra Richter legte in ihrer Rilke-Biografie von 2025 die These vor, dass Rilke an Bleivergiftung starb.",
+          "fact_ids": [
+            "273526579-0142"
+          ]
+        },
+        {
+          "text": "Er habe sich mit Blei vergiftet, als er seine Abszesse regelmäßig mit bleihaltigen Tüchern, Puder oder Pasten behandelte.",
+          "fact_ids": [
+            "273526579-0143"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "speaker": "Felix",
+      "text": "Und wo wurde er beigesetzt?",
+      "fact_ids": [
+        "273526579-0000"
+      ],
+      "statements": [
+        {
+          "text": "Rilke starb im Dezember 1926.",
+          "fact_ids": [
+            "273526579-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "speaker": "Lena",
+      "text": "Der Dichter starb im Alter von einundfünfzig Jahren in der Clinique Valmont in Glion oberhalb von Montreux. Am zweiten Januar neunzehnhundertsiebenundzwanzig wurde er, seinem Wunsch entsprechend, in der Nähe seines letzten Wohnorts auf dem Bergfriedhof von Raron beigesetzt.",
+      "fact_ids": [
+        "273526579-0140"
+      ],
+      "statements": [
+        {
+          "text": "Der Dichter starb im Alter von 51 Jahren in der Clinique Valmont in Glion oberhalb von Montreux.",
+          "fact_ids": [
+            "273526579-0140"
+          ]
+        },
+        {
+          "text": "Am 2. Januar 1927 wurde er, seinem Wunsch entsprechend, in der Nähe seines letzten Wohnorts auf dem Bergfriedhof von Raron beigesetzt.",
+          "fact_ids": [
+            "273526579-0140"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "speaker": "Felix",
+      "text": "Wie steht es heute um sein Ansehen?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 53,
+      "speaker": "Lena",
+      "text": "Rilke hat heute besonders bei der jüngeren Generation einen Kultstatus erreicht, nicht nur in Deutschland. In den Vereinigten Staaten verehren ihn große Popkünstler. Die Songwriterin und Sängerin Rosanne Cash verwendet eine Briefzeile Rilkes in ihrem Song The Wheel. Lady Gaga trägt ein Rilke-Zitat aus Briefe an einen jungen Dichter auf ihrem Arm tätowiert.",
+      "fact_ids": [
+        "273526579-0190",
+        "273526579-0191"
+      ],
+      "statements": [
+        {
+          "text": "Rilke hat heute besonders bei der jüngeren Generation einen Kultstatus erreicht, nicht nur in Deutschland.",
+          "fact_ids": [
+            "273526579-0190"
+          ]
+        },
+        {
+          "text": "In den Vereinigten Staaten verehren ihn große Popkünstler, etwa Rosanne Cash, die eine Briefzeile Rilkes in ihrem Song The Wheel verwendet.",
+          "fact_ids": [
+            "273526579-0191"
+          ]
+        },
+        {
+          "text": "Lady Gaga trägt ein Rilke-Zitat aus Briefe an einen jungen Dichter auf ihrem Arm tätowiert.",
+          "fact_ids": [
+            "273526579-0191"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "speaker": "Felix",
+      "text": "Lady Gaga mit einem Rilke-Zitat! Was erinnert sonst noch an ihn?",
+      "fact_ids": [
+        "273526579-0191"
+      ],
+      "statements": [
+        {
+          "text": "Lady Gaga trägt ein Rilke-Zitat auf dem Arm tätowiert.",
+          "fact_ids": [
+            "273526579-0191"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "speaker": "Lena",
+      "text": "Der Asteroid neuntausendachthundertdreiunddreißig Rilke wurde am sechsten Januar neunzehnhundertneunundneunzig nach ihm benannt. Es gibt mindestens drei Schulen mit Rilkes Namen: die Rilke-Realschule in Stuttgart, das Rainer-Maria-Rilke-Gymnasium in Icking in Oberbayern und in Alaska die Rilke School in Anchorage. Im Jahr neunzehnhundertsiebenundneunzig, siebzig Jahre nach seinem Tod, erlosch die Urheberrechtsbindung seines Werkes an den Insel-Verlag. Und im Moskauer Literaturmuseum wurde vom siebten Februar bis zum einunddreißigsten März zweitausendachtzehn eine Rilke-Ausstellung gezeigt.",
+      "fact_ids": [
+        "273526579-0189",
+        "273526579-0180",
+        "273526579-0174",
+        "273526579-0186"
+      ],
+      "statements": [
+        {
+          "text": "Der Asteroid (9833) Rilke wurde am 6. Januar 1999 nach ihm benannt.",
+          "fact_ids": [
+            "273526579-0189"
+          ]
+        },
+        {
+          "text": "Es gibt mindestens drei Schulen, die Rilke in ihrem Namen führen: die Rilke-Realschule in Stuttgart, das Rainer-Maria-Rilke-Gymnasium in Icking in Oberbayern und in Alaska die Rilke School in Anchorage.",
+          "fact_ids": [
+            "273526579-0180"
+          ]
+        },
+        {
+          "text": "1997, 70 Jahre nach Rilkes Tod, erlosch die Urheberrechtsbindung seines Werkes an den Insel-Verlag.",
+          "fact_ids": [
+            "273526579-0174"
+          ]
+        },
+        {
+          "text": "Nach Marbach, Bern und Zürich wurde im Moskauer Literaturmuseum vom 7. Februar bis 31. März 2018 eine Rilke-Ausstellung gezeigt.",
+          "fact_ids": [
+            "273526579-0186"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "speaker": "Felix",
+      "text": "Lena, kannst du uns zum Schluss noch einmal den Bogen spannen?",
+      "fact_ids": [],
+      "statements": []
+    },
+    {
+      "index": 57,
+      "speaker": "Lena",
+      "text": "Gern. Rilke wurde achtzehnhundertfünfundsiebzig in Prag geboren und bis zu seinem sechsten Lebensjahr als Mädchen erzogen. Seinen Vornamen änderte er von René in Rainer, weil Lou Andreas-Salomé den Namen für einen männlichen Schriftsteller angemessener fand. Er erkannte als erster deutschsprachiger Schriftsteller das Talent Marcel Prousts. Im Februar neunzehnhundertzweiundzwanzig vollendete er im Château de Muzot innerhalb weniger Wochen die Duineser Elegien. Im Januar und Februar neunzehnhundertsechsundzwanzig lobte er in Briefen die Herrschaft Mussolinis. Nach einer These von Sandra Richter starb er an Bleivergiftung. Und heute trägt Lady Gaga ein Rilke-Zitat tätowiert auf dem Arm.",
+      "fact_ids": [
+        "273526579-0000",
+        "273526579-0020",
+        "273526579-0039",
+        "273526579-0091",
+        "273526579-0125",
+        "273526579-0131",
+        "273526579-0142",
+        "273526579-0191"
+      ],
+      "statements": [
+        {
+          "text": "Rilke wurde 1875 in Prag geboren.",
+          "fact_ids": [
+            "273526579-0000"
+          ]
+        },
+        {
+          "text": "Bis zu seinem sechsten Lebensjahr wurde er als Mädchen erzogen.",
+          "fact_ids": [
+            "273526579-0020"
+          ]
+        },
+        {
+          "text": "Er änderte seinen Vornamen von René in Rainer, weil Lou Andreas-Salomé den Namen für einen männlichen Schriftsteller angemessener fand.",
+          "fact_ids": [
+            "273526579-0039"
+          ]
+        },
+        {
+          "text": "Er war der erste deutschsprachige Schriftsteller, der das Talent Prousts erkannte.",
+          "fact_ids": [
+            "273526579-0091"
+          ]
+        },
+        {
+          "text": "Im Februar 1922 vollendete er im Château de Muzot innerhalb weniger Wochen die Duineser Elegien.",
+          "fact_ids": [
+            "273526579-0125"
+          ]
+        },
+        {
+          "text": "Im Januar und Februar 1926 lobte er in drei Briefen die Herrschaft Mussolinis.",
+          "fact_ids": [
+            "273526579-0131"
+          ]
+        },
+        {
+          "text": "Sandra Richter legte die These vor, dass Rilke an Bleivergiftung starb.",
+          "fact_ids": [
+            "273526579-0142"
+          ]
+        },
+        {
+          "text": "Lady Gaga trägt ein Rilke-Zitat aus Briefe an einen jungen Dichter auf ihrem Arm tätowiert.",
+          "fact_ids": [
+            "273526579-0191"
+          ]
+        }
+      ]
+    }
+  ],
+  "problems": [],
+  "used_fact_ids": [
+    "273526579-0000",
+    "273526579-0001",
+    "273526579-0015",
+    "273526579-0014",
+    "273526579-0016",
+    "273526579-0017",
+    "273526579-0018",
+    "273526579-0019",
+    "273526579-0020",
+    "273526579-0024",
+    "273526579-0025",
+    "273526579-0026",
+    "273526579-0028",
+    "273526579-0031",
+    "273526579-0032",
+    "273526579-0039",
+    "273526579-0043",
+    "273526579-0063",
+    "273526579-0064",
+    "273526579-0057",
+    "273526579-0105",
+    "273526579-0066",
+    "273526579-0067",
+    "273526579-0116",
+    "273526579-0048",
+    "273526579-0145",
+    "273526579-0146",
+    "273526579-0188",
+    "273526579-0099",
+    "273526579-0011",
+    "273526579-0091",
+    "271316170-0000",
+    "271316170-0001",
+    "273526579-0085",
+    "273526579-0007",
+    "273526579-0006",
+    "273526579-0082",
+    "267739753-0000",
+    "267739753-0001",
+    "273526579-0101",
+    "273526579-0095",
+    "273526579-0110",
+    "273526579-0113",
+    "273526579-0107",
+    "273526579-0124",
+    "273526579-0125",
+    "273526579-0005",
+    "272159834-0003",
+    "272159834-0002",
+    "273526579-0130",
+    "273526579-0004",
+    "273526579-0002",
+    "273526579-0009",
+    "273526579-0131",
+    "273526579-0139",
+    "273526579-0142",
+    "273526579-0143",
+    "273526579-0140",
+    "273526579-0190",
+    "273526579-0191",
+    "273526579-0189",
+    "273526579-0180",
+    "273526579-0174",
+    "273526579-0186"
+  ],
+  "conversation": 1,
+  "regenerations": [
+    {
+      "conversation": 1,
+      "turn_index": 10,
+      "kind": "retry",
+      "reason": "Die Aussage \"Bekannt ist er als Rainer, eigentlich hieß er aber René\" folgt nicht vollständig aus dem Fakt-Satz. Dieser nennt nur den vollen Namen \"René Karl Wilhelm Johann Josef Maria Rilke\" und dass er als Rainer Maria Rilke bekannt ist. Die Reaktion \"Das ist ja eine Geschichte!\" ist belegfrei, die Frage \"Wie kam es dazu?\" ist eine Nachfrage, doch die Behauptung \"eigentlich hieß er René\" ist nur teilweise belegt: dass René der Rufname war und Rainer davon abweicht, steht nicht im Fakt. Der Fakt sagt nur \"eigentlich René Karl ...\" als Geburtsname, nicht dass er als Rainer bekannt war im Sinne eines Rufnamenwechsels. Außerdem ist \"Noch etwas zum Namen\" eine Überleitung. Die Formulierung \"Bekannt ist er als Rainer\" ist jedoch durch \"Rainer Maria Rilke\" gedeckt, sodass nur der Rufnamen-Aspekt (René statt Rainer als Vorname) überdehnt ist.",
+      "previous": {
+        "index": 10,
+        "speaker": "Felix",
+        "text": "Das ist ja eine Geschichte! Noch etwas zum Namen: Bekannt ist er als Rainer, eigentlich hieß er aber René. Wie kam es dazu?",
+        "fact_ids": [
+          "273526579-0000"
+        ],
+        "statements": [
+          {
+            "text": "Rilke hieß eigentlich René Karl Wilhelm Johann Josef Maria Rilke.",
+            "fact_ids": [
+              "273526579-0000"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 11,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 11,
+        "speaker": "Lena",
+        "text": "Das geht auf Lou Andreas-Salomé zurück. Sie fand den Namen Rainer für einen männlichen Schriftsteller angemessener. Deshalb änderte Rilke seinen Vornamen von René in Rainer.",
+        "fact_ids": [
+          "273526579-0039"
+        ],
+        "statements": [
+          {
+            "text": "Rilke änderte seinen Vornamen von René in Rainer, weil Lou Andreas-Salomé den Namen für einen männlichen Schriftsteller angemessener fand.",
+            "fact_ids": [
+              "273526579-0039"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 16,
+      "kind": "retry",
+      "reason": "Die Frage setzt als Tatsache voraus, dass Rilke eine Frau namens Clara Westhoff hat, und dass es eine bekannte Beziehung gibt. Der Fakt-Satz nennt zwar Rilkes Frau Clara Westhoff, aber nur, dass sie zur selben Zeit in Sichtweite ein eigenes Studio auf dem Gelände hatte. Außerdem bleibt „zur selben Zeit“ und „auf dem Gelände“ im Fakt unbestimmt, und im Kontext geht es um Sohn-Rethels „Studio al Ponte“, nicht um Rodin. „Seine Frau“ nach Lenas Beitrag würde von Zuhörern auf Rodin bezogen, nicht auf Rilke; das ist ein Gegenstandsfehler, denn der Fakt handelt von Rilkes Frau. Die Formulierung „seine Frau“ ist somit nicht durch den Fakt gedeckt, weil der Bezug zu Rilke nicht aufgelöst wird.",
+      "previous": {
+        "index": 16,
+        "speaker": "Felix",
+        "text": "Und seine Frau Clara Westhoff? Was ist über diese Beziehung bekannt?",
+        "fact_ids": [
+          "273526579-0071"
+        ],
+        "statements": [
+          {
+            "text": "Rilkes Frau hieß Clara Westhoff.",
+            "fact_ids": [
+              "273526579-0071"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 17,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 17,
+        "speaker": "Lena",
+        "text": "Die Beziehung zwischen Rilke und Clara Westhoff blieb zeit seines Lebens bestehen. Er war aber nicht der Mensch für ein bürgerliches und ortsgebundenes Familienleben. Von neunzehnhundertvierzehn bis neunzehnhundertsechzehn hatte er außerdem eine stürmische Affäre mit der Malerin Lou Albert-Lasard.",
+        "fact_ids": [
+          "273526579-0057",
+          "273526579-0105"
+        ],
+        "statements": [
+          {
+            "text": "Die Beziehung zwischen Rilke und Clara Westhoff blieb zeit seines Lebens bestehen, doch war er nicht der Mensch für ein bürgerliches und ortsgebundenes Familienleben.",
+            "fact_ids": [
+              "273526579-0057"
+            ]
+          },
+          {
+            "text": "Von 1914 bis 1916 hatte er eine stürmische Affäre mit der Malerin Lou Albert-Lasard.",
+            "fact_ids": [
+              "273526579-0105"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 39,
+      "kind": "retry",
+      "reason": "Die Aussage „Sie war Malerin“ steht nur im Kontext („war eine Malerin“), nicht in den zitierten Fakt-Sätzen 0003 und 0002. Kontext gilt als nicht belegt. Die übrigen Aussagen (langjährige Liebesbeziehung und Briefwechsel mit Rilke; Mutter von Balthus und Pierre Klossowski) sind durch die Fakt-Sätze gedeckt, und „Sie“ bezieht sich eindeutig auf Baladine Klossowska. Weil die Angabe zum Beruf fehlt, ist der Redebeitrag nicht vollständig belegt.",
+      "previous": {
+        "index": 39,
+        "speaker": "Lena",
+        "text": "Sie war Malerin und durch ihre langjährige Liebesbeziehung und den Briefwechsel mit Rilke bekannt. Sie war auch die Mutter des Malers Balthus und des Malers und Schriftstellers Pierre Klossowski.",
+        "fact_ids": [
+          "272159834-0003",
+          "272159834-0002"
+        ],
+        "statements": [
+          {
+            "text": "Baladine Klossowska ist durch ihre langjährige Liebesbeziehung und den Briefwechsel mit dem Dichter Rilke bekannt.",
+            "fact_ids": [
+              "272159834-0003"
+            ]
+          },
+          {
+            "text": "Sie war Mutter des Malers Balthus und des Malers und Schriftstellers Pierre Klossowski.",
+            "fact_ids": [
+              "272159834-0002"
+            ]
+          }
+        ]
+      },
+      "budget": "judge"
+    },
+    {
+      "conversation": 1,
+      "turn_index": 40,
+      "kind": "cascade",
+      "reason": null,
+      "previous": {
+        "index": 40,
+        "speaker": "Felix",
+        "text": "Schrieb er in den letzten Lebensjahren noch weiter?",
+        "fact_ids": [],
+        "statements": []
+      },
+      "budget": "judge"
+    }
+  ],
+  "discarded_conversations": [],
+  "aliases": {
+    "F1": "273526579-0000",
+    "F2": "273526579-0001",
+    "F3": "273526579-0131",
+    "F4": "273526579-0020",
+    "F5": "273526579-0142",
+    "F6": "273526579-0143",
+    "F7": "273526579-0091",
+    "F8": "273526579-0039",
+    "F9": "273526579-0191",
+    "F10": "273526579-0189",
+    "F11": "273526579-0032",
+    "F12": "273526579-0099",
+    "F13": "273526579-0095",
+    "F14": "273526579-0019",
+    "F15": "273526579-0043",
+    "F16": "273526579-0050",
+    "F17": "273526579-0180",
+    "F18": "273526579-0067",
+    "F19": "273526579-0146",
+    "F20": "273526579-0172",
+    "F21": "273526579-0194",
+    "F22": "273526579-0082",
+    "F23": "273526579-0064",
+    "F24": "273526579-0124",
+    "F25": "273526579-0118",
+    "F26": "273526579-0048",
+    "F27": "273526579-0025",
+    "F28": "273526579-0085",
+    "F29": "273526579-0133",
+    "F30": "273526579-0138",
+    "F31": "273526579-0136",
+    "F32": "273526579-0101",
+    "F33": "273526579-0063",
+    "F34": "273526579-0174",
+    "F35": "273526579-0116",
+    "F36": "273526579-0057",
+    "F37": "273526579-0066",
+    "F38": "273526579-0071",
+    "F39": "273526579-0145",
+    "F40": "273526579-0105",
+    "F41": "273526579-0107",
+    "F42": "273526579-0125",
+    "F43": "273526579-0130",
+    "F44": "273526579-0110",
+    "F45": "273526579-0113",
+    "F46": "273526579-0188",
+    "F47": "273526579-0186",
+    "F48": "273526579-0031",
+    "F49": "273526579-0018",
+    "F50": "273526579-0016",
+    "F51": "273526579-0012",
+    "F52": "273526579-0140",
+    "F53": "273526579-0139",
+    "F54": "273526579-0190",
+    "F55": "273526579-0011",
+    "F56": "273526579-0007",
+    "F57": "273526579-0005",
+    "F58": "273526579-0006",
+    "F59": "273526579-0009",
+    "F60": "273526579-0002",
+    "F61": "273526579-0003",
+    "F62": "273526579-0004",
+    "F63": "273526579-0014",
+    "F64": "273526579-0015",
+    "F65": "273526579-0017",
+    "F66": "273526579-0024",
+    "F67": "273526579-0026",
+    "F68": "273526579-0028",
+    "F69": "271316170-0001",
+    "F70": "271290417-0019",
+    "F71": "267739753-0001",
+    "F72": "272159834-0003",
+    "F73": "272159834-0002",
+    "F74": "271316170-0000",
+    "F75": "267739753-0000",
+    "F76": "266891315-0000"
+  }
+}

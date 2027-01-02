@@ -1,0 +1,88 @@
+{
+  "title": "Karl Kraus",
+  "revid": 272903450,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-09T11:19:18Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Aphoristiker",
+    "Kategorie:Autor",
+    "Kategorie:Brief (Literatur)",
+    "Kategorie:Drama",
+    "Kategorie:Essay",
+    "Kategorie:Geboren 1874",
+    "Kategorie:Gestorben 1936",
+    "Kategorie:Herausgeber",
+    "Kategorie:Journalist (Österreich)",
+    "Kategorie:Kulturkritiker",
+    "Kategorie:Literatur (20. Jahrhundert)",
+    "Kategorie:Literatur (Deutsch)",
+    "Kategorie:Literatur (Österreich)",
+    "Kategorie:Lyrik",
+    "Kategorie:Mann",
+    "Kategorie:Medienkritiker",
+    "Kategorie:Person (Cisleithanien)",
+    "Kategorie:Person (Königreich Böhmen)",
+    "Kategorie:Publizist",
+    "Kategorie:Satire",
+    "Kategorie:Schriftsteller (Wien)",
+    "Kategorie:Sprachkritiker",
+    "Kategorie:Wikipedia:Belege fehlen",
+    "Kategorie:Wikipedia:Defekte Weblinks/Ungeprüfte Archivlinks 2026-12",
+    "Kategorie:Wikipedia:Lesenswert",
+    "Kategorie:Österreicher",
+    "Kategorie:Übersetzer aus dem Englischen",
+    "Kategorie:Übersetzer ins Deutsche"
+  ],
+  "intro_wikitext": "{{Dieser Artikel|befasst sich mit dem österreichischen Literaten Karl Kraus. Zu weiteren Bedeutungen siehe [[Karl Kraus (Begriffsklärung)]].}}\n[[Datei:Karl Kraus.jpg|mini|Karl Kraus]]\n\n'''Karl Kraus''' (* [[28. April]] [[1874]] in [[Jičín]], [[Königreich Böhmen|Böhmen]], [[Österreich-Ungarn]]; † [[12. Juni]] [[1936]] in [[Wien]], [[Österreich]]) war ein [[Liste österreichischer Autoren|österreichischer Schriftsteller]], [[Publizist]], [[Satiriker]], [[Lyriker]], [[Aphorismus|Aphoristiker]], [[Dramatiker]], [[Mäzen|Förderer]] junger Autoren, [[Sprachkritik|Sprach-]], [[Kulturkritik|Kultur-]] und [[Medienkritik (Kommunikationswissenschaft)|Medienkritiker]]. Zum Hauptwerk von Kraus gehören das satirische Drama ''[[Die letzten Tage der Menschheit]]'' (1918) und die Zeitschrift ''[[Die Fackel]]'', die er von 1899 bis 1936 herausgab. Literarische Bedeutung erlangte er als einer der wichtigsten Aphoristiker deutscher Sprache.",
+  "segments": [
+    {
+      "id": "272903450-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Karl Kraus''' (* [[28. April]] [[1874]] in [[Jičín]], [[Königreich Böhmen|Böhmen]], [[Österreich-Ungarn]]; † [[12. Juni]] [[1936]] in [[Wien]], [[Österreich]]) war ein [[Liste österreichischer Autoren|österreichischer Schriftsteller]], [[Publizist]], [[Satiriker]], [[Lyriker]], [[Aphorismus|Aphoristiker]], [[Dramatiker]], [[Mäzen|Förderer]] junger Autoren, [[Sprachkritik|Sprach-]], [[Kulturkritik|Kultur-]] und [[Medienkritik (Kommunikationswissenschaft)|Medienkritiker]].",
+      "plain": null
+    },
+    {
+      "id": "272903450-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Zum Hauptwerk von Kraus gehören das satirische Drama ''[[Die letzten Tage der Menschheit]]'' (1918) und die Zeitschrift ''[[Die Fackel]]'', die er von 1899 bis 1936 herausgab.",
+      "plain": null
+    },
+    {
+      "id": "272903450-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Literarische Bedeutung erlangte er als einer der wichtigsten Aphoristiker deutscher Sprache.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272903450,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272903450-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Karl Kraus (* 28. April 1874 in Jičín, Böhmen, Österreich-Ungarn; † 12. Juni 1936 in Wien, Österreich) war ein österreichischer Schriftsteller, Publizist, Satiriker, Lyriker, Aphoristiker, Dramatiker, Förderer junger Autoren, Sprach-, Kultur- und Medienkritiker.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272903450-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272903450-0000"
+        ],
+        "plain": "Zum Hauptwerk von Kraus gehören das satirische Drama Die letzten Tage der Menschheit (1918) und die Zeitschrift Die Fackel, die er von 1899 bis 1936 herausgab.",
+        "context_plain": [
+          "Karl Kraus (* 28. April 1874 in Jičín, Böhmen, Österreich-Ungarn; † 12. Juni 1936 in Wien, Österreich) war ein österreichischer Schriftsteller, Publizist, Satiriker, Lyriker, Aphoristiker, Dramatiker, Förderer junger Autoren, Sprach-, Kultur- und Medienkritiker."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

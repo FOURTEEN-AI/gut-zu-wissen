@@ -1,0 +1,57 @@
+{
+  "title": "Die Weise von Liebe und Tod des Cornets Christoph Rilke",
+  "revid": 271316170,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-10-13T20:57:50Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Erzählung",
+    "Kategorie:Literatur (20. Jahrhundert)",
+    "Kategorie:Literatur (Deutsch)",
+    "Kategorie:Werk von Rainer Maria Rilke"
+  ],
+  "intro_wikitext": "[[Datei:Kalligrafische Nachschrift zu Rilkes Cornet.jpg|mini|Kalligrafische Nachschrift zu Rilkes ''Cornet'' ([[Gerhard Halbritter]])]]\n'''Die Weise von Liebe und Tod des Cornets Christoph Rilke''' ist der Titel einer kurzen [[Erzählung]] von [[Rainer Maria Rilke]] (1875–1926). Sie entstand unter dem Titel ''Der Cornet'' nach Angaben des Autors innerhalb einer Nacht im Jahr 1899 in der „Villa Waldfrieden“ in [[Berlin-Schmargendorf]] und erlangte durch ihre Veröffentlichung in der [[Insel-Bücherei]] 1912 weite Verbreitung und Bekanntheit.",
+  "segments": [
+    {
+      "id": "271316170-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Die Weise von Liebe und Tod des Cornets Christoph Rilke''' ist der Titel einer kurzen [[Erzählung]] von [[Rainer Maria Rilke]] (1875–1926).",
+      "plain": null
+    },
+    {
+      "id": "271316170-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie entstand unter dem Titel ''Der Cornet'' nach Angaben des Autors innerhalb einer Nacht im Jahr 1899 in der „Villa Waldfrieden“ in [[Berlin-Schmargendorf]] und erlangte durch ihre Veröffentlichung in der [[Insel-Bücherei]] 1912 weite Verbreitung und Bekanntheit.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271316170,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271316170-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Weise von Liebe und Tod des Cornets Christoph Rilke ist der Titel einer kurzen Erzählung von Rainer Maria Rilke (1875–1926).",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271316170-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271316170-0000"
+        ],
+        "plain": "Sie entstand unter dem Titel Der Cornet nach Angaben des Autors innerhalb einer Nacht im Jahr 1899 in der „Villa Waldfrieden“ in Berlin-Schmargendorf und erlangte durch ihre Veröffentlichung in der Insel-Bücherei 1912 weite Verbreitung und Bekanntheit.",
+        "context_plain": [
+          "Die Weise von Liebe und Tod des Cornets Christoph Rilke ist der Titel einer kurzen Erzählung von Rainer Maria Rilke (1875–1926)."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

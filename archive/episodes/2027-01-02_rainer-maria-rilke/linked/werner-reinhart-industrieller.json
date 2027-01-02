@@ -1,0 +1,43 @@
+{
+  "title": "Werner Reinhart (Industrieller)",
+  "revid": 266891315,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-05-08T11:44:24Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Ehrendoktor der Universität Zürich",
+    "Kategorie:Geboren 1884",
+    "Kategorie:Gestorben 1951",
+    "Kategorie:Industrieller",
+    "Kategorie:Mann",
+    "Kategorie:Mäzen",
+    "Kategorie:Person (Winterthur)",
+    "Kategorie:Person um Rainer Maria Rilke",
+    "Kategorie:Schweizer"
+  ],
+  "intro_wikitext": "<!-- schweizbezogen -->\n'''Werner Reinhart''' (* [[19. März]] [[1884]] in [[Winterthur]]; † [[29. August]] [[1951]] ebenda) war ein Schweizer [[Industrieller]] und  [[Mäzen]].",
+  "segments": [
+    {
+      "id": "266891315-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Werner Reinhart''' (* [[19. März]] [[1884]] in [[Winterthur]]; † [[29. August]] [[1951]] ebenda) war ein Schweizer [[Industrieller]] und  [[Mäzen]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 266891315,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "266891315-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Werner Reinhart (* 19. März 1884 in Winterthur; † 29. August 1951 ebenda) war ein Schweizer Industrieller und Mäzen.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

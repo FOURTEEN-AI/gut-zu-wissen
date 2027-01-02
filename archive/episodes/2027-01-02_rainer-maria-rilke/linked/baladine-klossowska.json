@@ -1,0 +1,98 @@
+{
+  "title": "Baladine Klossowska",
+  "revid": 272159834,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-14T16:58:33Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Deutscher",
+    "Kategorie:Deutscher Emigrant in Frankreich",
+    "Kategorie:Deutscher Emigrant in der Schweiz",
+    "Kategorie:Franzose",
+    "Kategorie:Frau",
+    "Kategorie:Geboren 1881",
+    "Kategorie:Gestorben 1969",
+    "Kategorie:Maler (Frankreich)"
+  ],
+  "intro_wikitext": "[[Datei:Erich Klossowski Baladine 1920.jpg|mini|[[Erich Klossowski]]: Baladine (1920)]]\n'''Baladine Klossowska''' ([[Polnische Sprache|polnisch]]: ''Balladyna Kłossowska'', geboren als ''Elisabeth Dorothea Spiro'' am [[21. Oktober]] [[1881]] in [[Breslau]]<ref>[[Hans Tramer]]: ''Rilkes letzte und wahre Liebe.'' In: ''Bulletin des Leo Baeck Instituts'' 51 (1975), S. 83 ({{Digitalisat|IA=bulletindesleoba01leob|SZ=n1035}}). Abweichende Geburtsdaten z. B. 1886 in [[Gemeinsame Normdatei|GND]] und 28. Oktober 1881 in [[BnF]].</ref>; gestorben am [[11. September]] [[1969]] in [[Paris]]) war eine Malerin. Sie malte unter dem Künstlernamen '''Baladine'''. Sie war Mutter des Malers [[Balthus]] (Balthasar Klossowski, 1908–2001) und des Malers und Schriftstellers [[Pierre Klossowski]] (1905–2001). Bekannt ist sie auch durch ihre langjährige Liebesbeziehung und den Briefwechsel mit dem Dichter [[Rainer Maria Rilke]].",
+  "segments": [
+    {
+      "id": "272159834-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Baladine Klossowska''' ([[Polnische Sprache|polnisch]]: ''Balladyna Kłossowska'', geboren als ''Elisabeth Dorothea Spiro'' am [[21. Oktober]] [[1881]] in [[Breslau]]<ref>[[Hans Tramer]]: ''Rilkes letzte und wahre Liebe.'' In: ''Bulletin des Leo Baeck Instituts'' 51 (1975), S. 83 ({{Digitalisat|IA=bulletindesleoba01leob|SZ=n1035}}). Abweichende Geburtsdaten z. B. 1886 in [[Gemeinsame Normdatei|GND]] und 28. Oktober 1881 in [[BnF]].</ref>; gestorben am [[11. September]] [[1969]] in [[Paris]]) war eine Malerin.",
+      "plain": null
+    },
+    {
+      "id": "272159834-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie malte unter dem Künstlernamen '''Baladine'''.",
+      "plain": null
+    },
+    {
+      "id": "272159834-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "Sie war Mutter des Malers [[Balthus]] (Balthasar Klossowski, 1908–2001) und des Malers und Schriftstellers [[Pierre Klossowski]] (1905–2001).",
+      "plain": null
+    },
+    {
+      "id": "272159834-0003",
+      "type": "sentence",
+      "section": "",
+      "raw": "Bekannt ist sie auch durch ihre langjährige Liebesbeziehung und den Briefwechsel mit dem Dichter [[Rainer Maria Rilke]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272159834,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272159834-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Baladine Klossowska (polnisch: Balladyna Kłossowska, geboren als Elisabeth Dorothea Spiro am 21. Oktober 1881 in Breslau; gestorben am 11. September 1969 in Paris) war eine Malerin.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272159834-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272159834-0000",
+          "272159834-0001"
+        ],
+        "plain": "Sie war Mutter des Malers Balthus (Balthasar Klossowski, 1908–2001) und des Malers und Schriftstellers Pierre Klossowski (1905–2001).",
+        "context_plain": [
+          "Baladine Klossowska (polnisch: Balladyna Kłossowska, geboren als Elisabeth Dorothea Spiro am 21. Oktober 1881 in Breslau; gestorben am 11. September 1969 in Paris) war eine Malerin.",
+          "Sie malte unter dem Künstlernamen Baladine."
+        ]
+      },
+      {
+        "segment_id": "272159834-0003",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272159834-0000",
+          "272159834-0001",
+          "272159834-0002"
+        ],
+        "plain": "Bekannt ist sie auch durch ihre langjährige Liebesbeziehung und den Briefwechsel mit dem Dichter Rainer Maria Rilke.",
+        "context_plain": [
+          "Baladine Klossowska (polnisch: Balladyna Kłossowska, geboren als Elisabeth Dorothea Spiro am 21. Oktober 1881 in Breslau; gestorben am 11. September 1969 in Paris) war eine Malerin.",
+          "Sie malte unter dem Künstlernamen Baladine.",
+          "Sie war Mutter des Malers Balthus (Balthasar Klossowski, 1908–2001) und des Malers und Schriftstellers Pierre Klossowski (1905–2001)."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "segment_id": "272159834-0001",
+        "reason": "too_short"
+      }
+    ]
+  }
+}

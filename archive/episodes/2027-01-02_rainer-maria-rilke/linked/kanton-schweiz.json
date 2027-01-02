@@ -1,0 +1,61 @@
+{
+  "title": "Kanton (Schweiz)",
+  "revid": 272865627,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-08T10:06:51Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Föderalismus in der Schweiz",
+    "Kategorie:Kanton (Schweiz)",
+    "Kategorie:Kantonspolitik (Schweiz)",
+    "Kategorie:Liste (Verwaltungseinheiten)",
+    "Kategorie:MediaWiki:Gadget/annotationPair",
+    "Kategorie:NUTS-3-Ebene",
+    "Kategorie:Verwaltungsgliederung der Schweiz",
+    "Kategorie:Wikipedia:Defekte Weblinks/Ungeprüfte Archivlinks 2026-12"
+  ],
+  "intro_wikitext": "<!-- schweizbezogen -->\n{{Imagemap Schweiz1|Switzerland, administrative divisions - de - colored.svg|mini|570px|Die 26 Kantone der Schweiz}}\n\nDie 26 '''Kantone''' ({{frS|cantons,}} {{itS|cantoni,}} {{rmS|chantuns,}} in der [[Deutschschweiz]] traditionell auch '''Stand''', im Plural '''Stände''', beziehungsweise in der [[Romandie]] auch ''état'' genannt) sind die [[Gliedstaat]]en der [[Schweiz|Schweizerischen Eidgenossenschaft]]. Der Begriff ''Kanton'' wird erstmals 1475 in einer Freiburger Akte verwendet.<ref>[[Wilhelm Oechsli]]: ''Die Bezeichnungen der alten Eidgenossenschaft und ihrer Glieder.'' In: ''Jahrbuch für schweizerische Geschichte'' 41, 1916, S.&nbsp;51–230 ([[doi:10.5169/seals-47087]]), hier S.&nbsp;78; danach {{HLS|26414|Kantone|Autor=Andreas Kley}}</ref>",
+  "segments": [
+    {
+      "id": "272865627-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die 26 '''Kantone''' ({{frS|cantons,}} {{itS|cantoni,}} {{rmS|chantuns,}} in der [[Deutschschweiz]] traditionell auch '''Stand''', im Plural '''Stände''', beziehungsweise in der [[Romandie]] auch ''état'' genannt) sind die [[Gliedstaat]]en der [[Schweiz|Schweizerischen Eidgenossenschaft]].",
+      "plain": null
+    },
+    {
+      "id": "272865627-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Der Begriff ''Kanton'' wird erstmals 1475 in einer Freiburger Akte verwendet.<ref>[[Wilhelm Oechsli]]: ''Die Bezeichnungen der alten Eidgenossenschaft und ihrer Glieder.'' In: ''Jahrbuch für schweizerische Geschichte'' 41, 1916, S.&nbsp;51–230 ([[doi:10.5169/seals-47087]]), hier S.&nbsp;78; danach {{HLS|26414|Kantone|Autor=Andreas Kley}}</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272865627,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272865627-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die 26 Kantone (französisch cantons, italienisch cantoni, rätoromanisch chantuns, in der Deutschschweiz traditionell auch Stand, im Plural Stände, beziehungsweise in der Romandie auch état genannt) sind die Gliedstaaten der Schweizerischen Eidgenossenschaft.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272865627-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272865627-0000"
+        ],
+        "plain": "Der Begriff Kanton wird erstmals 1475 in einer Freiburger Akte verwendet.",
+        "context_plain": [
+          "Die 26 Kantone (französisch cantons, italienisch cantoni, rätoromanisch chantuns, in der Deutschschweiz traditionell auch Stand, im Plural Stände, beziehungsweise in der Romandie auch état genannt) sind die Gliedstaaten der Schweizerischen Eidgenossenschaft."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

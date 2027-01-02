@@ -1,0 +1,105 @@
+{
+  "title": "Icking",
+  "revid": 271438447,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-10-18T15:33:24Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Ersterwähnung 806",
+    "Kategorie:Gemeinde in Bayern",
+    "Kategorie:Gemeindegründung 1818",
+    "Kategorie:Icking",
+    "Kategorie:Kirchdorf (Siedlungstyp)",
+    "Kategorie:MediaWiki:Gadget/annotationPair",
+    "Kategorie:Ort an der Isar",
+    "Kategorie:Wikipedia:Defekte Weblinks/Ungeprüfte Archivlinks 2025-07"
+  ],
+  "intro_wikitext": "{{Infobox Gemeinde in Deutschland\n|Wappen            = Wappen Icking.svg\n|Breitengrad       = 47/57//N\n|Längengrad        = 11/26//E\n|Lageplan          = Icking in TÖL.svg\n|Bundesland        = Bayern\n|Regierungsbezirk  = Oberbayern\n|Landkreis         = Bad Tölz-Wolfratshausen\n|Höhe              = 636\n|PLZ               = 82057\n|Vorwahl           = 08178, 08171\n|Gemeindeschlüssel = 09173130\n|LOCODE            = DE CKG\n|Gliederung        = 11 [[Gemeindeteil]]e\n|Straße            = Mittenwalder Straße 6\n|Website           = [https://www.icking.de/ www.icking.de]\n|Bürgermeister     = Verena Reithmann\n|Bürgermeistertitel = [[Bürgermeister#Bayern|Erste Bürgermeisterin]]\n|Partei            = [[Wählergruppe|UBI]]\n}}\n[[Datei:Icking - Kirche v SO.jpg|mini|Neue Pfarrkirche Heilig Kreuz in Icking]]\n'''Icking''' ist eine [[Gemeinde (Deutschland)|Gemeinde]] und ein [[Pfarrdorf]] im [[Oberbayern|oberbayerischen]] [[Landkreis Bad Tölz-Wolfratshausen]].",
+  "segments": [
+    {
+      "id": "271438447-0000",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | Wappen            = Wappen Icking.svg",
+      "plain": "Infobox Gemeinde in Deutschland – : "
+    },
+    {
+      "id": "271438447-0001",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | Regierungsbezirk  = Oberbayern",
+      "plain": "Infobox Gemeinde in Deutschland – Regierungsbezirk: Oberbayern"
+    },
+    {
+      "id": "271438447-0002",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | Höhe              = 636",
+      "plain": "Infobox Gemeinde in Deutschland – Höhe: 636 m ü. NHN"
+    },
+    {
+      "id": "271438447-0003",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | Vorwahl           = 08178, 08171",
+      "plain": "Infobox Gemeinde in Deutschland – Vorwahlen: 08178, 08171"
+    },
+    {
+      "id": "271438447-0004",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | LOCODE            = DE CKG",
+      "plain": "Infobox Gemeinde in Deutschland – LOCODE: DE CKG"
+    },
+    {
+      "id": "271438447-0005",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | Gliederung        = 11 [[Gemeindeteil]]e",
+      "plain": "Infobox Gemeinde in Deutschland – Gemeindegliederung: 11 Gemeindeteile"
+    },
+    {
+      "id": "271438447-0006",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | PLZ               = 82057 | Straße            = Mittenwalder Straße 6",
+      "plain": "Infobox Gemeinde in Deutschland – Adresse der Gemeindeverwaltung: Mittenwalder Straße 6 82057 Icking"
+    },
+    {
+      "id": "271438447-0007",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | Website           = [https://www.icking.de/ www.icking.de]",
+      "plain": "Infobox Gemeinde in Deutschland – Website: www.icking.de"
+    },
+    {
+      "id": "271438447-0008",
+      "type": "infobox_row",
+      "section": "",
+      "raw": "Infobox Gemeinde in Deutschland | Bürgermeister     = Verena Reithmann | Bürgermeistertitel = [[Bürgermeister#Bayern|Erste Bürgermeisterin]] | Partei            = [[Wählergruppe|UBI]]",
+      "plain": "Infobox Gemeinde in Deutschland – Erste Bürgermeisterin: Verena Reithmann (UBI)"
+    },
+    {
+      "id": "271438447-0009",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Icking''' ist eine [[Gemeinde (Deutschland)|Gemeinde]] und ein [[Pfarrdorf]] im [[Oberbayern|oberbayerischen]] [[Landkreis Bad Tölz-Wolfratshausen]].",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271438447,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271438447-0009",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Icking ist eine Gemeinde und ein Pfarrdorf im oberbayerischen Landkreis Bad Tölz-Wolfratshausen.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

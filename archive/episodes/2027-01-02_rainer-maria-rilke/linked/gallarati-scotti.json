@@ -1,0 +1,35 @@
+{
+  "title": "Gallarati Scotti",
+  "revid": 261978275,
+  "revision_status": "sighted",
+  "revision_timestamp": "2025-11-29T14:24:15Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Italienisches Adelsgeschlecht"
+  ],
+  "intro_wikitext": "{{Begriffsklärungshinweis}}\n[[Datei:Coa fam ITA gallarati scotti2.jpg|mini|hochkant|Wappen der Gallarati]]\n'''Gallarati Scotti''' ist der Name eines bis heute blühenden [[Italienischer Adel|italienischen Adelsgeschlechts]], das dem [[Hochadel]] angehört.",
+  "segments": [
+    {
+      "id": "261978275-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Gallarati Scotti''' ist der Name eines bis heute blühenden [[Italienischer Adel|italienischen Adelsgeschlechts]], das dem [[Hochadel]] angehört.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 261978275,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "261978275-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Gallarati Scotti ist der Name eines bis heute blühenden italienischen Adelsgeschlechts, das dem Hochadel angehört.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

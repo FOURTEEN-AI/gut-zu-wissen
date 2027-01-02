@@ -1,0 +1,63 @@
+{
+  "title": "Villa Kippenberg",
+  "revid": 267739753,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-06-06T21:19:45Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Abgegangenes Bauwerk in Leipzig",
+    "Kategorie:Bauwerk des Historismus in Leipzig",
+    "Kategorie:Erbaut in den 1880er Jahren",
+    "Kategorie:Gohlis (Leipzig)",
+    "Kategorie:Literatur (Leipzig)",
+    "Kategorie:Literaturgeschichte",
+    "Kategorie:Villa in Leipzig",
+    "Kategorie:Wohnhaus einer berühmten Person",
+    "Kategorie:Zerstört im Zweiten Weltkrieg",
+    "Kategorie:Zerstört in den 1940er Jahren"
+  ],
+  "intro_wikitext": "[[Datei:Kippenberg-Villa.jpg|mini|hochkant|Villa Kippenberg (um 1930)]]\nDie '''Villa Kippenberg''' in [[Leipzig]]-[[Gohlis (Leipzig)|Gohlis]] war für 35 Jahre die Heimstatt des Verlegerehepaares [[Anton Kippenberg|Anton]] und [[Katharina Kippenberg]]. Das Haus führte auch den von Gästen geprägten Spitznamen „Palazzo Chippi“.",
+  "segments": [
+    {
+      "id": "267739753-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die '''Villa Kippenberg''' in [[Leipzig]]-[[Gohlis (Leipzig)|Gohlis]] war für 35 Jahre die Heimstatt des Verlegerehepaares [[Anton Kippenberg|Anton]] und [[Katharina Kippenberg]].",
+      "plain": null
+    },
+    {
+      "id": "267739753-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Das Haus führte auch den von Gästen geprägten Spitznamen „Palazzo Chippi“.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 267739753,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "267739753-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Villa Kippenberg in Leipzig-Gohlis war für 35 Jahre die Heimstatt des Verlegerehepaares Anton und Katharina Kippenberg.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "267739753-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "267739753-0000"
+        ],
+        "plain": "Das Haus führte auch den von Gästen geprägten Spitznamen „Palazzo Chippi“.",
+        "context_plain": [
+          "Die Villa Kippenberg in Leipzig-Gohlis war für 35 Jahre die Heimstatt des Verlegerehepaares Anton und Katharina Kippenberg."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

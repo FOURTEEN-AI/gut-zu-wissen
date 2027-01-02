@@ -1,0 +1,79 @@
+{
+  "title": "Lew Nikolajewitsch Tolstoi",
+  "revid": 272408190,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-11-23T13:50:35Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Autor",
+    "Kategorie:Christlicher Anarchismus",
+    "Kategorie:Ehrenmitglied der Russischen Akademie der Wissenschaften",
+    "Kategorie:Familienmitglied des Adelsgeschlechts Tolstoi",
+    "Kategorie:Geboren 1828",
+    "Kategorie:Gestorben 1910",
+    "Kategorie:Graf (Russisches Reich)",
+    "Kategorie:Kinder- und Jugendliteratur",
+    "Kategorie:Lew Nikolajewitsch Tolstoi",
+    "Kategorie:Literatur (19. Jahrhundert)",
+    "Kategorie:Literatur (20. Jahrhundert)",
+    "Kategorie:Literatur (Russisch)",
+    "Kategorie:Mann",
+    "Kategorie:Namensgeber für ein Schiff",
+    "Kategorie:Person als Namensgeber für einen Asteroiden",
+    "Kategorie:Person als Namensgeber für einen Merkurkrater",
+    "Kategorie:Person der Friedensbewegung",
+    "Kategorie:Person des Anarchismus (Russland)",
+    "Kategorie:Person im Krimkrieg (Russisches Kaiserreich)",
+    "Kategorie:Philosoph (19. Jahrhundert)",
+    "Kategorie:Reformpädagoge",
+    "Kategorie:Roman, Epik",
+    "Kategorie:Russe",
+    "Kategorie:Wikipedia:Artikel mit Video",
+    "Kategorie:Wikipedia:Seite mit Audioeinbettung",
+    "Kategorie:Wikipedia:Vorlagenfehler/Vorlage:PGDW"
+  ],
+  "intro_wikitext": "{{Weiterleitungshinweis|''Tolstoi, Tolstoj'' und ''Lew Tolstoi''|Zu weiteren Bedeutungen siehe [[Tolstoi (Begriffsklärung)]] und [[Lev Tolstoy]].|mehrzahl=ja}}\n\n[[Datei:L.N.Tolstoy Prokudin-Gorsky.jpg|mini|hochkant=1.2|Lew Tolstoi (Foto von [[Sergei Michailowitsch Prokudin-Gorski|Prokudin-Gorski]], 1908) [[Datei:Leo Tolstoy signature02.svg|rahmenlos|klasse=skin-invert-image]]]]\n\n'''Lew Nikolajewitsch Graf Tolstoi''' ({{ruS|Лев Николаевич Толстой|Audio=Ru-Lev Nikolayevich Tolstoy.ogg}}, wissenschaftliche [[Transliteration]] {{lang|ru-Latn|Lev Nikolaevič Tolstoj}}, deutsch häufig auch '''Leo Tolstoi'''; *&nbsp;{{JULGREGDATUM|9|9|1828|Link=1}} in [[Jasnaja Poljana (Tula)|Jasnaja Poljana]] bei [[Tula]]; †&nbsp;{{JULGREGDATUM|20|11|1910|Link=1}} in [[Lew Tolstoi (Ort)|Astapowo]], [[Gouvernement Rjasan]], heute Lew Tolstoi, [[Oblast Lipezk]]) war ein [[Russisches Kaiserreich|russischer]] Schriftsteller. Seine Hauptwerke ''[[Krieg und Frieden]]'' und ''[[Anna Karenina]]'' sind Klassiker des [[Realismus (Literatur)|realistischen]] Romans.",
+  "segments": [
+    {
+      "id": "272408190-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Lew Nikolajewitsch Graf Tolstoi''' ({{ruS|Лев Николаевич Толстой|Audio=Ru-Lev Nikolayevich Tolstoy.ogg}}, wissenschaftliche [[Transliteration]] {{lang|ru-Latn|Lev Nikolaevič Tolstoj}}, deutsch häufig auch '''Leo Tolstoi'''; *&nbsp;{{JULGREGDATUM|9|9|1828|Link=1}} in [[Jasnaja Poljana (Tula)|Jasnaja Poljana]] bei [[Tula]]; †&nbsp;{{JULGREGDATUM|20|11|1910|Link=1}} in [[Lew Tolstoi (Ort)|Astapowo]], [[Gouvernement Rjasan]], heute Lew Tolstoi, [[Oblast Lipezk]]) war ein [[Russisches Kaiserreich|russischer]] Schriftsteller.",
+      "plain": null
+    },
+    {
+      "id": "272408190-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Seine Hauptwerke ''[[Krieg und Frieden]]'' und ''[[Anna Karenina]]'' sind Klassiker des [[Realismus (Literatur)|realistischen]] Romans.",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272408190,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272408190-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Lew Nikolajewitsch Graf Tolstoi (russisch Лев Николаевич Толстойⓘ, wissenschaftliche Transliteration Lev Nikolaevič Tolstoj, deutsch häufig auch Leo Tolstoi; * 28. Augustjul. / 9. September 1828greg. in Jasnaja Poljana bei Tula; † 7. Novemberjul. / 20. November 1910greg. in Astapowo, Gouvernement Rjasan, heute Lew Tolstoi, Oblast Lipezk) war ein russischer Schriftsteller.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "272408190-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "272408190-0000"
+        ],
+        "plain": "Seine Hauptwerke Krieg und Frieden und Anna Karenina sind Klassiker des realistischen Romans.",
+        "context_plain": [
+          "Lew Nikolajewitsch Graf Tolstoi (russisch Лев Николаевич Толстойⓘ, wissenschaftliche Transliteration Lev Nikolaevič Tolstoj, deutsch häufig auch Leo Tolstoi; * 28. Augustjul. / 9. September 1828greg. in Jasnaja Poljana bei Tula; † 7. Novemberjul. / 20. November 1910greg. in Astapowo, Gouvernement Rjasan, heute Lew Tolstoi, Oblast Lipezk) war ein russischer Schriftsteller."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Mäzen",
+  "revid": 272963966,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-12-11T10:28:33Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Mäzen"
+  ],
+  "intro_wikitext": "Ein '''Mäzen''' [{{IPA|mɛˈt͜seːn}}] (auch ''Mäzenat'', weiblich ''Mäzenin'' bzw. ''Mäzenatin'') ist ein [[Finanzier]], der eine Institution, kommunale Einrichtung oder Person mit Geld oder geldwerten Mitteln bei der Umsetzung eines Vorhabens unterstützt, ohne eine direkte Gegenleistung zu verlangen. Die Bezeichnung Mäzen leitet sich von dem [[Etrusker]] und Römer ''[[Gaius Cilnius Maecenas]]'' her, der in [[Augustus|augusteischer]] Zeit Dichter wie [[Vergil]], [[Properz]] und [[Horaz]] förderte.<ref>{{Internetquelle |url=https://www.dwds.de/wb/M%C3%A4zen |titel=Mäzen – Schreibung, Definition, Bedeutung, Etymologie, Synonyme, Beispiele |hrsg=Digitales Wörterbuch der Deutschen Sprache |datum=1974 |sprache=de |abruf=2026-09-07}}</ref>",
+  "segments": [
+    {
+      "id": "272963966-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "Ein '''Mäzen''' [{{IPA|mɛˈt͜seːn}}] (auch ''Mäzenat'', weiblich ''Mäzenin'' bzw. ''Mäzenatin'') ist ein [[Finanzier]], der eine Institution, kommunale Einrichtung oder Person mit Geld oder geldwerten Mitteln bei der Umsetzung eines Vorhabens unterstützt, ohne eine direkte Gegenleistung zu verlangen.",
+      "plain": null
+    },
+    {
+      "id": "272963966-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "Die Bezeichnung Mäzen leitet sich von dem [[Etrusker]] und Römer ''[[Gaius Cilnius Maecenas]]'' her, der in [[Augustus|augusteischer]] Zeit Dichter wie [[Vergil]], [[Properz]] und [[Horaz]] förderte.<ref>{{Internetquelle |url=https://www.dwds.de/wb/M%C3%A4zen |titel=Mäzen – Schreibung, Definition, Bedeutung, Etymologie, Synonyme, Beispiele |hrsg=Digitales Wörterbuch der Deutschen Sprache |datum=1974 |sprache=de |abruf=2026-09-07}}</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 272963966,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "272963966-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Die Bezeichnung Mäzen leitet sich von dem Etrusker und Römer Gaius Cilnius Maecenas her, der in augusteischer Zeit Dichter wie Vergil, Properz und Horaz förderte.",
+        "context_plain": []
+      }
+    ],
+    "rejected": []
+  }
+}

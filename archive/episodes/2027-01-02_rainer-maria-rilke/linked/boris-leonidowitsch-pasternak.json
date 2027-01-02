@@ -1,0 +1,97 @@
+{
+  "title": "Boris Leonidowitsch Pasternak",
+  "revid": 271156049,
+  "revision_status": "sighted",
+  "revision_timestamp": "2026-10-08T18:21:35Z",
+  "fetched_at": "2027-01-02T10:23:55Z",
+  "categories": [
+    "Kategorie:Autor",
+    "Kategorie:Bibliothekar (Russland)",
+    "Kategorie:Boris Leonidowitsch Pasternak",
+    "Kategorie:Geboren 1890",
+    "Kategorie:Gestorben 1960",
+    "Kategorie:Literatur (20. Jahrhundert)",
+    "Kategorie:Literatur (Russisch)",
+    "Kategorie:Literatur (Sowjetunion)",
+    "Kategorie:Literatur des Symbolismus",
+    "Kategorie:Lyrik",
+    "Kategorie:Mann",
+    "Kategorie:Mitglied der American Academy of Arts and Letters",
+    "Kategorie:Nobelpreisträger für Literatur",
+    "Kategorie:Person als Namensgeber für einen Asteroiden",
+    "Kategorie:Roman, Epik",
+    "Kategorie:Russe",
+    "Kategorie:Schriftsteller (Moskau)",
+    "Kategorie:Sowjetbürger",
+    "Kategorie:Wikipedia:Seite mit Audioeinbettung",
+    "Kategorie:Übersetzer aus dem Deutschen",
+    "Kategorie:Übersetzer aus dem Englischen",
+    "Kategorie:Übersetzer aus dem Französischen",
+    "Kategorie:Übersetzer ins Russische"
+  ],
+  "intro_wikitext": "[[Datei:Boris Pasternak 1958 photo.jpg|mini|Boris Pasternak (1959) [[Datei:Boris Pasternak signature.svg|rahmenlos|klasse=skin-invert-image]]]]\n[[Datei:The Soviet Union 1990 CPA 6257 stamp (Nobel laureate in Literature Boris Pasternak. A scene based on the novel Doctor Zhivago).jpg|mini|hochkant|Pasternak auf einer sowjetischen Briefmarke von 1990]]\n'''Boris Leonidowitsch Pasternak''' {{Audio|Ru-Boris Leonidovich Pasternak.ogg}} ({{ruS|Борис Леонидович Пастернак}}, wiss. [[Transliteration]] ''{{lang|ru-Latn|Boris Leonidovič Pasternak}}''; *&nbsp;{{JULGREGDATUM|10|2|1890|Link=1}} in [[Moskau]]; † [[30. Mai]] [[1960]] in [[Peredelkino]] bei Moskau) war ein [[Russland|russischer]] [[Dichter]] und [[Schriftsteller]]. International bekannt ist er vor allem durch seinen [[Roman]] ''[[Doktor Schiwago (Roman)|Doktor Schiwago]]''. 1958 wurde ihm der [[Nobelpreis für Literatur]] verliehen, den er jedoch aus politischen Gründen nicht annehmen konnte.<ref>Brockhaus. Die Bibliothek. 100 Jahre Nobelpreise. Chronik herausragender Leistungen. Leipzig u. Mannheim: F. A. Brockhaus 2001, S. 536 f. ISBN 3-7653-1443-9</ref>",
+  "segments": [
+    {
+      "id": "271156049-0000",
+      "type": "sentence",
+      "section": "",
+      "raw": "'''Boris Leonidowitsch Pasternak''' {{Audio|Ru-Boris Leonidovich Pasternak.ogg}} ({{ruS|Борис Леонидович Пастернак}}, wiss. [[Transliteration]] ''{{lang|ru-Latn|Boris Leonidovič Pasternak}}''; *&nbsp;{{JULGREGDATUM|10|2|1890|Link=1}} in [[Moskau]]; † [[30. Mai]] [[1960]] in [[Peredelkino]] bei Moskau) war ein [[Russland|russischer]] [[Dichter]] und [[Schriftsteller]].",
+      "plain": null
+    },
+    {
+      "id": "271156049-0001",
+      "type": "sentence",
+      "section": "",
+      "raw": "International bekannt ist er vor allem durch seinen [[Roman]] ''[[Doktor Schiwago (Roman)|Doktor Schiwago]]''.",
+      "plain": null
+    },
+    {
+      "id": "271156049-0002",
+      "type": "sentence",
+      "section": "",
+      "raw": "1958 wurde ihm der [[Nobelpreis für Literatur]] verliehen, den er jedoch aus politischen Gründen nicht annehmen konnte.<ref>Brockhaus. Die Bibliothek. 100 Jahre Nobelpreise. Chronik herausragender Leistungen. Leipzig u. Mannheim: F. A. Brockhaus 2001, S. 536 f. ISBN 3-7653-1443-9</ref>",
+      "plain": null
+    }
+  ],
+  "extraction": {
+    "revid": 271156049,
+    "chunk_count": 1,
+    "facts": [
+      {
+        "segment_id": "271156049-0000",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [],
+        "plain": "Boris Leonidowitsch Pasternak ⓘ (russisch Борис Леонидович Пастернак, wiss. Transliteration Boris Leonidovič Pasternak; * 29. Januarjul. / 10. Februar 1890greg. in Moskau; † 30. Mai 1960 in Peredelkino bei Moskau) war ein russischer Dichter und Schriftsteller.",
+        "context_plain": []
+      },
+      {
+        "segment_id": "271156049-0001",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271156049-0000"
+        ],
+        "plain": "International bekannt ist er vor allem durch seinen Roman Doktor Schiwago.",
+        "context_plain": [
+          "Boris Leonidowitsch Pasternak ⓘ (russisch Борис Леонидович Пастернак, wiss. Transliteration Boris Leonidovič Pasternak; * 29. Januarjul. / 10. Februar 1890greg. in Moskau; † 30. Mai 1960 in Peredelkino bei Moskau) war ein russischer Dichter und Schriftsteller."
+        ]
+      },
+      {
+        "segment_id": "271156049-0002",
+        "type": "sentence",
+        "section": "",
+        "context_ids": [
+          "271156049-0000",
+          "271156049-0001"
+        ],
+        "plain": "1958 wurde ihm der Nobelpreis für Literatur verliehen, den er jedoch aus politischen Gründen nicht annehmen konnte.",
+        "context_plain": [
+          "Boris Leonidowitsch Pasternak ⓘ (russisch Борис Леонидович Пастернак, wiss. Transliteration Boris Leonidovič Pasternak; * 29. Januarjul. / 10. Februar 1890greg. in Moskau; † 30. Mai 1960 in Peredelkino bei Moskau) war ein russischer Dichter und Schriftsteller.",
+          "International bekannt ist er vor allem durch seinen Roman Doktor Schiwago."
+        ]
+      }
+    ],
+    "rejected": []
+  }
+}
